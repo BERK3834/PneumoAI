@@ -1,0 +1,10 @@
+{
+  "Id": "20261202_002_raporlama_duzeni",
+  "Tarih": "2 Aralık 2026",
+  "Baslik": "Proje süreci ve son işlem raporlama düzeni",
+  "Yapilan": "Tüm süreci, CNN/SVM yöntem önerisini, doğrulanmış sonuçları ve açık işleri anlatan temel dosya hazırlandı. İşlem kaydından tüm süreç ve son işlem raporlarını oluşturan PowerShell komutu eklendi. Tarihli işlem geçmişi oluşturuldu. Devam noktası ve proje talimatları raporlama düzeniyle güncellendi.",
+  "Dogrulama": "Bu kayıttan üretilen iki ana rapor ve tarihli kayıtların dosya içerikleri kontrol edilecek; sonuç ayrı doğrulama dosyasında saklanacak. Uygulama kodu veya MATLAB eğitimi bu işlemde çalıştırılmadı. CNN önerisi MathWorks resmi transfer öğrenme ve önceden eğitilmiş ağ belgeleriyle desteklendi.",
+  "AcikKalan": "Raporlar otomatik ekran/işlem izleyicisi değildir. Her anlamlı işlemden sonra kanıtlarla yeni kayıt eklenmesi gerekir. V1.1 ve V2 açık işleri tüm süreç dosyasında listelidir.",
+  "SonrakiAdim": "3 Aralık 2026: V1.1 kullanıcı testinin günlük ve summary sonuçlarını kontrol et; açık teknik maddeleri ele al; ardından V2 ön işleme aşamasına devam et.",
+  "DurumOzeti": "V1.1 gerçek denetimi ve mevcut sentetik testler tamamlandı; tüm V1.1 istekleri kapanmış değil. Kullanıcı 3 Aralık 2026 tarihinde kendi V1.1 çalıştırmasını kontrol edecek. Ardından V2 açık işleri ve gerçek ön işleme üretimine devam edilecek. Kaggle serisinde eğitilmiş model yok; CNN/ResNet-18 aday, SVM olası karşılaştırma."
+}

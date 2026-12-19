@@ -1,0 +1,46 @@
+Running test_model_app
+.....
+Done test_model_app
+__________
+
+Running test_pipeline
+Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tp3ab346bc_bfb4_4186_bb0d_c04a4a9fe565\clean_output
+..Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tp3ab346bc_bfb4_4186_bb0d_c04a4a9fe565\second_output
+.....
+Done test_pipeline
+__________
+
+  1×12 TestResult array with properties:
+
+    Name
+    Passed
+    Failed
+    Incomplete
+    Duration
+    Details
+
+Totals:
+   12 Passed, 0 Failed, 0 Incomplete.
+   16.7295 seconds testing time.
+
+CHECK PneumoAI_App.m 0
+CHECK analyze_image.m 0
+CHECK export_result.m 0
+CHECK pneumo_config.m 0
+CHECK prepare_version.m 0
+CHECK preprocess_pneumo.m 0
+CHECK run_preprocessing.m 0
+CHECK run_tests.m 0
+CHECK train_version.m 0
+CHECK features.m 0
+CHECK file_hash.m 0
+CHECK fit_baseline.m 0
+CHECK hash_bytes.m 0
+CHECK metrics.m 0
+CHECK read_image.m 0
+CHECK scan.m 0
+CHECK score.m 0
+CHECK transform.m 0
+CHECK write_json.m 0
+CHECK test_model_app.m 0
+CHECK test_pipeline.m 0

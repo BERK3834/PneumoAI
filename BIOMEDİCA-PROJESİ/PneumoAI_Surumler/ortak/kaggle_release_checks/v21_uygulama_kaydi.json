@@ -1,0 +1,10 @@
+{
+  "Id": "20261211_001_v21_uygulama",
+  "Tarih": "11 Aralık 2026",
+  "Baslik": "V2.1 ayrı kaynak sürümü oluşturuldu; testler başlatıldı",
+  "Yapilan": "Kaggle_UcSinif/v2_1_hazirlik oluşturuldu. Eski V2 korunarak disk başlangıç/ara kontrolü eklendi. run_v21 sabit manifest/test listesi ve kaynak hash kontrolü, yeniden hesaplanan eşik filtreleri, sınırsız ayrıntılı çift skorlaması, HTML ve ortam envanteri sağlar. README ve V3 öneri protokolü yazıldı. Eğitim veya büyük veri kopyalama yapılmadı.",
+  "Dogrulama": "İlk mlint denetimi sözdizimi hatası bulmadı; tek gereksiz virgül uyarısı düzeltildi. MATLAB run_v21_tests başlatıldı, henüz tamamlanma sonucu yok. Gerçek veri V2.1 denetimi henüz çalıştırılmadı.",
+  "AcikKalan": "MATLAB regresyon testleri, gerçek veri çalıştırması, paketleme ve son kanıt raporu. Hasta kimliği/klinik etiket ve insan benzerlik incelemesi bu kodla doğrulanmaz.",
+  "SonrakiAdim": "Testleri sonuçlandır; yeni V2.1 çıktı klasöründe gerçek veri denetimi; paket ve devam kaydı.",
+  "DurumOzeti": "V2.1 uygulama kodu ayrı klasörde hazır; testler sürüyor. V2 verisi korunuyor, model eğitilmedi."
+}

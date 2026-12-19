@@ -1,0 +1,13 @@
+ProcessedPath,Actual,Predicted,NormalScore,BacterialScore,ViralScore,SourcePath
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_025_1.png,Normal,Normal,1,0,0,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_025.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_026_1.png,Normal,Normal,1,0,0,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_026.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_027_1.png,Normal,Normal,1,0,0,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_027.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_028_1.png,Normal,Normal,1,0,0,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_028.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_029_1.png,Bacterial,Bacterial,0,1,0,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_029.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_030_1.png,Bacterial,Bacterial,0,1,0,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_030.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_031_1.png,Bacterial,Bacterial,0,1,0,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_031.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_032_1.png,Bacterial,Bacterial,0,1,0,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_032.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_033_1.png,Viral,Viral,0,0,1,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_033.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_034_1.png,Viral,Viral,0,0,1,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_034.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_035_1.png,Viral,Viral,0,0,1,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_035.png
+C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\processed_036_1.png,Viral,Viral,0,0,1,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\synthetic_v2\source_036.png

@@ -1,0 +1,10 @@
+PASS synthetic mask failure gate; no real reference annotation.
+PASS V3.1: preprocessing, features, deterministic fallback, ROC ties/perfect/missing class. No real training.
+                  Class: "Normal"
+                Classes: ["Normal"    "Bacterial"    "Viral"]
+                 Scores: [-0.4817 -0.4910 -0.5273]
+               Metadata: [1×1 struct]
+                   Mode: "synthetic-test"
+    ClinicalProbability: 0
+
+PASS V3.1 synthetic SVM fit/save/reload/predict.

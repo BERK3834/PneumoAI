@@ -1,0 +1,10 @@
+{
+  "Id": "20261214_006_kucuk_duzeltmeler",
+  "Tarih": "14 Aralık 2026",
+  "Baslik": "IEEE metnindeki teknik ve dil hataları küçük değişikliklerle düzeltildi",
+  "Yapilan": "Kullanıcının son kaynak metni küçük düzeltmelerle PneumoAI_Overleaf_Proposal_Rev3_20261214/PneumoAI_IEEE_Duzeltilmis.tex olarak kaydedildi. Median kontrast ifadesi, abstract maske değerlendirmesi, AND başlığı, üç kişilik kısa sorumluluk paragrafı, Grad-CAM hesaplama/geri eşleme, grup ve test ifadeleri, noktalama, ABD yazımı, MathWorks erişim tarihleri ve Hüseyin Taşkanat adı düzeltildi. Ek yöntem/deney eklenmedi. Yerleşik LaTeX derleme success; PDF dışa aktarımı/sayfa kontrolü bu işlemde yapılmadı. images klasörü gerekli.",
+  "Dogrulama": "Kaynak eşleşmeleri assert ile kontrol edildi; yerleşik LaTeX derleyici success döndürdü.",
+  "AcikKalan": "Overleaf hesabında son görünüm kontrolü; images klasörü aynı projede tutulmalı. Yeni yöntemler hâlâ plan aşamasında.",
+  "SonrakiAdim": "Kullanıcı düzeltilmiş tex dosyasını mevcut Overleaf projesine yükleyip ana belge seçecek.",
+  "DurumOzeti": "Yöntem kapsamı aynı, küçük teknik/dil düzeltmeleri hazır; MATLAB kodu ve deneyler değişmedi."
+}

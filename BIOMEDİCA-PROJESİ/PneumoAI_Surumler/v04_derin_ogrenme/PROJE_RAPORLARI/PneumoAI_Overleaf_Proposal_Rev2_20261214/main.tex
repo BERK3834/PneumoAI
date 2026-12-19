@@ -1,0 +1,354 @@
+% Overleaf: main document = main.tex; compiler = pdfLaTeX.
+% Replace author placeholders before submission. No external image files needed.
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage{cite}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\system}{PneumoAI}
+\hyphenation{pre-pro-cess-ing class-i-fi-ca-tion re-pro-duc-ible}
+
+\begin{document}
+\title{A MATLAB Application for Three-Class Classification of Pediatric Chest X-Rays}
+\author{\IEEEauthorblockN{Student Name 1, Student Name 2, Student Name 3, and Student Name 4}
+\IEEEauthorblockA{Department Name, University Name\\
+Student IDs: [ID 1], [ID 2], [ID 3], [ID 4]}}
+\maketitle
+
+\begin{abstract}
+This project proposes a MATLAB desktop application that will accept a pediatric chest X-ray and return one of three dataset labels: Normal, Bacterial Pneumonia, or Viral Pneumonia. The central objective will be to design a reproducible image-classification algorithm and integrate it into a usable application. The selected Chest X-Ray Images (Pneumonia) dataset will undergo file, label, and duplicate checks before model development. A shared preprocessing function will perform grayscale conversion, intensity scaling, aspect-ratio-preserving resizing, contrast-limited adaptive histogram equalization, mild Gaussian smoothing, and centered padding. An ImageNet-pretrained ResNet-50 will be adapted to three outputs and fine-tuned using class-weighted cross-entropy. Model checkpoints and any necessary parameter revisions will be selected using development data, while original test membership will be retained for final evaluation. Performance will be reported using macro-F1, class-specific precision and recall, balanced accuracy, and confusion matrices. The application will display the uploaded image, the processed input, class scores, and a reproducible result summary. Grad-CAM will provide a supporting visualization rather than proof of correct reasoning. The expected deliverable will be an educational research prototype; the project will evaluate agreement with dataset labels rather than establish clinical etiological diagnosis.
+\end{abstract}
+
+\begin{IEEEkeywords}
+chest X-ray, three-class classification, MATLAB, ResNet-50, transfer learning, image preprocessing, desktop application
+\end{IEEEkeywords}
+
+\section{Introduction and Problem Definition}
+\label{sec:intro}
+An image-classification system must connect several technical decisions before it can provide a useful user-facing result. A model trained on prepared images may produce inconsistent predictions if its application applies a different intensity scale, resize operation, or class ordering. Consequently, the proposed project will treat data preparation, model development, evaluation, and application integration as parts of one system rather than isolated tasks.
+
+The selected task will be classification of pediatric chest X-ray (CXR) images into Normal, Bacterial Pneumonia, and Viral Pneumonia, using the publicly available dataset associated with Kermany et al.\ and its Kaggle distribution\cite{kermany,mooney}. These will be dataset categories, not independently verified clinical findings produced by the application. Radiographic appearances can overlap between etiologies, and evidence on radiological differentiation cautions against treating a radiograph as a sufficient etiological reference\cite{swingler}. The application will therefore present a model prediction and its limits, without making treatment recommendations.
+
+\subsection{System Objective}
+Given an image file $I$, the proposed system will compute a prepared input $P(I)$ and three class scores:
+\begin{equation}
+\mathbf{p}=f_{\theta}(P(I)),\qquad
+\hat{y}=\mathop{\mathrm{arg\,max}}_{c\in\{N,B,V\}}p_c,
+\label{eq:system}
+\end{equation}
+where $P$ is the shared preprocessing function, $f_{\theta}$ is the trained network, and $N$, $B$, and $V$ denote the three labels. The same $P$ will be used when preparing training data and processing a user-uploaded image. This consistency will be an explicit acceptance requirement.
+
+The main deliverable will be a MATLAB desktop application that allows a user to select an image, inspect its prepared version, obtain the predicted category, and export a result summary. Data auditing and evaluation will support this objective. The project will not require a comparison of multiple architectures, a classical classification branch, or a hybrid ensemble to be considered complete.
+
+\subsection{Design Priorities and Scope}
+The design will prioritize four properties: traceable labels and data membership; technically justified preprocessing; a feasible transfer-learning configuration; and agreement between offline inference and the graphical application. ResNet-50 will be the planned backbone, with one documented preprocessing chain. Parameters will be treated as initial engineering choices whose adequacy must be checked on development data, not as values already demonstrated to be optimal.
+
+The primary system will perform image-level classification. The project will be a local educational image-classification application. Hospital deployment will not be a project objective; pixel-level lesion detection and automatic recognition of every out-of-distribution image will not be required. Grad-CAM will be the planned visual explanation method, with an explicit error state if a map cannot be generated. No measured performance or completed implementation is claimed in this proposal.
+
+\section{Dataset and Data Governance}
+\label{sec:data}
+\subsection{Selected Source and Label Interpretation}
+The selected source will be the Kaggle \emph{Chest X-Ray Images (Pneumonia)} distribution\cite{mooney}. It is associated with pediatric radiographs described in the source study\cite{kermany}. The downloaded release, retrieval date, directory layout, and applicable usage conditions will be recorded. Dataset characteristics will not be assumed to transfer to adult populations, other hospitals, or different image-acquisition conditions.
+
+The source layout contains Normal and Pneumonia directories. Pneumonia subtypes will be derived from the original filename tokens indicating bacterial or viral labels. For example, the parser will interpret the subtype token in a filename such as \texttt{person1\_bacteria\_1.jpeg}; it will not assign an etiological label from visual inspection. A normal image will retain the Normal label. Unrecognized, incomplete, or conflicting names will be logged for review rather than assigned a guessed subtype.
+
+The data inventory will report counts by original directory, derived class, and final inclusion status. Approximate counts from a public description will not be substituted for verified local counts. A conversion to three labels will not create additional images, and multiple processed versions of the same source will not be counted as independent patients. Course eligibility will be checked against the instructor's restricted-dataset document before final dataset approval; availability on Kaggle alone will not establish permission.
+
+\subsection{Integrity Checks and Audit Records}
+Every file will be checked for readability, image dimensions, channel count, numeric type, and a valid class assignment. Files that cannot be decoded will receive a documented exclusion reason. Source files will remain unchanged. An audit manifest will link each image to its original filename, derived label, provisional group key, inclusion decision, split membership, and prepared-image path.
+
+Exact duplicate checks will use a Secure Hash Algorithm 256-bit (SHA-256) digest of a consistent decoded-pixel representation that includes dimensions and data type. This will distinguish image identity from file metadata: two differently named or encoded files can contain the same decoded pixels. An identical image assigned conflicting classes will require review. Such conflicts will not be resolved by selecting whichever label improves validation performance.
+
+Near-duplicate screening will complement exact matching because recompression, resizing, or small geometric changes may alter pixel hashes. A compact perceptual screening stage will limit the number of expensive pairwise comparisons. Flagged pairs will be inspected, and decisions will be retained in the audit. The absence of flagged pairs will not be interpreted as proof that all images are independent.
+
+\subsection{Why Correlation Will Be Used}
+Normalized cross-correlation (NCC) will be used for similarity inspection, not to classify an image as bacterial or viral. For equal-sized grayscale inspection images $A$ and $B$, a centered coefficient will be computed as\cite{corr}:
+\begin{equation}
+r=\frac{\sum_i(A_i-\bar{A})(B_i-\bar{B})}
+{\sqrt{\sum_i(A_i-\bar{A})^2\sum_i(B_i-\bar{B})^2}}.
+\label{eq:ncc}
+\end{equation}
+Here, $i$ indexes pixel positions and the bars denote image means. A high positive value indicates similar spatial intensity variation, but does not establish that the images depict the same patient. Constant images can make the denominator zero; such cases will be marked undefined instead of receiving an artificial similarity score. Misalignment can reduce correlation even for related images.
+
+\subsection{Development and Test Partitioning}
+The original test membership will be retained. The original training and small validation folders will form a development pool, from which approximately 20\% will be reserved for validation. The remainder will be used for training. This is a development-pool allocation, not a new 80/20 split of the complete dataset.
+
+The allocation will aim to preserve class representation while keeping provisional image groups together. Filename-derived keys can help detect repeated images or related records, but they will not be assumed to be globally verified patient identifiers across all classes. When authoritative patient identifiers are unavailable, the report will describe the procedure as \emph{group-aware} and explicitly state that patient independence is unverified. The proportion assigned to validation may differ slightly from its target because groups will not be fragmented to achieve an exact percentage.
+
+When an exact duplicate spans a development subset and the original test set, the development-side copy will be excluded according to a documented rule. Original test records will be retained in the primary evaluation. If test-internal duplicates are found, a secondary deduplicated subset will be reported transparently. The two summaries will not be described as independent test cohorts.
+
+\section{Proposed System Architecture}
+Figure~\ref{fig:workflow} shows the planned training and deployment paths. Both will share the image-preparation function. In the development path, audit and partition records will determine the images available for fitting weights and choosing a checkpoint. The final model package will then be loaded by the application without retraining when a user selects an image.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+ box/.style={draw,rounded corners=2pt,align=center,font=\small,
+ text width=3.2cm,minimum height=1.05cm,inner sep=5pt},
+ arrow/.style={-{Latex[length=2mm]},thick},node distance=0.75cm and 0.8cm]
+\node[box,fill=blue!6] (data) {Selected CXR dataset\\File and label audit};
+\node[box,fill=blue!6,right=of data] (split) {Fixed membership\\Train / validation / test};
+\node[box,fill=blue!6,right=of split] (prep) {Shared preprocessing\\Function $P$};
+\node[box,fill=blue!6,right=of prep] (train) {ResNet-50 training\\Validation checkpoint};
+\node[box,fill=green!7,below=of data] (upload) {User uploads a CXR\\File validation};
+\node[box,fill=green!7,right=of upload] (appPrep) {The same function $P$\\Model-defined settings};
+\node[box,fill=green!7,right=of appPrep] (infer) {Saved model inference\\Three class scores};
+\node[box,fill=green!7,right=of infer] (result) {Prediction and summary\\Grad-CAM overlay};
+\draw[arrow] (data)--(split);\draw[arrow] (split)--(prep);\draw[arrow] (prep)--(train);
+\draw[arrow] (upload)--(appPrep);\draw[arrow] (appPrep)--(infer);\draw[arrow] (infer)--(result);
+\draw[arrow,dashed] (train.south west)--node[above,sloped,font=\scriptsize]{locked model package}(infer.north east);
+\end{tikzpicture}
+\caption{Planned development (upper row) and desktop inference (lower row). Training will use only the training subset; validation will select the checkpoint. Test images will be processed only for final evaluation after model selection is fixed. Dashed transfer denotes the saved model, not a second training branch.}
+\label{fig:workflow}
+\end{figure*}
+
+The model package will contain network weights, the class order, preprocessing parameters, input scaling, data-manifest identity, training configuration, and selection information. These elements will form a contract between training and deployment. A valid network file with an incorrect class order can still yield a misleading interface; therefore, metadata integrity will be tested alongside numerical inference.
+
+\section{Image Preprocessing and Its Rationale}
+\label{sec:preprocess}
+\subsection{Grayscale Conversion and Intensity Scaling}
+Images will be decoded into a consistent grayscale representation. For an unsigned $b$-bit image, initial scaling will use
+\begin{equation}
+I_{\mathrm{norm}}=\frac{I}{2^b-1}.
+\label{eq:scale}
+\end{equation}
+Thus, 8-bit and 16-bit images will use denominators 255 and 65535, respectively. The operation will map the storage range to $[0,1]$ rather than stretch each image's minimum and maximum independently. Avoiding automatic per-image min--max stretching will prevent an additional, undocumented contrast transformation.
+
+Unexpected floating-point ranges, non-finite values, and unsupported image types will be checked explicitly. A color-encoded image will be converted to grayscale, but this will not be interpreted as removing every text or acquisition artifact. Burned-in annotations can remain and will be considered during qualitative error inspection.
+
+\subsection{Aspect-Ratio-Preserving Resizing}
+The network input will be $224\times224$ pixels. This size will provide a practical input compatible with the planned backbone and a limited memory budget. It will not be claimed to preserve every diagnostically relevant detail or to be a clinically optimal resolution.
+
+For source height $H$, width $W$, and target side $S=224$, the scale and resized dimensions will be
+\begin{equation}
+s=\frac{S}{\max(H,W)},\quad
+H'=\operatorname{round}(sH),\quad
+W'=\operatorname{round}(sW).
+\label{eq:resize}
+\end{equation}
+Bilinear interpolation with antialiasing during downsampling will be used. Directly stretching every source to a square could alter anatomical proportions, whereas a center crop could discard peripheral anatomy. Integer rounding will introduce only the small aspect-ratio discrepancy associated with discrete pixel dimensions; the chosen transformation will be recorded.
+
+\subsection{Local Contrast Enhancement}
+Contrast-limited adaptive histogram equalization (CLAHE) will be applied to the resized anatomical image before square padding. CLAHE will adjust local intensity distributions rather than apply a single global mapping\cite{zuiderveld}. The planned MATLAB settings will be \texttt{NumTiles=[8 8]}, \texttt{ClipLimit=0.01}, and a uniform target distribution\cite{clahe}. Eight-by-eight will refer to the number of contextual regions, not an eight-pixel filter kernel.
+
+The intended benefit will be a more consistent representation of local contrast. However, enhancement can also emphasize noise, text, and boundaries. It will not be asserted that a particular appearance uniquely identifies bacterial or viral disease. MATLAB's clip-limit scale will be used explicitly: numerical values from an OpenCV configuration will not be transferred as though the implementations used identical conventions. The settings will be recorded as initial choices, and inappropriate enhancement observed during development will prompt a documented revision before final testing.
+
+\subsection{Mild Gaussian Smoothing}
+After local contrast adjustment, a Gaussian filter will reduce small intensity fluctuations that enhancement may emphasize. Its spatial weighting will follow
+\begin{equation}
+G(x,y)\propto\exp\!\left[-\frac{x^2+y^2}{2\sigma^2}\right],
+\label{eq:gauss}
+\end{equation}
+with normalized kernel weights and an initial $\sigma=0.5$ pixels at the resized resolution. A $3\times3$ kernel will be used, consistent with MATLAB's default size rule $2\lceil2\sigma\rceil+1$ for this value\cite{gaussian}. The expectation will be mild smoothing rather than aggressive blur; fine structures may still be attenuated, which will be checked on development examples.
+
+\subsection{Padding and Boundary Handling}
+Centered zero padding will place the processed $H'\times W'$ image on a $224\times224$ canvas. If a padding difference is odd, the extra row or column will be assigned consistently to the lower or right side. For example, a $1000\times1500$ image would become approximately $149\times224$, leaving 37 rows above and 38 below. This is an illustrative geometric calculation, not a measurement from an experiment.
+
+Square padding, Gaussian boundary handling, and padding inside convolutional layers will be distinguished. The Gaussian filter will use replicated boundary pixels to avoid introducing artificial dark neighbors during filtering. Square zero padding will be added afterward to satisfy the input shape. Internal network padding will remain part of the backbone architecture.
+
+The padding fraction will be logged as
+\begin{equation}
+q_{\mathrm{pad}}=1-\frac{H'W'}{S^2}.
+\end{equation}
+Large or class-associated padding patterns can become shortcuts. Logging this quantity and inspecting errors will support awareness of that risk; padding will not be claimed to remove acquisition bias.
+
+\subsection{Storage and Network Input Agreement}
+Prepared images may be stored as 16-bit Portable Network Graphics (PNG) files for traceability. Quantization will use $Q=\operatorname{round}(65535I_{\mathrm{norm}})$, and reconstruction will use $Q/65535$. The ideal rounding error is at most $0.5/65535$, apart from floating-point effects. Files will be read back to verify dimensions, type, and content. Higher output bit depth will not create information absent from the source.
+
+For the pretrained network, the grayscale plane will be replicated into three channels. The expected scale and input-layer normalization of the actual MATLAB network will be inspected\cite{matlabnet}. If the network expects a $[0,255]$ range, the prepared values will be mapped accordingly. An additional ImageNet mean/standard-deviation transform will not be applied blindly on top of a network's built-in normalization. An automated comparison will require the cached-image path and the raw-upload path to generate equivalent network inputs within the stated quantization tolerance.
+
+\section{Segmentation and Feature Representation}
+\label{sec:segmentation}
+\subsection{Segmentation Decision}
+The required pipeline will use the complete prepared radiograph. Lung-field segmentation will not be a mandatory component because the selected image-classification release will not be assumed to provide validated lung masks. Introducing a segmenter would create a separate labeling, training, and verification task. An inaccurate mask could exclude an opaque lung region or peripheral anatomy and propagate its error into the classifier.
+
+Simple thresholding followed by keeping the two largest components will not be treated as a reliable substitute for validated masks. Exposure variation, background structures, connected lung fields, and dense opacities can break that assumption. Morphological hole filling can repair some binary regions but does not establish that the resulting boundary is anatomically correct. For the same reason, arbitrary morphology radii will not be included without a validation plan.
+
+\subsection{Learned Features Within the Classifier}
+A convolutional neural network (CNN) will learn image features as part of the classification model. Convolutional blocks will create progressively transformed representations, and the final representation will feed a three-output classification layer. There will be no claim that each learned feature corresponds to a particular radiological sign.
+
+Hand-crafted texture extraction and a second classical classifier will not be required. This will avoid a separate feature scaling, feature-selection, and hyperparameter-search pipeline. The objective will be a maintainable image-to-label application rather than an extensive benchmark. Correlation screening in Section~\ref{sec:data} will remain an image-quality and duplication tool, not an alternative feature-extraction branch.
+
+
+\subsection{Planned Feature Representation}
+The classifier will use learned deep features, not a fixed list of manually measured disease signs. With the standard ResNet-50 backbone and a $224\times224$ input, the final spatial representation is expected to contain $7\times7\times2048$ activations. Global average pooling will reduce each channel to one value, producing a 2048-dimensional feature vector before the three-output fully connected layer\cite{he}. The loaded MATLAB graph and activation dimensions will be checked rather than inferred from a layer name alone.
+
+Table~\ref{tab:features} lists the representation levels and their relationship to grayscale radiographs. These are intended capabilities of convolutional representations, not guarantees that specific channels will encode specific pathology. No channel will be named ``bacterial feature'' or ``viral feature'' without evidence. The pooled vector will remain inside the classifier; it will not feed an additional support vector machine or random forest.
+
+\begin{table}[t]
+\caption{Feature Representation and Intended Role}
+\label{tab:features}
+\centering\small
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{0.28\columnwidth}Y@{}}
+\toprule
+Representation & Relationship to the images and use \\
+\midrule
+Early convolution responses & Local grayscale transitions, edges and gradients; possible inputs to higher-level patterns, also sensitive to ribs and text. \\
+Intermediate responses & Combinations of local textures and contrast patterns across neighborhoods; no fixed texture-to-etiology rule. \\
+Late spatial feature maps & Broad spatial configurations learned from the training labels; retained for Grad-CAM before pooling. \\
+2048 pooled values & Global average of each final feature channel; compact learned representation for the three-class head. \\
+Three output scores & Softmax-normalized classifier outputs in fixed Normal/Bacterial/Viral order; not handcrafted image features. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Morphological Operations: Explicit Decision}
+Erosion, dilation, opening, closing, and binary hole filling will not be applied to the classifier input. Such operations normally modify shapes or clean a segmentation mask; this project has no validated binary lung mask to clean. Applying an arbitrary structuring element to grayscale radiographs could erase fine structures or enlarge bright regions without evidence that this helps the three labels. Consequently, no morphology radius will be selected simply to add another image-processing technique. Centered padding, resizing, Gaussian smoothing, and convolutional feature extraction are separate operations and will not be described as mathematical morphology. This decision keeps the input transformation reproducible and avoids an unvalidated segmentation dependency.
+
+\section{ResNet-50 Training Plan}
+\label{sec:training}
+\subsection{Backbone Choice and Transfer Learning}
+ResNet-50 will be the primary backbone because it has established pretrained weights, residual connections, and direct MATLAB support\cite{he,matlabnet}. In a residual block, the basic relationship is $\mathbf{y}=F(\mathbf{x})+\mathbf{x}$, with a projection when dimensions require it. These connections support optimization of a deep representation\cite{he}; they do not guarantee good performance or prevent overfitting on a limited dataset.
+
+ImageNet-pretrained weights will initialize the network. The classification output will be adapted to three categories in the fixed order Normal, Bacterial, Viral. All learnable parameters will initially be fine-tuned at a low learning rate. This will allow the representation to adapt to radiographs without assuming that the original network already recognizes pneumonia. Missing pretrained weights will cause an explicit setup failure rather than a silent change to random initialization.
+
+\begin{table}[t]
+\caption{Initial Training and Preprocessing Configuration}
+\label{tab:params}
+\centering\small
+\begin{tabularx}{\columnwidth}{@{}p{0.30\columnwidth}Y@{}}
+\toprule
+Setting & Proposed value and role \\
+\midrule
+Backbone & ImageNet-pretrained ResNet-50; three outputs \\
+Input & $224\times224$; aspect ratio preserved \\
+Contrast & CLAHE, $8\times8$ tiles, MATLAB clip limit 0.01 \\
+Smoothing & Gaussian $\sigma=0.5$ pixels; $3\times3$ kernel \\
+Batch size & 8; initial memory-conscious choice \\
+Optimizer & Adam; initial learning rate $10^{-4}$ \\
+Training budget & Initially 10 epochs; adequacy checked on validation \\
+Loss & Class-weighted cross-entropy \\
+Validation & Approximately once per epoch; best macro-F1 checkpoint \\
+Augmentation & Rotation $\pm5^\circ$; translation $\pm4$ pixels per axis \\
+Shuffle / seed & Shuffle each epoch; initial seed 42 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Why These Initial Hyperparameters?}
+Table~\ref{tab:params} specifies the starting configuration. Adam (adaptive moment estimation) will use estimates of gradient moments to adapt parameter updates\cite{adam}. The initial moment-decay factors will be 0.9 and 0.999; the implementation configuration will record these explicitly. A learning rate of $10^{-4}$ will be a cautious fine-tuning starting point, not a value derived as optimal for this dataset. A batch size of eight will aim to limit memory consumption. Actual memory will include activations, gradients, and optimizer state, not only the saved weight file.
+
+An epoch means one traversal of the training data; an iteration means one optimizer update from a mini-batch. With $N$ training images and batch size $B$, there will be approximately $\lceil N/B\rceil$ updates per epoch, subject to the configured handling of the final partial batch. The actual update count will be taken from the training log rather than inferred solely from an ideal formula.
+
+Ten epochs will be an initial resource budget that allows learning curves to be inspected. If validation performance is still improving at that boundary, a limited extension may be considered before opening the test set. If training improves while validation worsens, increasing the epoch count alone will not be the default response. The team will inspect possible overfitting, input errors, and learning-rate behavior. Every revision will be recorded, and the checkpoint with the highest validation macro-F1 will be restored. Automated early stopping will not be claimed unless it is implemented and tested.
+
+\subsection{Class-Weighted Objective}
+For $K=3$ classes, $N$ training examples, and $n_c$ training examples in class $c$, initial weights will be
+\begin{equation}
+w_c=\frac{N}{K n_c}.
+\label{eq:weights}
+\end{equation}
+The loss for an example with true class $y$ and predicted score $p_y$ will be $-w_y\log(p_y)$. Only training counts will determine the weights. This will increase the contribution of less frequent classes without using test-label frequencies to shape the objective. It can also amplify noisy minority labels, so label auditing will remain necessary.
+
+The three output scores will be normalized using softmax. Their sum will be approximately one, but this normalization will not make them calibrated clinical probabilities. Class order will be checked explicitly in the training targets, output metadata, evaluation code, and user interface.
+
+\subsection{Training-Only Data Augmentation}
+Small rotations of up to $5^\circ$ and translations of up to four pixels in either direction will be applied during training. The intention will be tolerance to modest positioning differences without strong anatomical distortion. The transformed examples will be inspected for unintended cropping and boundary artifacts. Horizontal and vertical flips will not be included in the initial configuration because orientation and side markers need careful handling.
+
+Augmentation will occur after partitioning and only in the training stream. Validation, test, and application inference will use deterministic preprocessing. Augmented views will not increase the claimed number of independent patients. An initial small technical run will check the device, loss, input size, and save/reload path before a full training run; its score will not be used as evidence of final predictive performance.
+
+\section{Evaluation and Model Release Criteria}
+\label{sec:evaluation}
+\subsection{Checkpoint Selection and Final Test}
+Validation data will determine the checkpoint and any necessary development revisions. Once the network, preprocessing, and metadata are fixed, a selection record will identify the model used for final testing. The original test membership will then be evaluated without further tuning. Previous exposure to this test set, if applicable, will be disclosed rather than describing it as never previously seen.
+
+Test errors may inform a discussion of limitations. They will not be used to tune a replacement model and then report the same set as an independent final evaluation. If further development is necessary after testing, the revised study will acknowledge the loss of independence and the need for a new evaluation set. Filename-based grouping will likewise not be presented as proof of patient-wise independence.
+
+\subsection{Metrics and Their Interpretation}
+The confusion matrix will use actual classes as rows and predicted classes as columns, always in the same three-label order. For class $c$, treating the other labels as the negative group, precision and recall will be
+\begin{equation}
+P_c=\frac{TP_c}{TP_c+FP_c},\qquad
+R_c=\frac{TP_c}{TP_c+FN_c}.
+\end{equation}
+Here, $TP_c$, $FP_c$, and $FN_c$ denote true positives, false positives, and false negatives for that class. The primary metric will be
+\begin{equation}
+F_{1,c}=\frac{2P_cR_c}{P_c+R_c},\qquad
+F_{1,\mathrm{macro}}=\frac{1}{3}\sum_c F_{1,c}.
+\end{equation}
+Overall accuracy and balanced accuracy, defined as the mean of the three recalls, will accompany macro-F1. Per-class counts will remain visible. Undefined denominators will use a documented convention, and an unsupported class will not silently disappear from a macro average.
+
+Macro-F1 will give each class equal weight and help reveal a model that performs poorly on a smaller class despite acceptable total accuracy. Precision will describe how often a predicted label is correct; recall will describe how many examples of a true label are retrieved. These measures will describe performance within the evaluated data, not clinical utility. A minimum clinical operating threshold will not be invented after seeing results.
+
+\subsection{Error Analysis and Practical Performance}
+Correct and incorrect cases will be inspected using a stated sampling rule. The analysis will consider subtype confusion, low-contrast inputs, unusual padding fractions, and visible annotations. Such associations will be described as observations, not proof of a causal mechanism. The team will not preassign specific explanation-map shapes to bacterial or viral cases.
+
+Model-file size, training duration, and single-image inference time will be recorded with hardware and software versions. Inference timing will distinguish first-load overhead from repeated predictions. If uncertainty intervals are added, their resampling unit will be disclosed; patient-level intervals will require verified patient identifiers. Extensive model-comparison significance testing will not be required because the primary scope is one deployed classifier.
+
+\begin{table}[t]
+\caption{Verification Gates Before Application Delivery}
+\label{tab:gates}
+\centering\small
+\begin{tabularx}{\columnwidth}{@{}p{0.27\columnwidth}Y@{}}
+\toprule
+Gate & Required evidence \\
+\midrule
+Data integrity & Valid labels, readable files, recorded duplicate decisions, frozen membership \\
+Input consistency & Correct dimensions/range; equivalence of cached and raw-image preparation \\
+Model persistence & Save/reload predictions agree within a specified numerical tolerance \\
+Metric correctness & Hand-checkable examples confirm class order and metric calculations \\
+Test protocol & Model identified before test inference; results linked to the same model \\
+Application & Upload, cancel, invalid-file handling, prediction and export work coherently \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Desktop Application and Visual Explanation}
+\label{sec:application}
+\subsection{MATLAB User Workflow}
+The interface will be developed with MATLAB App Designer. A model-loading stage will validate the saved package, including label order and preprocessing settings. The user will then select a supported image file. The interface will show the original image and its prepared version, display the three class scores, and identify the highest-scoring label as the model prediction.
+
+Invalid files, unavailable model weights, and inference failures will produce clear messages. After a new upload fails, the previous image's result will not remain displayed as though it belonged to the new input. Cancelling a file selection will leave the interface in a consistent state. These interactions will be tested because a mathematically valid model can still be undermined by misleading interface behavior.
+
+\subsection{Result Summary and Reproducibility}
+The exported summary will include the selected input identifier, timestamp, model identity, class ordering, scores, chosen label, and preprocessing description. It will distinguish model scores from clinical probabilities and identify the intended pediatric research scope. Images will not be sent to an external service by default. The user will control whether a local report includes the image itself.
+
+\subsection{Grad-CAM Saliency Map}
+Gradient-weighted class activation mapping (Grad-CAM) will be the selected saliency visualization\cite{gradcam,matlabcam}. The target will default to the predicted class; the interface may also show either alternative class with an explicit label. The last spatial feature layer before global pooling will be selected after inspecting the loaded ResNet-50 graph. For class score $y^c$ and feature channel $A^k$, the map will follow
+\begin{equation}
+\alpha_k^c=\frac{1}{Z}\sum_{i,j}\frac{\partial y^c}{\partial A^k_{ij}},\qquad
+L^c=\operatorname{ReLU}\!\left(\sum_k\alpha_k^c A^k\right),
+\end{equation}
+where $Z$ is the number of spatial positions and ReLU is the rectified linear unit that retains positive values. MATLAB's \texttt{gradCAM} interface will be checked against the installed release, and the selected feature and score layers will be recorded.
+
+The coarse map will be resized to the prepared canvas for display. Padding offsets will be removed before a map is overlaid on the original image; the remaining image region will be resized back to the source geometry. Display normalization will be identified as relative importance, not a probability scale. A constant or invalid map will trigger an explanation-unavailable message rather than a misleading colored overlay.
+
+Grad-CAM will not provide a lesion mask or establish the biological cause of an image pattern. No expected focal-bacterial or diffuse-viral map shape will be enforced. Correct and incorrect cases from each class will be inspected using a recorded sampling rule. Separate raw-gradient saliency or SmoothGrad methods will not be added to the required workflow; Grad-CAM supplies one manageable, class-specific view. A visualization failure will leave the saved classifier prediction intact and visibly mark the missing map.
+
+\section{Implementation Resources and Risk Controls}
+\label{sec:implementation}
+\subsection{Software and Execution Environment}
+The implementation will use MATLAB, Image Processing Toolbox for image transformations, and Deep Learning Toolbox for network adaptation and inference. Graphics processing unit (GPU) execution will additionally require Parallel Computing Toolbox and a compatible device/software environment. Central processing unit (CPU) execution will be a slower fallback rather than an invisible switch during a reported GPU run.
+
+Environment checks will verify that the requested pretrained weights can actually be loaded, not merely that a function name exists. A short technical run will check execution and storage before the main training budget is used. Disk-space estimates will account for prepared images, temporary files, model checkpoints, and logs. The exact storage requirement will be estimated from representative files because PNG compression varies with image content.
+
+\subsection{Risk Controls}
+The main data risks will be uncertain subtype labels, repeated images, unverified patient identity, and acquisition-related shortcuts. These will be addressed by transparent auditing, conservative grouping, unchanged primary test membership, and error inspection. None of these steps will establish full independence when the required metadata are absent.
+
+The main modeling risks will be loss of subtle detail during resizing or smoothing, overfitting during fine-tuning, and weak separation between bacterial and viral labels. Development-time visual checks, class-specific validation measures, and checkpoint selection will guide limited revisions. Additional methods will not be added solely to make the proposal appear more sophisticated. An unsuccessful performance outcome will still be reported accurately, with the application described as needing further development.
+
+\section{Expected Deliverables and Conclusion}
+The planned deliverables will be a documented MATLAB source project, a traceable data-preparation manifest, a trained three-output ResNet-50 package, a final evaluation report, and a desktop application for image upload and prediction. Supporting materials will include configuration files, a usage guide, limitations, and checked Grad-CAM examples. Training data will not be unnecessarily duplicated in the software archive.
+
+\begin{thebibliography}{12}
+\bibitem{kermany} D. S. Kermany \emph{et al.}, ``Identifying medical diagnoses and treatable diseases by image-based deep learning,'' \emph{Cell}, vol. 172, no. 5, pp. 1122--1131.e9, 2018, doi: 10.1016/j.cell.2018.02.010.
+\bibitem{mooney} P. Mooney, ``Chest X-Ray Images (Pneumonia),'' Kaggle. [Online]. Available: \url{https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia}. Accessed: Dec. 14, 2026.
+\bibitem{swingler} G. H. Swingler, ``Radiologic differentiation between bacterial and viral lower respiratory infection in children: A systematic literature review,'' \emph{Clinical Pediatrics}, vol. 39, no. 11, pp. 627--633, 2000.
+\bibitem{corr} MathWorks, ``corr2: 2-D correlation coefficient.'' [Online]. Available: \url{https://www.mathworks.com/help/images/ref/corr2.html}. Accessed: Dec. 14, 2026.
+\bibitem{zuiderveld} K. Zuiderveld, ``Contrast limited adaptive histogram equalization,'' in \emph{Graphics Gems IV}. Academic Press, 1994, pp. 474--485.
+\bibitem{clahe} MathWorks, ``adapthisteq: Contrast-limited adaptive histogram equalization.'' [Online]. Available: \url{https://www.mathworks.com/help/images/ref/adapthisteq.html}. Accessed: Dec. 14, 2026.
+\bibitem{gaussian} MathWorks, ``imgaussfilt: 2-D Gaussian filtering of images.'' [Online]. Available: \url{https://www.mathworks.com/help/images/ref/imgaussfilt.html}. Accessed: Dec. 14, 2026.
+\bibitem{matlabnet} MathWorks, ``imagePretrainedNetwork: Pretrained neural network for images.'' [Online]. Available: \url{https://www.mathworks.com/help/deeplearning/ref/imagepretrainednetwork.html}. Accessed: Dec. 14, 2026.
+\bibitem{he} K. He, X. Zhang, S. Ren, and J. Sun, ``Deep residual learning for image recognition,'' in \emph{Proc. IEEE CVPR}, 2016, pp. 770--778, doi: 10.1109/CVPR.2016.90.
+\bibitem{adam} D. P. Kingma and J. Ba, ``Adam: A method for stochastic optimization,'' in \emph{Proc. ICLR}, 2015. [Online]. Available: \url{https://arxiv.org/abs/1412.6980}.
+\bibitem{matlabcam} MathWorks, ``gradCAM: Explain network predictions using Grad-CAM. [Online]. Available: \url{https://www.mathworks.com/help/deeplearning/ref/gradcam.html}. Accessed: Dec. 14, 2026.
+\bibitem{gradcam} R. R. Selvaraju, M. Cogswell, A. Das, R. Vedantam, D. Parikh, and D. Batra, ``Grad-CAM: Visual explanations from deep networks via gradient-based localization,'' in \emph{Proc. IEEE ICCV}, 2017, pp. 618--626, doi: 10.1109/ICCV.2017.74.
+\end{thebibliography}
+\end{document}

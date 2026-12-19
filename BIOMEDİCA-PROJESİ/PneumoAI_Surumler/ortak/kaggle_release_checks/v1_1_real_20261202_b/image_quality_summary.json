@@ -1,0 +1,25 @@
+{
+  "Total": 5856,
+  "Measured": 5856,
+  "ReviewRequired": 2802,
+  "ByClass": [
+    {
+      "Class": "Normal",
+      "ReviewRequired": 1369,
+      "MeanIntensity": 0.48091813287475932,
+      "MeanStd": 0.24025708745720262
+    },
+    {
+      "Class": "Bacterial",
+      "ReviewRequired": 610,
+      "MeanIntensity": 0.47676686268273016,
+      "MeanStd": 0.20911655984550928
+    },
+    {
+      "Class": "Viral",
+      "ReviewRequired": 823,
+      "MeanIntensity": 0.49098606570327513,
+      "MeanStd": 0.232475595322936
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "Id": "20261205_004_depolama_incelemesi",
+  "Tarih": "5 Aralık 2026",
+  "Baslik": "Bilgisayar depolama ve uygulama envanteri",
+  "Yapilan": "Klasör/dosya boyutları ve kurulu uygulama kayıtları okundu. Depolama HTML/Markdown raporu, temizlik adayı ve boyut CSV listeleri oluşturuldu. Hiçbir dosya silinmedi veya uygulama kaldırılmadı.",
+  "Dogrulama": "1.565.213 dosya boyutu tarandı; 539 erişim hatası ve 132 reparse girdisi atlandı. Normal Store envanter sorgusu erişim engeli verdi; izinli salt okunur sorguyla envanter alındı. GTA V120,32 GiB; FC26 58,77 GiB; VALORANT33,13 GiB. FC26 çift kaydı aynı klasöre bağlı; Office365 dil kayıtları aynı klasörde.",
+  "AcikKalan": "Kullanılmayan uygulama olduğu kullanıcı tarafından doğrulanmalı. Boyutlar mantıksal; üst/alt klasörler çakışır, hepsi toplanamaz. Kişisel videolar ve 16,23 GiB kullanıcı .git geçmişi doğrudan silinemez. Temizlik uygulanmadı.",
+  "SonrakiAdim": "Depolama raporundan kullanıcı tercihine göre temizlik adayları seçilebilir. Önce kullanıcı V2 sonucu doğrulaması tamamlanacak.",
+  "DurumOzeti": "Disk inceleme raporu depolama_20261205/DEPOLAMA_RAPORU.html içinde hazır. Hiçbir temizlik yapılmadı. Kullanıcının V2 tekrar üretimi COMPLETED; manifest kontrolü geçti, tam piksel karşılaştırması sürüyor. Model eğitilmedi."
+}

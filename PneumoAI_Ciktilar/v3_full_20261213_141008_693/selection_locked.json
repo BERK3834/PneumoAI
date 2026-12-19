@@ -1,0 +1,9 @@
+{
+  "Architecture": "resnet50",
+  "Method": "clahe_gaussian",
+  "ValidationMacroF1": 0.83309597321880435,
+  "ModelSHA256": "22d56ee8d49739c4b2ac8c82704400b08e88da1a3af19c06b888fbd704c0acab",
+  "ChosenBeforeTest": true,
+  "Rule": "macroF1 descending, balanced accuracy descending, preset order",
+  "Mode": "full"
+}

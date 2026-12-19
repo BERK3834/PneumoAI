@@ -1,0 +1,10 @@
+{
+  "ExactHashOverlap": 0,
+  "FilenameGroupOverlap": 0,
+  "CrossClassExactConflicts": 0,
+  "CrossSplitDHashCandidates": 306671,
+  "PHashShortlisted": 3754,
+  "SSIMAndNCCEvaluated": 400,
+  "DetailedEvaluationCapped": true,
+  "HighSimilarityReviewPairs": 0
+}

@@ -1,0 +1,29 @@
+V3 candidate 1 / 1 | resnet50 | baseline | pilot
+    Iteration    Epoch    TimeElapsed    LearnRate    TrainingLoss    ValidationLoss    TrainingmacroF1    ValidationmacroF1
+    _________    _____    ___________    _________    ____________    ______________    _______________    _________________
+            0        0       00:00:08       0.0001                            1.7129                                 0.12698
+            1        1       00:00:09       0.0001          1.0966                              0.24242                     
+            5        2       00:00:12       0.0001         0.37806           0.86999            0.86667               0.2959
+            8        2       00:00:17       0.0001         0.18623           0.73473                  1              0.52821
+Training stopped: Max epochs completed
+V3 COMPLETED | pilot | 1 candidates | test images: 0
+Output: C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_pilot_20261211_235101_552
+
+ans = 
+
+  struct with fields:
+
+                        Version: '3.0'
+                           Mode: "pilot"
+                   ModelTrained: 1
+                   TrainingRows: 36
+                 ValidationRows: 18
+                 CandidateCount: 1
+           SelectedArchitecture: "resnet50"
+                 SelectedMethod: "baseline"
+            TestImagesEvaluated: 0
+         DeduplicatedTestImages: 0
+                ReleaseEligible: 0
+    PatientIndependenceVerified: 0
+             ClinicalValidation: 0
+

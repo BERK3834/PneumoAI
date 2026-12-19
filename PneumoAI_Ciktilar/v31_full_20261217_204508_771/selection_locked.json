@@ -1,0 +1,11 @@
+{
+  "Candidate": {
+    "Architecture": "resnet50",
+    "Method": "baseline",
+    "MacroF1": 0.82420247056624973,
+    "BalancedAccuracy": 0.82923065697789111,
+    "Model": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v31_full_20261217_204508_771\\resnet50_baseline\\model.mat"
+  },
+  "BeforeTest": true,
+  "HistoricalTestExposure": true
+}

@@ -1,0 +1,32 @@
+{
+  "UserOutput": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v2_kendim_20261205_153639_v2",
+  "Status": "PASS",
+  "ImageFiles": 16131,
+  "IdenticalDecodedPixelSHA256ToPrevious": 16131,
+  "Format": "224x224 I;16",
+  "ManifestRows": 5856,
+  "FrozenSplitPreserved": true,
+  "OriginalTest": 624,
+  "DeduplicatedTest": 618,
+  "Summary": {
+    "Accepted": 5377,
+    "GeneratedPNGs": 16131,
+    "TargetSize": 224,
+    "OriginalTest": 624,
+    "AdditionalDeduplicatedTest": 618,
+    "SplitPreserved": true,
+    "SourcePixelHashesVerified": 5377,
+    "AllPNGRoundTripsVerified": true,
+    "MaxNormalizationError": 7.68899917602539e-06,
+    "ModelTrained": false,
+    "ReviewRequired": true,
+    "Methods": [
+      "baseline",
+      "clahe",
+      "clahe_gaussian"
+    ]
+  },
+  "DiskFreeBytes": 12265189376,
+  "MatlabRerun": false,
+  "Note": "PNG whole-file SHA differs due to tIME metadata (first differing file inspected). All decoded image pixel SHA256 values match. No training."
+}

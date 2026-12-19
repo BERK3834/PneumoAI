@@ -1,0 +1,13 @@
+{Error using assert
+Expected ONE chest_xray root with train/test and NORMAL/PNEUMONIA. If multiple copies exist, pass the intended root directly to run_project. Found: 0
+
+Error in cxr.pipeline>findRoot (line 199)
+assert(isscalar(candidates),'cxr:Root','Expected ONE chest_xray root with train/test and NORMAL/PNEUMONIA. If multiple copies exist, pass the intended root directly to run_project. Found: %d',numel(candidates));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in cxr.pipeline (line 9)
+root=findRoot(dataDir);
+     ^^^^^^^^^^^^^^^^^
+Error in run_tests (line 29)
+out1=fullfile(base,'v1'); r1=cxr.pipeline(fullfile(base,'dataset'),out1,false);
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

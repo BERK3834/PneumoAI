@@ -1,0 +1,10 @@
+{
+  "zip_crc": "PASS",
+  "internal_sha256": "PASS",
+  "required_files": "PASS",
+  "raw_data_bundled": false,
+  "core_v1_v2_equal": true,
+  "entry_point_modes_correct": true,
+  "matlab_runtime": "NOT_COMPLETED",
+  "matlab_static_diagnostics": 0
+}

@@ -1,0 +1,10 @@
+{
+  "Id": "20261205_003_disk_dolmasi",
+  "Tarih": "5 Aralık 2026",
+  "Baslik": "Kullanıcının V2 tekrar çalıştırmasında disk alanı doldu",
+  "Yapilan": "Kullanıcı yarım kalan v2_kendim_20261205_153639 klasörünü sildi ve C sürücüsünde 10 GB boşalttığını bildirdi. C sürücüsü ve ilgili çıktı klasörleri salt okunur kontrol edildi.",
+  "Dogrulama": "C: Free=11,321,692,160 bytes (~10.5 GiB). Yarım klasör yok. Önceki Desktop/PneumoAI_Ciktilar/v2_20261205 STATUS COMPLETED ve mevcut çıktı korunmuş.",
+  "AcikKalan": "Gerçek çalıştırmanın tekrar denenmesi gerekiyor. Yaklaşık 1 GB çıktı üretimi bekleniyor; yazma sırasında boş alanın izlenmesi önerilir. V2 işlemi bu raporlama adımında tekrar çalıştırılmadı.",
+  "SonrakiAdim": "Kullanıcı v2_kendim_20261205_153639_v2 adlı yeni çıktı yolunu kullanarak yalnız gerçek run_v2 komutunu çalıştırabilir. Sonuç SUMMARY ve STATUS ile doğrulanmalı.",
+  "DurumOzeti": "Önceki tamamlanmış V2 duruyor. Diskte ~10.5 GiB boş alan. Yarım kullanıcı klasörü silinmiş. Gerçek V2'yi yeni klasöre tekrar üretmek için hazır; henüz yeniden çalıştırılmadı."
+}

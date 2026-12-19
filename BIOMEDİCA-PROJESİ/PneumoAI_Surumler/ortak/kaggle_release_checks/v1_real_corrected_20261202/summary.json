@@ -1,0 +1,47 @@
+{
+  "DatasetRoot": "C:\\Users\\ASUS\\Desktop\\archive\\chest_xray",
+  "OutputDir": "C:\\Users\\ASUS\\Documents\\ChatGPT\\BIOMEDİCA-PROJESİ\\PneumoAI_Surumler\\ortak\\kaggle_release_checks\\v1_real_corrected_20261202",
+  "Seed": 42,
+  "ValidationTarget": 0.2,
+  "RawImages": 5856,
+  "Accepted": 5377,
+  "Excluded": 479,
+  "NearDuplicateCandidates": 653522,
+  "CrossSplitCandidates": 306671,
+  "ModelTrained": false,
+  "UnverifiedNearPairs": 653516,
+  "ExactPairsInNearScreen": 6,
+  "NearScreenMeaning": "Coarse dHash candidate PAIRS, not confirmed duplicate images; no automatic exclusions",
+  "GroupPolicy": "Conservative shared filename number; not verified patient identity",
+  "FilenameGroupExclusions": 453,
+  "TestRowsWithDuplicateNote": 12,
+  "Classes": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "Counts": [
+    [
+      1081,
+      1735,
+      989
+    ],
+    [
+      267,
+      433,
+      248
+    ],
+    [
+      234,
+      242,
+      148
+    ]
+  ],
+  "CountRows": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "ActualValidationFraction": 0.19945297706711551,
+  "ReviewRequired": true
+}

@@ -1,0 +1,2 @@
+Kaggle ZIP dosyasını açın. chest_xray klasörünü buraya koyun. Dosya adlarını değiştirmeyin. train / val / test içindeki NORMAL ve PNEUMONIA klasörleri korunmalı. Gerçek veri bu pakette yoktur.
+https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia

@@ -1,0 +1,6 @@
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tpc6c67022_84b4_4c5b_9040_8379971db293\v1
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tpc6c67022_84b4_4c5b_9040_8379971db293\v2
+V1.1 COMPLETED | 55 images | 0 detailed similarity pairs
+PASS: synthetic audit, three labels, deterministic grouped splits, duplicate/conflict/corrupt handling, original test preservation, v2 PNG round-trip, padding, source protection, failure guards.

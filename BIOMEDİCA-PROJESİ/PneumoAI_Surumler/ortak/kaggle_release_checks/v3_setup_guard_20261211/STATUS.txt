@@ -1,0 +1,1 @@
+FAILED: p3:Setup Pretrained weights/toolboxes missing. See environment.json and KURULUM_TR.md.

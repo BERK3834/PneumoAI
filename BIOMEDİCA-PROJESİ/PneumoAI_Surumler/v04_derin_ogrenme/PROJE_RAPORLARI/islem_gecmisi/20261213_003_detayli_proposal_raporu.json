@@ -1,0 +1,10 @@
+{
+  "Id": "20261213_003_detayli_proposal_raporu",
+  "Tarih": "13 Aralık 2026",
+  "Baslik": "Ayrıntılı proposal ve tüm proje planlaması raporu hazırlandı",
+  "Yapilan": "13 Aralık 2026: Kullanıcının ayrıntılı proposal isteği için 22 bölümlü, 24 sayfalık, yaklaşık 6245 sözcüklük PneumoAI_Detayli_Proposal_Planlama_TR.pdf oluşturuldu. Aynı içeriğin Markdown ve HTML kopyaları da verildi. Veri seti seçimi dışındaki süreçler öneri/gelecek zaman diliyle anlatıldı; geçmiş deney sonucu, sürüm anlatımı ve 7 dakika sınırı kullanılmadı. Veri denetimi, bölünme, filtre/padding mekaniği, alternatifler, ResNet karşılaştırması, eğitim, değerlendirme, uygulama, test, risk ve grup iş planı kapsandı. Bu bir dokümantasyon işlemidir; gerçek eğitim durumu değişmedi.",
+  "Dogrulama": "ReportLab üretimi exit0; pypdf ile 24 sayfa, Türkçe karakterler ve öneri kapsamı kontrolü PASS. 24 sayfanın tamamı pdftoppm ile render edildi; üç temas sayfasında tüm sayfa düzenleri görsel incelendi; belirgin taşma/kesilme görülmedi. Kanıtlar PROJE_RAPORLARI/proposal_detayli_kontrol_20261213/validation.json ve contact_1-3.png. PDF 138765 bayt. MATLAB eğitimi veya kod testi çalıştırılmadı.",
+  "AcikKalan": "Grup/yazar bilgileri, dersin yasaklı veri listesi teyidi ve resmî IEEE şablonuna nihai aktarım gerekir. Belge uzun teknik rapordur; IEEE biçimli teslim makalesi değildir. Gerçek projede son kayda göre tam eğitim sürücü çökmesi çözülmüş değildir.",
+  "SonrakiAdim": "Kullanıcı ayrıntılı raporu inceleyip proposal içeriğinde kullanır; nihai şablon ve grup bilgileri tamamlanır. Teknik proje devamı ayrı kayıtlı noktadan sürdürülür.",
+  "DurumOzeti": "24 sayfalık ayrıntılı proposal planlama PDF, Markdown ve HTML hazır. Geçmiş başarı anlatımı içermez; tüm önerilen yöntemlerin gerekçe, mekanizma, risk ve doğrulaması açıklandı. Gerçek proje durumu korunuyor; yeni eğitim veya kurulum yapılmadı."
+}

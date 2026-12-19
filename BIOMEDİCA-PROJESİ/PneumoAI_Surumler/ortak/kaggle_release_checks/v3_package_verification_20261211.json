@@ -1,0 +1,10 @@
+{
+  "Passed": true,
+  "Files": 38,
+  "Bytes": 47378,
+  "SHA256": "68bf4076a2fe28d4b2686c428687bfcabe76c8f42c0924d014ed8ef598c57256",
+  "RawDataIncluded": false,
+  "TrainedPneumoniaModelIncluded": false,
+  "SyntheticModelIncluded": false,
+  "CRCAndMemberHashesVerified": true
+}

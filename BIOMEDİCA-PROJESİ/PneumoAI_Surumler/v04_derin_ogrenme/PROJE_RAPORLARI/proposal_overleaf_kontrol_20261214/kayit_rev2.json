@@ -1,0 +1,10 @@
+{
+  "Id": "20261214_002_proposal_rev2",
+  "Tarih": "14 Aralık 2026",
+  "Baslik": "Proposal Rev2: zaman planı kaldırıldı, özellik ve Grad-CAM planı netleştirildi",
+  "Yapilan": "## 14 Aralık 2026 — Proposal Rev2\n\nZaman çizelgesi ve Team Responsibilities and Acceptance kaldırıldı. Hedef yerel MATLAB eğitim uygulaması; hastanede kullanım hedefi yok. Tek ResNet-50, CLAHE/Gaussian, Adam 1e-4/batch 8/başlangıç 10 epoch ve Grad-CAM netleştirildi. Öğrenilen özellik tablosu ve 2048 boyutlu havuzlama açıklaması eklendi; morfoloji doğrulanmış maske/gereksinim olmadığı için kullanılmayacak. Paket: PROJE_RAPORLARI/PneumoAI_Overleaf_Proposal_Rev2_20261214.zip; 7 sayfa/12 kaynak, PDF ve ZIP doğrulandı. Bunlar proposal planıdır; MATLAB kodu ve gerçek eğitim durumu değiştirilmedi. Önceki dosyalar korundu.\n\n",
+  "Dogrulama": "Tectonic exit 0; 7 sayfa render ve görsel kontrol; 12 kaynak eşleşti; overfull/tanımsız atıf yok; ZIP CRC ve dosya bayt eşitliği geçti. Underfull/font uyarıları belgede açıklandı.",
+  "AcikKalan": "Ekip kimlik yer tutucuları ve ders veri seti izin kontrolü. Plan ayarlarının gerçek deney doğrulaması bu belge işleminin kapsamı dışında.",
+  "SonrakiAdim": "Rev2 ZIP Overleaf Upload Project ile açılacak; main.tex, pdfLaTeX. V4 yazılım entegrasyonu ayrı iş olarak bekliyor.",
+  "DurumOzeti": "Rev2 7 sayfalık ileriye dönük proposal hazır. Zaman/iş bölümü yok; tek ResNet-50, özellik tablosu, morfoloji kararı ve Grad-CAM mekanizması var. Önceki V3 eğitim kaydı geçerli, bu işlem eğitim başlatmadı."
+}

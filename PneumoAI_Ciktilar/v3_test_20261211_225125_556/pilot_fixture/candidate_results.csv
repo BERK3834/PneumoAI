@@ -1,0 +1,2 @@
+Architecture,Method,ValidationMacroF1,ValidationBalancedAccuracy,TrainingSeconds,ModelFile
+synthetic_tiny,baseline,1,1,11.0513736,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_test_20261211_225125_556\pilot_fixture\synthetic_tiny_baseline\model.mat

@@ -1,0 +1,22 @@
+{
+  "Seed": 42,
+  "ValidationTarget": 0.2,
+  "ImageSize": [
+    224,
+    224
+  ],
+  "Resize": "bilinear_antialias",
+  "Pad": "center_zero",
+  "Intensity": "im2single fixed bit-depth scaling [0,1]",
+  "CLAHEClipLimit": 0.01,
+  "CLAHETiles": [
+    8,
+    8
+  ],
+  "GaussianSigma": 0.5,
+  "Storage": "uint16 PNG; reload with im2single",
+  "PreprocessEnabled": false,
+  "OriginalValPolicy": "pool with original train, then grouped validation",
+  "NearDuplicateThreshold": 5,
+  "NearDuplicateMethod": "64-bit dHash review only"
+}

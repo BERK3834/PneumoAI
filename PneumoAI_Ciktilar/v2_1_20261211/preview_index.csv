@@ -1,0 +1,11 @@
+RowA,RowB,DHashDistance,PHashDistance,PathA,PathB,ClassA,ClassB,SplitA,SplitB,CrossSplit,SSIM,NCC,NCCDefined,HighSimilarity,ManualReviewRequired,HumanReviewed,PreviewFile
+2303,4871,4,8,train\PNEUMONIA\person1177_virus_2001.jpeg,train\PNEUMONIA\person547_bacteria_2294.jpeg,Viral,Bacterial,train,train,0,0.721147894859314,0.821752999917556,1,0,0,0,pair_01.png
+3658,3660,3,8,train\PNEUMONIA\person257_bacteria_1195.jpeg,train\PNEUMONIA\person257_bacteria_1197.jpeg,Bacterial,Bacterial,train,train,0,0.714374840259552,0.947830083242296,1,0,0,0,pair_02.png
+2414,5605,3,8,train\PNEUMONIA\person1238_bacteria_3194.jpeg,train\PNEUMONIA\person870_bacteria_2792.jpeg,Bacterial,Bacterial,validation,validation,0,0.699853181838989,0.940426936496484,1,0,0,0,pair_03.png
+280,2414,2,6,test\PNEUMONIA\person114_bacteria_546.jpeg,train\PNEUMONIA\person1238_bacteria_3194.jpeg,Bacterial,Bacterial,test,validation,1,0.682719707489014,0.928544915487012,1,0,0,0,pair_04.png
+2414,4769,5,8,train\PNEUMONIA\person1238_bacteria_3194.jpeg,train\PNEUMONIA\person520_bacteria_2204.jpeg,Bacterial,Bacterial,validation,train,1,0.678510367870331,0.932641392507028,1,0,0,0,pair_05.png
+4622,4647,3,6,train\PNEUMONIA\person487_virus_991.jpeg,train\PNEUMONIA\person491_virus_997.jpeg,Viral,Viral,train,train,0,0.675259172916412,0.951532430823229,1,0,0,0,pair_06.png
+4534,4574,5,8,train\PNEUMONIA\person465_bacteria_1981.jpeg,train\PNEUMONIA\person473_bacteria_2018.jpeg,Bacterial,Bacterial,validation,train,1,0.668302178382874,0.887886683888797,1,0,0,0,pair_07.png
+2953,5750,4,8,train\PNEUMONIA\person1463_virus_2516.jpeg,train\PNEUMONIA\person955_bacteria_2880.jpeg,Viral,Bacterial,train,train,0,0.657558858394623,0.926004852514438,1,0,0,0,pair_08.png
+403,4730,3,6,test\PNEUMONIA\person159_bacteria_746.jpeg,train\PNEUMONIA\person511_bacteria_2152.jpeg,Bacterial,Bacterial,test,train,1,0.655262410640717,0.897136025206758,1,0,0,0,pair_09.png
+403,4906,4,8,test\PNEUMONIA\person159_bacteria_746.jpeg,train\PNEUMONIA\person555_bacteria_2325.jpeg,Bacterial,Bacterial,test,train,1,0.64485090970993,0.912188822946648,1,0,0,0,pair_10.png

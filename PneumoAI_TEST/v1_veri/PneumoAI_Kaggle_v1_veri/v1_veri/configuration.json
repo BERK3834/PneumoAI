@@ -1,0 +1,13 @@
+{
+  "DHashMax": 5,
+  "PHashMax": 8,
+  "SSIMReviewMinimum": 0.90,
+  "NCCReviewMinimum": 0.90,
+  "MaximumDetailedPairs": 400,
+  "QualityDarkMean": 0.08,
+  "QualityBrightMean": 0.92,
+  "QualityLowStd": 0.04,
+  "QualityBlurLaplacianVariance": 0.0002,
+  "QualitySmallMinDimension": 128,
+  "QualityBlackBorderFraction": 0.30
+}

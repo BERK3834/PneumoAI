@@ -1,0 +1,4 @@
+Class,GroupCount,mean_PaddingFraction
+Bacterial,2410,0.320189315352696
+Normal,1582,0.190677487809283
+Viral,1385,0.334437854564208

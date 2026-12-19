@@ -1,0 +1,2 @@
+Architecture,Method,ValidationMacroF1,ValidationBalancedAccuracy,TrainingSeconds,ModelFile
+resnet50,baseline,0.528205128205128,0.555555555555556,20.4133382,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_pilot_20261211_235101_552\resnet50_baseline\model.mat

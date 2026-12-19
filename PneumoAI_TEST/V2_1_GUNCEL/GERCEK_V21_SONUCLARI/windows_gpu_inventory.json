@@ -1,0 +1,12 @@
+[
+  {
+    "Name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "DriverVersion": "32.0.15.9200",
+    "AdapterRAM": 4293918720
+  },
+  {
+    "Name": "Intel(R) UHD Graphics",
+    "DriverVersion": "32.0.101.6790",
+    "AdapterRAM": 2147479552
+  }
+]

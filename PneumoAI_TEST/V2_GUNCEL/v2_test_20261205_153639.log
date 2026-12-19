@@ -1,0 +1,7 @@
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tpb5f6d113_6957_49d5_a439_89e64598c511\v1
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tpb5f6d113_6957_49d5_a439_89e64598c511\v2
+V2 COMPLETED | 50 sources | 150 PNGs
+Output: C:\Users\ASUS\AppData\Local\Temp\tpb5f6d113_6957_49d5_a439_89e64598c511\frozen_v2
+PASS: synthetic audit, three labels, deterministic grouped splits, duplicate/conflict/corrupt handling, original test preservation, v2 PNG round-trip, padding, source protection, failure guards.

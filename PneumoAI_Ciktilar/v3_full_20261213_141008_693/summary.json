@@ -1,0 +1,15 @@
+{
+  "Version": "3.0",
+  "Mode": "full",
+  "ModelTrained": true,
+  "TrainingRows": 3805,
+  "ValidationRows": 948,
+  "CandidateCount": 6,
+  "SelectedArchitecture": "resnet50",
+  "SelectedMethod": "clahe_gaussian",
+  "TestImagesEvaluated": 624,
+  "DeduplicatedTestImages": 618,
+  "ReleaseEligible": true,
+  "PatientIndependenceVerified": false,
+  "ClinicalValidation": false
+}

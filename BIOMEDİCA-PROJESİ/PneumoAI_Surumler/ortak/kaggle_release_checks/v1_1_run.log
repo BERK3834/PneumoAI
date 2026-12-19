@@ -1,0 +1,18 @@
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tpa66bc122_8d17_413a_b23e_43c08c5d1ac9\v1
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tpa66bc122_8d17_413a_b23e_43c08c5d1ac9\v2
+PASS: synthetic audit, three labels, deterministic grouped splits, duplicate/conflict/corrupt handling, original test preservation, v2 PNG round-trip, padding, source protection, failure guards.
+{Error using matlab.internal.math.imfilter
+Invalid data type. Second argument must be a double array specifying a multidimensional filter h.
+
+Error in imfilter (line 3)
+b = matlab.internal.math.imfilter(args{:});
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_v1_1>audit (line 45)
+    L=imfilter(g,single([0 1 0;1 -4 1;0 1 0]),'replicate');
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_v1_1 (line 11)
+    audit(datasetRoot,v1Output,reviewOutput);
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

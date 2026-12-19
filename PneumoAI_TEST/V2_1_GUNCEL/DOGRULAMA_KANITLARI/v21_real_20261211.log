@@ -1,0 +1,78 @@
+V2.1 source audit 500 / 5377
+V2.1 source audit 1000 / 5377
+V2.1 source audit 1500 / 5377
+V2.1 source audit 2000 / 5377
+V2.1 source audit 2500 / 5377
+V2.1 source audit 3000 / 5377
+V2.1 source audit 3500 / 5377
+V2.1 source audit 4000 / 5377
+V2.1 source audit 4500 / 5377
+V2.1 source audit 5000 / 5377
+V2.1 detailed pairs 100 / 3754
+V2.1 detailed pairs 200 / 3754
+V2.1 detailed pairs 300 / 3754
+V2.1 detailed pairs 400 / 3754
+V2.1 detailed pairs 500 / 3754
+V2.1 detailed pairs 600 / 3754
+V2.1 detailed pairs 700 / 3754
+V2.1 detailed pairs 800 / 3754
+V2.1 detailed pairs 900 / 3754
+V2.1 detailed pairs 1000 / 3754
+V2.1 detailed pairs 1100 / 3754
+V2.1 detailed pairs 1200 / 3754
+V2.1 detailed pairs 1300 / 3754
+V2.1 detailed pairs 1400 / 3754
+V2.1 detailed pairs 1500 / 3754
+V2.1 detailed pairs 1600 / 3754
+V2.1 detailed pairs 1700 / 3754
+V2.1 detailed pairs 1800 / 3754
+V2.1 detailed pairs 1900 / 3754
+V2.1 detailed pairs 2000 / 3754
+V2.1 detailed pairs 2100 / 3754
+V2.1 detailed pairs 2200 / 3754
+V2.1 detailed pairs 2300 / 3754
+V2.1 detailed pairs 2400 / 3754
+V2.1 detailed pairs 2500 / 3754
+V2.1 detailed pairs 2600 / 3754
+V2.1 detailed pairs 2700 / 3754
+V2.1 detailed pairs 2800 / 3754
+V2.1 detailed pairs 2900 / 3754
+V2.1 detailed pairs 3000 / 3754
+V2.1 detailed pairs 3100 / 3754
+V2.1 detailed pairs 3200 / 3754
+V2.1 detailed pairs 3300 / 3754
+V2.1 detailed pairs 3400 / 3754
+V2.1 detailed pairs 3500 / 3754
+V2.1 detailed pairs 3600 / 3754
+V2.1 detailed pairs 3700 / 3754
+V2.1 COMPLETED | 5377 sources verified | 3754 detailed pairs | 0 review candidates
+Output: C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v2_1_20261211
+
+ans = 
+
+  struct with fields:
+
+                              Version: '2.1'
+                              RawRows: 5856
+                             Accepted: 5377
+            SourcePixelHashesVerified: 5377
+              ExistingPNGPathsChecked: 16131
+                 PNGPixelsRevalidated: 0
+                        GeneratedPNGs: 0
+                         OriginalTest: 624
+           AdditionalDeduplicatedTest: 618
+                       SplitPreserved: 1
+                      DHashCandidates: 653522
+    ExactPairsExcludedFromNearScoring: 6
+                     PHashShortlisted: 3754
+               DetailedPairsEvaluated: 3754
+             DetailedEvaluationCapped: 0
+                  HighSimilarityPairs: 0
+        HighSimilarityCrossSplitPairs: 0
+                    UndefinedNCCPairs: 0
+                   QualityReviewFlags: 2802
+                  AutomaticExclusions: 0
+                   HumanPairsReviewed: 0
+                       ReviewRequired: 1
+                         ModelTrained: 0
+

@@ -1,0 +1,1 @@
+Goruntu yukleme uygulamasi icin dataset kopyasi gerekli degildir.

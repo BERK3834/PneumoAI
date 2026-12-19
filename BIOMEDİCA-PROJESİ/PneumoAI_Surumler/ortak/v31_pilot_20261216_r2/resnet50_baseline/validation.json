@@ -1,0 +1,48 @@
+{
+  "Classes": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "Confusion": [
+    [
+      6,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      2
+    ]
+  ],
+  "Accuracy": 0.5,
+  "MacroF1": 0.4427015250544663,
+  "BalancedAccuracy": 0.5,
+  "Precision": [
+    0.54545454545454541,
+    0.33333333333333331,
+    0.5
+  ],
+  "Recall": [
+    1,
+    0.16666666666666666,
+    0.33333333333333331
+  ],
+  "F1": [
+    0.70588235294117652,
+    0.22222222222222221,
+    0.4
+  ],
+  "Support": [
+    6,
+    6,
+    6
+  ],
+  "ZeroDenominatorPolicy": "Zero; all fixed classes remain in macro average"
+}

@@ -1,0 +1,1 @@
+Veri kopyalamayın. V3 mevcut V2 PNG ve V2.1 denetim klasörlerini parametre olarak kullanır.

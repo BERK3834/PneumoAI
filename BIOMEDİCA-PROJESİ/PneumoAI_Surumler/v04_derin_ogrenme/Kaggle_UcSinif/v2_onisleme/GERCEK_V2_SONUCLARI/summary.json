@@ -1,0 +1,18 @@
+{
+  "Accepted": 5377,
+  "GeneratedPNGs": 16131,
+  "TargetSize": 224,
+  "OriginalTest": 624,
+  "AdditionalDeduplicatedTest": 618,
+  "SplitPreserved": true,
+  "SourcePixelHashesVerified": 5377,
+  "AllPNGRoundTripsVerified": true,
+  "MaxNormalizationError": 7.68899917602539E-6,
+  "ModelTrained": false,
+  "ReviewRequired": true,
+  "Methods": [
+    "baseline",
+    "clahe",
+    "clahe_gaussian"
+  ]
+}

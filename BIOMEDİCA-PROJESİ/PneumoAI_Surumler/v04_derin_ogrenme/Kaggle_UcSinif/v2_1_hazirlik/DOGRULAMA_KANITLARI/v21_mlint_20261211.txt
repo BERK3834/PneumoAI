@@ -1,0 +1,17 @@
+MATLAB files: 14
+Exit code: 0
+Issue count: 0
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\run_tests.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\run_v2.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\run_v21_tests.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\run_v21.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\check_disk.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\environment_info.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\hash_pixels.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\image_hashes.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\label.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\pipeline.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\preprocess.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\read_image.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\review_config.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_1_hazirlik\+cxr\similarity.m ==========

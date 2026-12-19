@@ -1,0 +1,15 @@
+PASS synthetic mask failure gate; no real reference annotation.
+PASS V3.1: preprocessing, features, deterministic fallback, ROC ties/perfect/missing class. No real training.
+SKIP SVM integration: Statistics toolbox unavailable.
+annotate_masks_v31.m
+     id                                    message                                  fix    line    column
+    _____    ___________________________________________________________________    ___    ____    ______
+
+    ALIGN    This keyword might not be aligned with its matching END on line 13.     0      11     2    3
+
+svm.m
+     id                                    message                                  fix    line     column 
+    _____    ___________________________________________________________________    ___    ____    ________
+
+    ALIGN    This keyword might not be aligned with its matching END on line 24.     0      20     24    26
+

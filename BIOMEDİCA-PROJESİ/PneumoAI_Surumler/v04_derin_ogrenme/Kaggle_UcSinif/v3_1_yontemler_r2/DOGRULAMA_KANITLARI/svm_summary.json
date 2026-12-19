@@ -1,0 +1,9 @@
+{
+  "StatisticsInstalled": true,
+  "SyntheticTestsPassed": true,
+  "RealSVMPilotPassed": true,
+  "TrainingRows": 36,
+  "ValidationRows": 18,
+  "TestImages": 0,
+  "SavedPredictionVerified": true
+}

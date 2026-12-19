@@ -1,0 +1,4 @@
+Architecture,Method,MacroF1,BalancedAccuracy,Model
+resnet18,enhanced,0.821197179322517,0.829979913638831,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v31_full_20261217_204508_771\resnet18_enhanced\model.mat
+resnet50,enhanced,0.815896552919744,0.821549110788003,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v31_full_20261217_204508_771\resnet50_enhanced\model.mat
+resnet50,baseline,0.82420247056625,0.829230656977891,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v31_full_20261217_204508_771\resnet50_baseline\model.mat

@@ -1,0 +1,14 @@
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tp2a25f3ab_ee33_4f44_bf05_70cff2a8ed2a\v1
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tp2a25f3ab_ee33_4f44_bf05_70cff2a8ed2a\v2
+{Error using assert
+V1 and V1.1 rows/splits differ.
+
+Error in run_v2 (line 17)
+assert(isequal(T(:,{'Path','Class','Split','Status'}),Q(:,{'Path','Class','Split','Status'})),'cxr:AuditMismatch','V1 and V1.1 rows/splits differ.');
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_tests (line 72)
+frozen=fullfile(base,'frozen_v2'); rr=run_v2(root,out1,review,frozen,64);
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

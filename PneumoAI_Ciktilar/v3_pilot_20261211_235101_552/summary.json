@@ -1,0 +1,15 @@
+{
+  "Version": "3.0",
+  "Mode": "pilot",
+  "ModelTrained": true,
+  "TrainingRows": 36,
+  "ValidationRows": 18,
+  "CandidateCount": 1,
+  "SelectedArchitecture": "resnet50",
+  "SelectedMethod": "baseline",
+  "TestImagesEvaluated": 0,
+  "DeduplicatedTestImages": 0,
+  "ReleaseEligible": false,
+  "PatientIndependenceVerified": false,
+  "ClinicalValidation": false
+}

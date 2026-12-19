@@ -1,0 +1,10 @@
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tpce924081_43f9_42a7_aa18_499d1e547fc9\v1
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tpce924081_43f9_42a7_aa18_499d1e547fc9\v2
+V2 COMPLETED | 50 sources | 150 PNGs
+Output: C:\Users\ASUS\AppData\Local\Temp\tpce924081_43f9_42a7_aa18_499d1e547fc9\frozen_v2
+V2.1 COMPLETED | 50 sources verified | 0 detailed pairs | 0 review candidates
+Output: C:\Users\ASUS\AppData\Local\Temp\tpce924081_43f9_42a7_aa18_499d1e547fc9\v21
+PASS: synthetic audit, three labels, deterministic grouped splits, duplicate/conflict/corrupt handling, original test preservation, v2 PNG round-trip, padding, source protection, failure guards.
+PASS V2.1: frozen inputs, changed-source rejection, no-overwrite, disk guard, candidate coverage, transformations, undefined NCC, dHash collision.

@@ -1,0 +1,4 @@
+Class,Original,Accepted,Excluded,ExcludedPercent,Train,Validation,Test,FilenameGroupExcluded
+Normal,1583,1582,1,0.0631711939355654,1081,267,234,0
+Bacterial,2780,2410,370,13.3093525179856,1735,433,242,352
+Viral,1493,1385,108,7.2337575351641,989,248,148,101

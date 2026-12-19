@@ -1,0 +1,10 @@
+{
+  "Id": "20261213_002_v3_tam_egitim",
+  "Tarih": "13 Aralık 2026",
+  "Baslik": "V3 altı adaylı gerçek eğitim ve test tamamlandı",
+  "Yapilan": "13 Aralık 2026: v3_full_20261213_141008_693 tamamlandı. Altı aday, 3805 eğitim/948 doğrulama; seçilen ResNet-50 clahe_gaussian doğrulama makro F1=0.8330959732. 624 test: doğruluk=0.7948717949, makro F1=0.7876707941. Sınıf F1 Normal=0.8374384/Bacterial=0.8343558/Viral=0.6912181; viral precision=0.595122. 618 ek test raporu ve selected_model.mat mevcut. Önceki sürücü çökmesi bu çalışmada tekrarlanmadı; kök nedenin kalıcı çözüldüğü kanıtlanmadı. Hasta bağımsızlığı ve klinik doğrulama yok. Sonraki aşama V4 masaüstü uygulaması; test sonuçlarına göre model ayarı yapılmayacak.",
+  "Dogrulama": "Kullanıcı günlüğü, candidate_results.csv, test_metrics.json ve çıktı dosya listesi okundu. selected_model.mat 90623372 bayt. Bu incelemede MATLAB eğitimi veya model yeniden yükleme testi yapılmadı.",
+  "AcikKalan": "V4 arayüz/integrasyon, hasta bağımsızlığı ve dış klinik geçerlilik. Viral tahmin kesinliği sınırlı. Tek koşu sonuçları istatistiksel üstünlük kanıtlamaz.",
+  "SonrakiAdim": "Seçilmiş modelle V4 görüntü yükleme, aynı ön işleme ve üç sınıflı tahmin arayüzü/integrasyon.",
+  "DurumOzeti": "13 Aralık 2026: v3_full_20261213_141008_693 tamamlandı. Altı aday, 3805 eğitim/948 doğrulama; seçilen ResNet-50 clahe_gaussian doğrulama makro F1=0.8330959732. 624 test: doğruluk=0.7948717949, makro F1=0.7876707941. Sınıf F1 Normal=0.8374384/Bacterial=0.8343558/Viral=0.6912181; viral precision=0.595122. 618 ek test raporu ve selected_model.mat mevcut. Önceki sürücü çökmesi bu çalışmada tekrarlanmadı; kök nedenin kalıcı çözüldüğü kanıtlanmadı. Hasta bağımsızlığı ve klinik doğrulama yok. Sonraki aşama V4 masaüstü uygulaması; test sonuçlarına göre model ayarı yapılmayacak."
+}

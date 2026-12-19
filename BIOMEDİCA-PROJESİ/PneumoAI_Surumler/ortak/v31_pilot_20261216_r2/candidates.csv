@@ -1,0 +1,4 @@
+Architecture,Method,MacroF1,BalancedAccuracy,Model
+resnet18,enhanced,0.658585858585858,0.666666666666667,C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\v31_pilot_20261216_r2\resnet18_enhanced\model.mat
+resnet50,enhanced,0.369312169312169,0.444444444444444,C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\v31_pilot_20261216_r2\resnet50_enhanced\model.mat
+resnet50,baseline,0.442701525054466,0.5,C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\v31_pilot_20261216_r2\resnet50_baseline\model.mat

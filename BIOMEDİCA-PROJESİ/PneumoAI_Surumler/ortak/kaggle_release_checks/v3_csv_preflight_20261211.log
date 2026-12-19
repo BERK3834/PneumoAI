@@ -1,0 +1,23 @@
+  Columns 1 through 9
+
+    {'synthetic_tiny_b…'}    {'Users'}    {'ASUS'}    {'Documents'}    {'ChatGPT'}    {'BIOMED_CA_PROJES_'}    {'PneumoAI_Surumler'}    {'ortak'}    {'kaggle_release_c…'}
+
+  Columns 10 through 13
+
+    {'v3_tests_20261211'}    {'full_fixture'}    {'synthetic_tiny_b…'}    {'model_mat'}
+
+    {'\\'}
+
+     3   Inf
+
+    {'Architecture'}    {'Method'}    {'ValidationMacroF1'}    {'ValidationBalancedAc…'}    {'TrainingSeconds'}    {'ModelFile'}
+
+{Subscripted assignment between dissimilar structures.
+
+Error in p3.environment (line 24)
+    e.Networks(k)=struct('Name',name,'PretrainedWeightsLoaded',loaded,'ErrorIdentifier',id,'Message',message);
+    ^^^^^^^^^^^^^
+Error in run_v3_preflight (line 8)
+    result=p3.environment(["resnet18","resnet50"]);
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

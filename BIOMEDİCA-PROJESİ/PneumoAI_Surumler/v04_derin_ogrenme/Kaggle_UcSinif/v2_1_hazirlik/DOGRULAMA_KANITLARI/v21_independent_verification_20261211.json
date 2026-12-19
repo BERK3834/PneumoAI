@@ -1,0 +1,12 @@
+{
+  "Passed": true,
+  "ManifestRows": 5856,
+  "Accepted": 5377,
+  "CorrectedTestDHashRows": 624,
+  "DetailedPairs": 3754,
+  "SameShortlistAsV11": true,
+  "HighSimilarityPairs": 0,
+  "HighSimilarityCrossSplitPairs": 0,
+  "PreviewFiles": 10,
+  "Limitation": "CSV/identity verification, not a second pixel audit or human duplicate judgement."
+}

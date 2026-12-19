@@ -1,0 +1,43 @@
+Running test_pipeline
+Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tp2ffaeed6_854b_4fab_adf3_55490f344acc\clean_output
+..Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tp2ffaeed6_854b_4fab_adf3_55490f344acc\second_output
+.....
+Done test_pipeline
+__________
+
+  1×7 TestResult array with properties:
+
+    Name
+    Passed
+    Failed
+    Incomplete
+    Duration
+    Details
+
+Totals:
+   7 Passed, 0 Failed, 0 Incomplete.
+   126.8095 seconds testing time.
+
+CHECKCODE pneumo_config.m: 0 issues
+CHECKCODE preprocess_pneumo.m: 1 issues
+         id: 'VERLESSMATLAB'
+    message: 'verLessThan('matlab', ...) is not recommended. With appropriate code changes, use 'isMATLABReleaseOlderThan' instead.'
+        fix: 0
+       line: 5
+     column: [9 19]
+
+CHECKCODE run_preprocessing.m: 0 issues
+CHECKCODE run_tests.m: 0 issues
+CHECKCODE file_hash.m: 0 issues
+CHECKCODE hash_bytes.m: 0 issues
+CHECKCODE read_image.m: 1 issues
+         id: 'ISCL'
+    message: 'To improve performance, use 'isscalar' instead of length comparison.'
+        fix: 1
+       line: 4
+     column: [8 23]
+
+CHECKCODE scan.m: 0 issues
+CHECKCODE transform.m: 0 issues
+CHECKCODE write_json.m: 0 issues
+CHECKCODE test_pipeline.m: 0 issues

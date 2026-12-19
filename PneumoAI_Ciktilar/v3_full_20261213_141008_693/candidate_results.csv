@@ -1,0 +1,7 @@
+Architecture,Method,ValidationMacroF1,ValidationBalancedAccuracy,TrainingSeconds,ModelFile
+resnet18,baseline,0.826500566609592,0.827915670672778,523.7882996,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_full_20261213_141008_693\resnet18_baseline\model.mat
+resnet18,clahe,0.810540136475488,0.821877764356798,483.8609162,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_full_20261213_141008_693\resnet18_clahe\model.mat
+resnet18,clahe_gaussian,0.82241435463556,0.830175473498773,531.4123983,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_full_20261213_141008_693\resnet18_clahe_gaussian\model.mat
+resnet50,baseline,0.810631195854498,0.814737300827962,963.5748329,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_full_20261213_141008_693\resnet50_baseline\model.mat
+resnet50,clahe,0.814017729952686,0.811582161462293,847.2624774,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_full_20261213_141008_693\resnet50_clahe\model.mat
+resnet50,clahe_gaussian,0.833095973218804,0.838460382485835,840.0859787,C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v3_full_20261213_141008_693\resnet50_clahe_gaussian\model.mat

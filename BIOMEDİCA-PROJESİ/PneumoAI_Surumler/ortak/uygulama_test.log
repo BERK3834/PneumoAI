@@ -1,0 +1,53 @@
+Running test_model_app
+....
+================================================================================
+Error occurred in test_model_app/testDesktopWorkflow and it did not run to completion.
+    ---------
+    Error ID:
+    ---------
+    'MATLAB:structRefFromNonStruct'
+    --------------
+    Error Details:
+    --------------
+    Dot indexing is not supported for variables of this type.
+    
+    Error in test_model_app>testDesktopWorkflow (line 60)
+    r=api.GetResult(); verifyEqual(tc,r.ModelVersion,'SYNTHETIC_TEST_ONLY');
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+================================================================================
+.
+Done test_model_app
+__________
+
+Running test_pipeline
+Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tp1ebb5e8e_f2eb_4b7f_ba3c_5c464f5ec9e8\clean_output
+..Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tp1ebb5e8e_f2eb_4b7f_ba3c_5c464f5ec9e8\second_output
+.....
+Done test_pipeline
+__________
+
+Failure Summary:
+
+     Name                                Failed  Incomplete  Reason(s)
+    ===================================================================
+     test_model_app/testDesktopWorkflow    X         X       Errored.
+  1×12 TestResult array with properties:
+
+    Name
+    Passed
+    Failed
+    Incomplete
+    Duration
+    Details
+
+Totals:
+   11 Passed, 1 Failed, 1 Incomplete.
+   24.4577 seconds testing time.
+
+{Error using assert
+One or more tests failed.
+
+Error in run_tests (line 6)
+assert(all([results.Passed]),'Pneumo:TestFailed','One or more tests failed.');
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

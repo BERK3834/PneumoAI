@@ -1,0 +1,61 @@
+TRAINNET: 
+TRAINNETWORK: 
+FITCSVM: 
+                Name                Version       Release            Date      
+    ____________________________    ________    ____________    _______________
+
+    {'Image Processing Toolbox'}    {'25.2'}    {'(R2025b)'}    {'28-Jul-2025'}
+    {'MATLAB'                  }    {'25.2'}    {'(R2025b)'}    {'28-Jul-2025'}
+    {'Simulink'                }    {'25.2'}    {'(R2025b)'}    {'28-Jul-2025'}
+
+Audit: 100 / 2521
+Audit: 200 / 2521
+Audit: 300 / 2521
+Audit: 400 / 2521
+Audit: 500 / 2521
+Audit: 600 / 2521
+Audit: 700 / 2521
+Audit: 800 / 2521
+Audit: 900 / 2521
+Audit: 1000 / 2521
+Audit: 1100 / 2521
+Audit: 1200 / 2521
+Audit: 1300 / 2521
+Audit: 1400 / 2521
+Audit: 1500 / 2521
+Audit: 1600 / 2521
+Audit: 1700 / 2521
+Audit: 1800 / 2521
+Audit: 1900 / 2521
+Audit: 2000 / 2521
+Audit: 2100 / 2521
+Audit: 2200 / 2521
+Audit: 2300 / 2521
+Audit: 2400 / 2521
+Audit: 2500 / 2521
+Preprocessing: 100 / 2505
+Preprocessing: 200 / 2505
+Preprocessing: 300 / 2505
+Preprocessing: 400 / 2505
+Preprocessing: 500 / 2505
+Preprocessing: 600 / 2505
+Preprocessing: 700 / 2505
+Preprocessing: 800 / 2505
+Preprocessing: 900 / 2505
+Preprocessing: 1000 / 2505
+Preprocessing: 1100 / 2505
+Preprocessing: 1200 / 2505
+Preprocessing: 1300 / 2505
+Preprocessing: 1400 / 2505
+Preprocessing: 1500 / 2505
+Preprocessing: 1600 / 2505
+Preprocessing: 1700 / 2505
+Preprocessing: 1800 / 2505
+Preprocessing: 1900 / 2505
+Preprocessing: 2000 / 2505
+Preprocessing: 2100 / 2505
+Preprocessing: 2200 / 2505
+Preprocessing: 2300 / 2505
+Preprocessing: 2400 / 2505
+Preprocessing: 2500 / 2505
+Completed: 2505 images. Output: C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\preprocessed_v1

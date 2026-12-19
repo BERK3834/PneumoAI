@@ -1,0 +1,1 @@
+SETUP_REQUIRED: inspect preflight.json and KURULUM_TR.md; no training performed.

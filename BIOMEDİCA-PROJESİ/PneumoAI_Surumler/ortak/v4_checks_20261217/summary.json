@@ -1,0 +1,12 @@
+{
+  "Passed": true,
+  "ModelSHA256": "67da9f516756f37d488b0144f37174bd2d38cb7b68829caa0b59ecdd593f5f51",
+  "PredictionEquality": true,
+  "GradCAM": true,
+  "Export": true,
+  "BadImageRejected": true,
+  "HashMismatchRejected": true,
+  "HiddenUIConstruction": true,
+  "ManualInteractionTested": false,
+  "ReferenceMasksCompleted": false
+}

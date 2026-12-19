@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "matlab_version": "25.2.0.3150157 (R2025b) Update 4",
+  "created_at": "2026-11-27 00:32:00",
+  "config": {
+    "DatasetDir": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Preprocessing_MATLAB\\PneumoAI_MATLAB\\dataset\\v6",
+    "OutputDir": "C:\\Users\\ASUS\\Documents\\ChatGPT\\BIOMEDİCA-PROJESİ\\PneumoAI_Surumler\\ortak\\preprocessed_v1",
+    "Variants": [
+      "baseline",
+      "clahe",
+      "clahe_gaussian"
+    ],
+    "TargetSize": [
+      224,
+      224
+    ],
+    "ValidationFraction": 0.2,
+    "Seed": 42,
+    "ClipLimit": 0.01,
+    "NumTiles": [
+      8,
+      8
+    ],
+    "GaussianSigma": 0.5,
+    "ExamplesPerClass": 2,
+    "NearDuplicateDistance": 4
+  },
+  "patient_independence": "unknown; image-level split only",
+  "discovered_files": 2521,
+  "ignored_non_images": 16,
+  "accepted_images": 2505,
+  "near_duplicate_pairs": 29105,
+  "near_duplicate_cross_split_pairs": 15215,
+  "counts": {
+    "training": {
+      "normal": 793,
+      "pneumonia": 802
+    },
+    "validation": {
+      "normal": 198,
+      "pneumonia": 201
+    },
+    "test": {
+      "normal": 256,
+      "pneumonia": 255
+    }
+  },
+  "original_counts": {
+    "training": {
+      "normal": 991,
+      "pneumonia": 1003
+    },
+    "test": {
+      "normal": 256,
+      "pneumonia": 255
+    }
+  },
+  "example_columns": [
+    "baseline reference (resized/padded)",
+    "baseline",
+    "clahe",
+    "clahe_gaussian"
+  ],
+  "normalization": "single [0,1], storage-type scaling; no dataset-fitted statistics",
+  "duplicate_policy": "fail on exact duplicate, label conflict, corrupt or invalid image layout",
+  "split_note": "Custom MATLAB stratified split; not the publisher benchmark_splits.csv",
+  "matlab_toolboxes": [
+    {
+      "Name": "Image Processing Toolbox",
+      "Version": "25.2",
+      "Release": "(R2025b)",
+      "Date": "28-Jul-2025"
+    },
+    {
+      "Name": "MATLAB",
+      "Version": "25.2",
+      "Release": "(R2025b)",
+      "Date": "28-Jul-2025"
+    },
+    {
+      "Name": "Simulink",
+      "Version": "25.2",
+      "Release": "(R2025b)",
+      "Date": "28-Jul-2025"
+    }
+  ]
+}

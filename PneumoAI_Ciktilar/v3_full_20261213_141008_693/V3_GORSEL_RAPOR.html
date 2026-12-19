@@ -1,0 +1,15 @@
+<!doctype html><html lang='tr'><meta charset='UTF-8'><title>PneumoAI V3</title><style>body{font:18px system-ui;max-width:1050px;margin:40px auto;padding:20px}td,th{padding:12px;border-bottom:1px solid #ddd}pre{white-space:pre-wrap}</style><h1>PneumoAI V3 eğitim raporu</h1><p>Pilot, yazılım/eğitim akışı denemesidir. Tam modda model doğrulama verisiyle seçilir; ardından test değerlendirilir.</p><pre>{
+  "Version": "3.0",
+  "Mode": "full",
+  "ModelTrained": true,
+  "TrainingRows": 3805,
+  "ValidationRows": 948,
+  "CandidateCount": 6,
+  "SelectedArchitecture": "resnet50",
+  "SelectedMethod": "clahe_gaussian",
+  "TestImagesEvaluated": 624,
+  "DeduplicatedTestImages": 618,
+  "ReleaseEligible": true,
+  "PatientIndependenceVerified": false,
+  "ClinicalValidation": false
+}</pre><table><tr><th>Mimari</th><th>Ön işleme</th><th>Doğrulama makro F1</th><th>Eğitim saniye</th></tr><tr><td>resnet18</td><td>baseline</td><td>0.8265</td><td>523.8</td></tr><tr><td>resnet18</td><td>clahe</td><td>0.8105</td><td>483.9</td></tr><tr><td>resnet18</td><td>clahe_gaussian</td><td>0.8224</td><td>531.4</td></tr><tr><td>resnet50</td><td>baseline</td><td>0.8106</td><td>963.6</td></tr><tr><td>resnet50</td><td>clahe</td><td>0.814</td><td>847.3</td></tr><tr><td>resnet50</td><td>clahe_gaussian</td><td>0.8331</td><td>840.1</td></tr></table><h2>Orijinal test</h2><p>Doğruluk: 0.7949 — Makro F1: 0.7877 — Dengeli doğruluk: 0.7979</p><p>Karışıklık matrisi: satırlar gerçek, sütunlar tahmin. Sıra Normal / Bacterial / Viral.</p><table><tr><th>Normal</th><td>170</td><td>17</td><td>47</td></tr><tr><th>Bacterial</th><td>2</td><td>204</td><td>36</td></tr><tr><th>Viral</th><td>0</td><td>26</td><td>122</td></tr></table><h2>Ek tekilleştirilmiş test alt kümesi</h2><p>Doğruluk: 0.7945 — Makro F1: 0.7874 — Dengeli doğruluk: 0.7974</p><p>Karışıklık matrisi: satırlar gerçek, sütunlar tahmin. Sıra Normal / Bacterial / Viral.</p><table><tr><th>Normal</th><td>168</td><td>16</td><td>47</td></tr><tr><th>Bacterial</th><td>2</td><td>202</td><td>36</td></tr><tr><th>Viral</th><td>0</td><td>26</td><td>121</td></tr></table><p>Makro F1: üç sınıfın kesinlik/duyarlılık birleşik skorlarının eşit ağırlıklı ortalaması. Ayrıntılar: candidate_results.csv, selection_locked.json ve tam modda test_metrics.json. Sınıf skorları klinik kesinlik yüzdesi değildir. Hasta bağımsızlığı doğrulanmadı.</p></html>

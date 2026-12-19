@@ -1,0 +1,47 @@
+{
+  "MatlabVersion": "25.2.0.3150157 (R2025b) Update 4",
+  "Computer": "PCWIN64",
+  "Toolboxes": [
+    {
+      "Name": "Deep Learning Toolbox",
+      "Version": "25.2",
+      "Release": "(R2025b)",
+      "Date": "28-Jul-2025"
+    },
+    {
+      "Name": "Image Processing Toolbox",
+      "Version": "25.2",
+      "Release": "(R2025b)",
+      "Date": "28-Jul-2025"
+    },
+    {
+      "Name": "MATLAB",
+      "Version": "25.2",
+      "Release": "(R2025b)",
+      "Date": "28-Jul-2025"
+    },
+    {
+      "Name": "Simulink",
+      "Version": "25.2",
+      "Release": "(R2025b)",
+      "Date": "28-Jul-2025"
+    }
+  ],
+  "DeepLearningLicense": true,
+  "ParallelComputingLicense": true,
+  "ImageProcessingLicense": true,
+  "Resnet18Function": "C:\\Program Files\\MATLAB\\R2025b\\toolbox\\nnet\\cnn\\spkgs\\resnet18.m",
+  "ImagePretrainedNetworkFunction": "C:\\Program Files\\MATLAB\\R2025b\\toolbox\\nnet\\cnn\\imagePretrainedNetwork.m",
+  "ModelWeightsLoaded": false,
+  "ModelTrained": false,
+  "DeepLearningInstalled": true,
+  "ParallelComputingInstalled": false,
+  "ImageProcessingInstalled": true,
+  "ResnetAddons": [],
+  "PhysicalMemoryBytes": 1.6780177408E+10,
+  "AvailableMemoryBytes": 3.630723072E+9,
+  "AvailableGPUCount": null,
+  "GPUs": [],
+  "GPUInventoryStatus": "unavailable_parallel_toolbox",
+  "Limitation": "License presence and installed files do not prove a training run or loaded pretrained weights."
+}

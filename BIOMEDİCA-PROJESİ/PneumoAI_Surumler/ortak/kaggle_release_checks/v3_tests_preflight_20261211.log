@@ -1,0 +1,48 @@
+PASS metrics
+V3 candidate 1 / 1 | synthetic_tiny | baseline | pilot
+    Iteration    Epoch    TimeElapsed    LearnRate    TrainingLoss    ValidationLoss    TrainingmacroF1    ValidationmacroF1
+    _________    _____    ___________    _________    ____________    ______________    _______________    _________________
+            0        0       00:00:11         0.01                            10.653                                 0.33333
+            1        1       00:00:11         0.01          11.146                                    0                     
+            3        1       00:00:14         0.01               0                 0            0.66667                    1
+Training stopped: Max epochs completed
+V3 COMPLETED | pilot | 1 candidates | test images: 0
+Output: C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\kaggle_release_checks\v3_tests_20261211\pilot_fixture
+V3 candidate 1 / 2 | synthetic_tiny | baseline | full
+    Iteration    Epoch    TimeElapsed    LearnRate    TrainingLoss    ValidationLoss    TrainingmacroF1    ValidationmacroF1
+    _________    _____    ___________    _________    ____________    ______________    _______________    _________________
+            0        0       00:00:01         0.01                            10.653                                 0.33333
+            1        1       00:00:01         0.01          11.146                                    0                     
+            3        1       00:00:02         0.01               0                 0            0.66667                    1
+Training stopped: Max epochs completed
+V3 candidate 2 / 2 | synthetic_tiny | clahe | full
+    Iteration    Epoch    TimeElapsed    LearnRate    TrainingLoss    ValidationLoss    TrainingmacroF1    ValidationmacroF1
+    _________    _____    ___________    _________    ____________    ______________    _______________    _________________
+            0        0       00:00:01         0.01                            13.018                                       0
+            1        1       00:00:01         0.01          13.802                                    0                     
+            3        1       00:00:01         0.01               0                 0            0.66667                    1
+Training stopped: Max epochs completed
+V3 COMPLETED | full | 2 candidates | test images: 12
+Output: C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\kaggle_release_checks\v3_tests_20261211\full_fixture
+[Warning: This is a pilot/test model; not a completed full experiment.] 
+[> In predict_v3 (line 18)
+In run_v3_tests (line 69)] 
+         PredictedClass: "Normal"
+                Classes: ["Normal"    "Bacterial"    "Viral"]
+                 Scores: [1 0 0]
+           Architecture: "synthetic_tiny"
+                 Method: "baseline"
+           TrainingMode: "synthetic-test"
+        ReleaseEligible: 0
+    ClinicalProbability: 0
+
+[Warning: Column headers from the file were modified to make them valid MATLAB identifiers before creating variable names for the table. The original column headers are
+saved in the VariableDescriptions property.
+Set 'VariableNamingRule' to 'preserve' to use the original column headers as table variable names.] 
+{Error using . (line 231)
+Unrecognized table variable name 'ValidationMacroF1'.
+
+Error in run_v3_tests (line 78)
+assert(abs(selection.ValidationMacroF1-max(R.ValidationMacroF1))<1e-12);
+                                           ^^^^^^^^^^^^^^^^^^^
+} 

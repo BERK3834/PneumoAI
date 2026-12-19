@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Normal",
+    "source": "C:\\Users\\ASUS\\Desktop\\archive\\chest_xray\\train\\NORMAL\\IM-0115-0001.jpeg",
+    "dimensions": [
+      2090,
+      1858
+    ]
+  },
+  {
+    "label": "Bacterial",
+    "source": "C:\\Users\\ASUS\\Desktop\\archive\\chest_xray\\train\\PNEUMONIA\\person1000_bacteria_2931.jpeg",
+    "dimensions": [
+      1152,
+      760
+    ]
+  },
+  {
+    "label": "Viral",
+    "source": "C:\\Users\\ASUS\\Desktop\\archive\\chest_xray\\train\\PNEUMONIA\\person1000_virus_1681.jpeg",
+    "dimensions": [
+      1072,
+      768
+    ]
+  }
+]

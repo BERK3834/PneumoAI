@@ -1,0 +1,16 @@
+# V3 için önerilen deney protokolü — uygulanmadı
+
+Bu dosya hazırlık planıdır. V2.1 hiçbir modeli eğitmez. Kullanıcı V2.1 raporunu inceledikten sonra V3 uygulaması ayrıca başlatılacak.
+
+11 Aralık kontrolü: MATLAB R2025b, Deep Learning Toolbox ve Image Processing Toolbox kurulu. Parallel Computing Toolbox lisans hakkı görünüyor fakat ürün kurulu değil; MATLAB GPU kullanılabilirliği henüz ölçülmedi. Windows RTX 4060 Laptop GPU bildiriyor. ResNet fonksiyonu var, kayıtlı ResNet eklenti listesi boş ve ağırlık yükleme testi yapılmadı. İlk ortam işi bu iki noktayı tamamlamaktır; bu oturumda kurulum yapılmadı.
+
+1. Önce `environment.json` incelenecek: Deep Learning Toolbox, lisans, ResNet-18 destek paketi ve kullanılabilir GPU. Kurulu fonksiyon bulunması ağırlıkların yüklenebildiğini kanıtlamaz. Gereken bir kurulum varsa ücretsiz/lisans kapsamında olduğu doğrulanıp kullanıcıya kısa adımlar verilecek; ekran kontrolü alınmayacak.
+2. Benzerlik ve kalite incelemeleri kayıt altına alınacak. Hasta kimliği belirsizliği, dosya gruplama nedeniyle sınıfa göre farklı dışlama oranları ve padding oranı farkları raporda kalacak. Karar split değiştirirse yeni manifest sürümü ve tüm bağımlı kontroller gerekecek; mevcut split sessizce değiştirilmeyecek.
+3. Ana başlangıç adayı önceden eğitilmiş ResNet-18, üç çıktı Normal/Bacterial/Viral. Gri görüntü üç kanala çoğaltılır. Ağın giriş ölçeği/ağırlıkların beklediği normalizasyon açıkça doğrulanır; uint16 PNG'ye doğrudan `uint8` dönüşümü uygulanmaz. Girdi yolu `manifest_processed.csv` üzerinden seçilir.
+4. Başlangıç pilotu: seed=42, minibatch=16 (bellek yetersizse 8 ve tüm kollarda aynı), en fazla 10 epoch, Adam, başlangıç öğrenme oranı 1e-4. Bunlar donanıma göre kontrol edilecek önerilerdir; denenmiş en iyi ayarlar değildir. Önce yalnız train/validation ile küçük bir pilot yapılır. Üç kol: baseline, CLAHE, CLAHE+Gaussian. Aynı mimari, başlatma, split ve eğitim bütçesi korunur.
+5. Artırma yalnız eğitimde: küçük rotasyon (±5 derece) ve öteleme başlangıç adayı; anatomik yön karışıklığı yaratabilecek dönüşümler başlangıç protokolüne alınmaz. Validation/test'e rastgele artırma uygulanmaz. Sınıf ağırlığı kullanılacaksa yalnız training sayılarından hesaplanır, tüm kollarda aynı yöntem kullanılır.
+6. Ana seçim ölçütü validation macro-F1; beraberlikte dengeli doğruluk ve daha basit ön işleme. Sınıf başına precision/recall/F1, confusion matrix, süre ve model boyutu kaydedilir. Test skorlarıyla ayar yapılmaz. Pilotun ardından birden fazla seed değerlendirmesi kaynaklara göre kararlaştırılır.
+7. Model/ön işleme seçimi kilitlendikten sonra orijinal 624 test değerlendirilir; ek 618 exact-pixel tekilleştirilmiş liste duyarlılık analizi olarak ayrıca sunulur. İki liste ayrı eğitim kümesi veya iki bağımsız test veri seti sayılmaz. Önceki projelerde veri/test kullanım geçmişi raporda açıklanır; bu Kaggle serisinde henüz model eğitilmedi.
+8. İsteğe bağlı görüntü özellikleri + çok sınıflı SVM karşılaştırması, CNN'in katkısını ölçmek içindir. V3 kapsamı belirlenirken seçilecek; şimdi uygulanmış sayılmaz.
+
+V4–V5 için masaüstü görüntü yükleme, model skorları, ön işleme karşılaştırması ve açıklama ekranı daha sonraki aşamalardır. Skorlar kesin klinik tanı veya doğrulanmış hastalık olasılığı olarak sunulmayacak.

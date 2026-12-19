@@ -1,0 +1,9 @@
+{
+  "Architecture": "resnet50",
+  "Method": "baseline",
+  "ValidationMacroF1": 0.52820512820512822,
+  "ModelSHA256": "5f8549bbfbe66489af9280e11d668a2aff4a0cb57415e2ff796850b7c7df81e5",
+  "ChosenBeforeTest": true,
+  "Rule": "macroF1 descending, balanced accuracy descending, preset order",
+  "Mode": "pilot"
+}

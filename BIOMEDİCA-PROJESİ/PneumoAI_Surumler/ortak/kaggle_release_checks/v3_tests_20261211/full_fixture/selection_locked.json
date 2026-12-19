@@ -1,0 +1,9 @@
+{
+  "Architecture": "synthetic_tiny",
+  "Method": "baseline",
+  "ValidationMacroF1": 1,
+  "ModelSHA256": "0b85111c60633f4fa3e91b67d8220f9eaf95395e6292a7d9a463182dccd7b68d",
+  "ChosenBeforeTest": true,
+  "Rule": "macroF1 descending, balanced accuracy descending, preset order",
+  "Mode": "full"
+}

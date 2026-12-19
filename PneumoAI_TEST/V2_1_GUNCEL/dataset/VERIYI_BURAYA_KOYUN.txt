@@ -1,0 +1,1 @@
+Mevcut ham veri adresini kullanın; büyük veri kopyalamak gerekmez.

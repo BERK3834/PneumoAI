@@ -1,0 +1,61 @@
+{
+  "MatlabVersion": "25.2.0.3150157 (R2025b) Update 4",
+  "DeepLearningInstalled": true,
+  "ImageProcessingInstalled": true,
+  "ParallelComputingInstalled": true,
+  "GPUAvailable": true,
+  "GPUStatus": "checked",
+  "Networks": [
+    {
+      "Name": "resnet18",
+      "PretrainedWeightsLoaded": true,
+      "ErrorIdentifier": "",
+      "Message": ""
+    },
+    {
+      "Name": "resnet50",
+      "PretrainedWeightsLoaded": true,
+      "ErrorIdentifier": "",
+      "Message": ""
+    }
+  ],
+  "TrainingPerformed": false,
+  "AvailableGPUCount": 1,
+  "CPUReady": true,
+  "GPUReady": true,
+  "Accepted": 5377,
+  "Counts": [
+    [
+      1081,
+      1735,
+      989
+    ],
+    [
+      267,
+      433,
+      248
+    ],
+    [
+      234,
+      242,
+      148
+    ]
+  ],
+  "Classes": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "CountRows": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "ExistingPNGPathsChecked": 16131,
+  "ManifestSHA256": "701101724f520fe7279d78052b89dfa84fbb2286916bc6cbdd634d441ea7a27e",
+  "V21SummarySHA256": "d38d7193260757e7c3c4f8eeb656eed038c837bfaeb077b507b38fceef8e06ee",
+  "OriginalTest": 624,
+  "DeduplicatedTest": 618,
+  "PixelRevalidation": false,
+  "TrainingPNGFormatSamples": 3
+}

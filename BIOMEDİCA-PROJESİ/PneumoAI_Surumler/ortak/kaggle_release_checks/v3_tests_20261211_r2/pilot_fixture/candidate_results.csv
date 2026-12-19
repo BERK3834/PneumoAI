@@ -1,0 +1,2 @@
+Architecture,Method,ValidationMacroF1,ValidationBalancedAccuracy,TrainingSeconds,ModelFile
+synthetic_tiny,baseline,1,1,17.172334,C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\kaggle_release_checks\v3_tests_20261211_r2\pilot_fixture\synthetic_tiny_baseline\model.mat

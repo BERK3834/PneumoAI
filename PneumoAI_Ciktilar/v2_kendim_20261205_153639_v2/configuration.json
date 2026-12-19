@@ -1,0 +1,16 @@
+{
+  "TargetSize": 224,
+  "Interpolation": "bilinear antialias",
+  "Padding": "center zero after filters",
+  "Normalization": "im2single fixed bit-depth scaling",
+  "CLAHEClipLimit": 0.01,
+  "CLAHETiles": "max 8x8, limited by resized dimensions",
+  "GaussianSigma": 0.5,
+  "Storage": "uint16 PNG",
+  "SplitPolicy": "frozen V1 manifest",
+  "DatasetRoot": "C:\\Users\\ASUS\\Desktop\\archive\\chest_xray",
+  "V1Output": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v1_kendim",
+  "V11Output": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v1_1_kendim",
+  "MatlabVersion": "25.2.0.3150157 (R2025b) Update 4",
+  "RunDate": "05-Dec-2026 15:56:07"
+}

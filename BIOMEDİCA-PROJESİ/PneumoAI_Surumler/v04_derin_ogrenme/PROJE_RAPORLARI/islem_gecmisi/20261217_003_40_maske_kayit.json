@@ -1,0 +1,10 @@
+{
+  "Id": "20261217_003_40_maske_kayit",
+  "Tarih": "17 Aralık 2026",
+  "Baslik": "40 referans maske dosyası mevcut",
+  "Yapilan": "17 Aralık 2026: v31_masks_20261216/masks klasöründe beklenen40PNG mevcut, eksik0. reference_review.json ve mask_evaluation.json yok. Bu yalnız dosya varlığı kontrolüdür; anatomik doğruluk,PNG içerik geçerliliği veya Dice başarısı doğrulanmadı. Sonraki adım V4_GUNCEL/Calistir_V4.ps1 -Mode review ile farklı ekip üyesinin40referansı kontrolü ve gerçek adlarla onayı; sonra evaluate_masks_v31. Otomatik insan onayı verilmedi.",
+  "Dogrulama": "mask_manifest.csv40satır;beklenen40dosyanın tamamı mevcut;review/evaluation dosyaları yok. Görsel veya MATLAB değerlendirmesi yapılmadı.",
+  "AcikKalan": "İkinci kişi anatomik kontrolü ve kilit;sonra segmentasyon ölçümü.",
+  "SonrakiAdim": "Kullanıcı -Mode review açar;farklı ekip üyesi inceleyip onaylar.",
+  "DurumOzeti": "17 Aralık 2026: v31_masks_20261216/masks klasöründe beklenen40PNG mevcut, eksik0. reference_review.json ve mask_evaluation.json yok. Bu yalnız dosya varlığı kontrolüdür; anatomik doğruluk,PNG içerik geçerliliği veya Dice başarısı doğrulanmadı. Sonraki adım V4_GUNCEL/Calistir_V4.ps1 -Mode review ile farklı ekip üyesinin40referansı kontrolü ve gerçek adlarla onayı; sonra evaluate_masks_v31. Otomatik insan onayı verilmedi."
+}

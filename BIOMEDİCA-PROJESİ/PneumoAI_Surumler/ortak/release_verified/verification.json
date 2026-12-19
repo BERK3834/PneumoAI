@@ -1,0 +1,6 @@
+{
+  "raw_image_matches_test_prediction": 6,
+  "desktop_load_clear_export": true,
+  "model_version": "v02.0",
+  "selected_variant": "clahe_gaussian"
+}

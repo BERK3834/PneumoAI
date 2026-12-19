@@ -1,0 +1,450 @@
+[
+  {
+    "DisplayName": "AI Noise Cancelation Audio Software",
+    "Publisher": "ASUSTek Computer Inc.",
+    "DisplayVersion": "3.2.0",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Armoury Crate Service",
+    "Publisher": "ASUSTeK COMPUTER INC.",
+    "DisplayVersion": "6.7.6.0",
+    "EstimatedSize": null,
+    "InstallDate": "20250313",
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "ASUS Aac_NBDT HAL",
+    "Publisher": "ASUSTek COMPUTER INC.",
+    "DisplayVersion": "2.5.49.0",
+    "EstimatedSize": 4977,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "ASUS Ambient HAL",
+    "Publisher": "ASUSTeK COMPUTER INC.",
+    "DisplayVersion": "7.24.0.0",
+    "EstimatedSize": 94183,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "ASUS Framework Service",
+    "Publisher": "ASUSTeK Computer Inc.",
+    "DisplayVersion": "4.2.5.4",
+    "EstimatedSize": null,
+    "InstallDate": "20260905",
+    "InstallLocation": "C:\\Program Files (x86)\\ASUS\\ArmouryDevice"
+  },
+  {
+    "DisplayName": "AURA Service",
+    "Publisher": "ASUSTeK COMPUTER INC.",
+    "DisplayVersion": "3.11.08",
+    "EstimatedSize": 21800,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "EA app",
+    "Publisher": "Electronic Arts",
+    "DisplayVersion": "13.841.0.6354",
+    "EstimatedSize": 892221,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "EA SPORTS FC™ 26",
+    "Publisher": "EA Canada",
+    "DisplayVersion": null,
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\FC 26"
+  },
+  {
+    "DisplayName": "EPSON L3250 Series Printer Uninstall",
+    "Publisher": "Seiko Epson Corporation",
+    "DisplayVersion": null,
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Epson Scan 2",
+    "Publisher": "Seiko Epson Corporation",
+    "DisplayVersion": null,
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Everything 1.4.1.1028 (x86)",
+    "Publisher": "voidtools",
+    "DisplayVersion": "1.4.1.1028",
+    "EstimatedSize": 3072,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files (x86)\\Everything"
+  },
+  {
+    "DisplayName": "FC 26",
+    "publisher": "Electronic Arts, Inc.",
+    "DisplayVersion": null,
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\FC 26"
+  },
+  {
+    "DisplayName": "Fotoğraflar",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "26.212.1029.0006",
+    "EstimatedSize": 558652,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "GameSDK Service",
+    "Publisher": "ASUSTek COMPUTER INC.",
+    "DisplayVersion": "1.0.5.0",
+    "EstimatedSize": 13447,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Git",
+    "Publisher": "The Git Development Community",
+    "DisplayVersion": "2.49.0",
+    "EstimatedSize": 361279,
+    "InstallDate": "20250605",
+    "InstallLocation": "C:\\Program Files\\Git\\"
+  },
+  {
+    "DisplayName": "Google Chrome",
+    "Publisher": "Google LLC",
+    "DisplayVersion": "158.0.8127.108",
+    "EstimatedSize": 533205,
+    "InstallDate": "20261204",
+    "InstallLocation": "C:\\Program Files\\Google\\Chrome\\Application"
+  },
+  {
+    "DisplayName": "J-Link V818 (64bit Windows)",
+    "Publisher": "SEGGER",
+    "DisplayVersion": "8.18",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files\\SEGGER\\JLink_V818"
+  },
+  {
+    "DisplayName": "Kurumlar için Microsoft 365 Uygulamaları - tr-tr",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "16.0.20625.20142",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files (x86)\\Microsoft Office"
+  },
+  {
+    "DisplayName": "Launcher Prerequisites (x64)",
+    "Publisher": "Epic Games, Inc.",
+    "DisplayVersion": "1.0.0.0",
+    "EstimatedSize": 20805,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "MATLAB R2025b",
+    "Publisher": "MathWorks",
+    "DisplayVersion": "25.2",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files\\MATLAB\\R2025b"
+  },
+  {
+    "DisplayName": "Microsoft .NET 8.0.17 - Windows Server Hosting",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "8.0.17.25266",
+    "EstimatedSize": 265397,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft .NET Runtime - 6.0.16 (x64)",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "6.0.16.32323",
+    "EstimatedSize": 97776,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft .NET Runtime - 8.0.21 (x64)",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "8.0.21.35325",
+    "EstimatedSize": 100712,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft .NET SDK 10.0.301 (x64)",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "10.3.126.27133",
+    "EstimatedSize": 1212862,
+    "InstallDate": "20260714",
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft 365 Apps for enterprise - en-gb",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "16.0.20625.20142",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files (x86)\\Microsoft Office"
+  },
+  {
+    "DisplayName": "Microsoft ASP.NET Core Runtime - 10.0.0 (x64)",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "10.0.0.35423",
+    "EstimatedSize": 50822,
+    "InstallDate": "20260713",
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Edge",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "158.0.4370.45",
+    "EstimatedSize": 3017109,
+    "InstallDate": "20261127",
+    "InstallLocation": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+  },
+  {
+    "DisplayName": "Microsoft Edge WebView2 Çalışma Zamanı",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "158.0.4370.45",
+    "EstimatedSize": 3010629,
+    "InstallDate": "20261127",
+    "InstallLocation": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application"
+  },
+  {
+    "DisplayName": "Microsoft Office Enterprise 2007",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "12.0.4518.1014",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files (x86)\\Microsoft Office"
+  },
+  {
+    "DisplayName": "Microsoft OneDrive",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "26.212.1029.0006",
+    "EstimatedSize": 558652,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "11.0.61030.0",
+    "EstimatedSize": 17800,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "12.0.40664.0",
+    "EstimatedSize": 21062,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "12.0.40664.0",
+    "EstimatedSize": 17602,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Visual C++ v14 Redistributable (x64) - 14.51.36247",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "14.51.36247.0",
+    "EstimatedSize": 21328,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Visual C++ v14 Redistributable (x86) - 14.51.36247",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "14.51.36247.0",
+    "EstimatedSize": 18982,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Visual Studio Installer",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "4.7.25.22189",
+    "EstimatedSize": 0,
+    "InstallDate": "20251209",
+    "InstallLocation": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\""
+  },
+  {
+    "DisplayName": "Microsoft Windows Application Compatibility Fix Database",
+    "Publisher": null,
+    "DisplayVersion": null,
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Windows Desktop Runtime - 8.0.17 (x64)",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "8.0.17.34917",
+    "EstimatedSize": 221195,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Microsoft Windows Desktop Runtime 10.0.0 (x64)",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "10.0.0.50000",
+    "EstimatedSize": 295285,
+    "InstallDate": "20260713",
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "NVIDIA FrameView SDK 1.5.11504.36206172",
+    "Publisher": "NVIDIA Corporation",
+    "DisplayVersion": "1.5.11504.36206172",
+    "EstimatedSize": null,
+    "InstallDate": "20250921",
+    "InstallLocation": "C:\\Program Files\\NVIDIA Corporation\\FrameViewSDK"
+  },
+  {
+    "DisplayName": "NVIDIA Grafik Sürücüsü 592.00",
+    "Publisher": "NVIDIA Corporation",
+    "DisplayVersion": "592.00",
+    "EstimatedSize": null,
+    "InstallDate": "20260627",
+    "InstallLocation": "C:\\Program Files\\NVIDIA Corporation\\Installer2\\Display.Driver.{869DD754-0B7A-48FC-AE6E-3C3E2EDE30F3}"
+  },
+  {
+    "DisplayName": "NVIDIA Install Application",
+    "Publisher": "NVIDIA Corporation",
+    "DisplayVersion": "2.1002.438.0",
+    "EstimatedSize": null,
+    "InstallDate": "20260627",
+    "InstallLocation": "C:\\Program Files\\NVIDIA Corporation\\Installer2\\InstallerCore"
+  },
+  {
+    "DisplayName": "NVIDIA PhysX Sistem Yazılımı 9.23.1019",
+    "Publisher": "NVIDIA Corporation",
+    "DisplayVersion": "9.23.1019",
+    "EstimatedSize": null,
+    "InstallDate": "20250313",
+    "InstallLocation": "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX"
+  },
+  {
+    "DisplayName": "NVIDIA Platform Controllers and Framework",
+    "Publisher": "NVIDIA Corporation",
+    "DisplayVersion": "580.79",
+    "EstimatedSize": null,
+    "InstallDate": "20250921",
+    "InstallLocation": "C:\\Program Files\\NVIDIA Corporation\\Installer2\\NVPCF.{278FEF7D-5453-4460-9E77-733A80A6002B}"
+  },
+  {
+    "DisplayName": "OpenSCAD (remove only)",
+    "Publisher": "The OpenSCAD Developers",
+    "DisplayVersion": "2021.01",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Riot Vanguard",
+    "Publisher": "Riot Games, Inc.",
+    "DisplayVersion": null,
+    "EstimatedSize": null,
+    "InstallDate": "1759673010",
+    "InstallLocation": "C:\\Program Files\\Riot Vanguard"
+  },
+  {
+    "DisplayName": "Rockstar Games Launcher",
+    "Publisher": "Rockstar Games",
+    "DisplayVersion": "1.0.110.3139",
+    "EstimatedSize": 290190,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files\\Rockstar Games\\Launcher"
+  },
+  {
+    "DisplayName": "Rockstar Games SDK",
+    "Publisher": "Rockstar Games",
+    "DisplayVersion": "2.4.0.302",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "ROG CustomHotkey",
+    "Publisher": "ASUSTek Computer Inc.",
+    "DisplayVersion": "1.2.3",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Steam",
+    "Publisher": "Valve Corporation",
+    "DisplayVersion": "2.10.91.91",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "STMicroelectronics STM32CubeIDE 1.19.0",
+    "Publisher": "STMicroelectronics",
+    "DisplayVersion": "1.19.0",
+    "EstimatedSize": 3838216,
+    "InstallDate": null,
+    "InstallLocation": "\"C:\\ST\\STM32CubeIDE_1.19.0\""
+  },
+  {
+    "DisplayName": "Visual Studio Derleme Araçları 2022",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "17.14.35",
+    "EstimatedSize": null,
+    "InstallDate": "20260712",
+    "InstallLocation": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools"
+  },
+  {
+    "DisplayName": "Windows Driver Package - STMicroelectronics (usbser) Ports  (04/01/2021 2.02)",
+    "Publisher": "STMicroelectronics",
+    "DisplayVersion": "04/01/2021 2.02",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Windows Driver Package - STMicroelectronics (WinUSB) STLinkWinUSB  (04/01/2021 2.02)",
+    "Publisher": "STMicroelectronics",
+    "DisplayVersion": "04/01/2021 2.02",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "Windows Software Development Kit - Windows 10.0.26100.7705",
+    "Publisher": "Microsoft Corporation",
+    "DisplayVersion": "10.1.26100.7705",
+    "EstimatedSize": 2374225,
+    "InstallDate": null,
+    "InstallLocation": null
+  },
+  {
+    "DisplayName": "WinRAR 7.12 (64 bit)",
+    "Publisher": "win.rar GmbH",
+    "DisplayVersion": "7.12.0",
+    "EstimatedSize": null,
+    "InstallDate": null,
+    "InstallLocation": "C:\\Program Files\\WinRAR"
+  }
+]

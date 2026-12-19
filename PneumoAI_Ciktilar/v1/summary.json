@@ -1,0 +1,41 @@
+{
+  "DatasetRoot": "C:\\Users\\ASUS\\Desktop\\archive\\chest_xray",
+  "OutputDir": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v1",
+  "Seed": 42,
+  "ValidationTarget": 0.2,
+  "RawImages": 5856,
+  "Accepted": 5376,
+  "Excluded": 480,
+  "NearDuplicateCandidates": 653522,
+  "CrossSplitCandidates": 306671,
+  "ModelTrained": false,
+  "Classes": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "Counts": [
+    [
+      1081,
+      1735,
+      988
+    ],
+    [
+      267,
+      433,
+      248
+    ],
+    [
+      234,
+      242,
+      148
+    ]
+  ],
+  "CountRows": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "ActualValidationFraction": 0.1994949494949495,
+  "ReviewRequired": true
+}

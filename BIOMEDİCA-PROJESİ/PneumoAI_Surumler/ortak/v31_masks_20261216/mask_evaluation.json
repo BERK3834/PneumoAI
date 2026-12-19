@@ -1,0 +1,12 @@
+{
+  "ManifestSHA256": "701101724f520fe7279d78052b89dfa84fbb2286916bc6cbdd634d441ea7a27e",
+  "MedianDice": 0,
+  "RetentionPassCount": 18,
+  "FallbackPerClass": [
+    0,
+    5,
+    6
+  ],
+  "Passed": false,
+  "StudentReferences": true
+}

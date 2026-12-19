@@ -1,0 +1,10 @@
+{
+  "Id": "20261216_002_v31_r2_svm_tamam",
+  "Tarih": "16 Aralık 2026",
+  "Baslik": "Statistics ve SVM doğrulaması tamamlandı; V3.1 R2 teslim",
+  "Yapilan": "16 Aralık 2026 V3.1 R2: Statistics kurulumu, yapay SVM ve gerçek36train/18validation SVM pilotu,model kayıt/yükleme/skor eşitliği MATLAB exit0 ile geçti. Test0. Önceki üç aday GPU pilotu geçerli; yeniden çalıştırılmadı. Son klasör Desktop/PneumoAI_TEST/V31_R2_GUNCEL; ZIP PneumoAI_Kaggle_V31_R2_20261216.zip;50dosya44275bayt;CRC/üye/masaüstü hash PASS;SHA256 a879257f99a74645c480a59f69b56cce130a0aa3adc0a3123c4934d0c0e98630. Bu sınırlı oturumda hazırlık/test/pilot aşaması tamamlandı; uzun full eğitim ve40manuel maske,V4 sonraki oturuma kaldı. BASLA_R2_TR.md kesin devam komutlarını içerir. Model kodu aynı,verify_statistics_v31.m ve güncel rehber/kanıt eklendi.",
+  "Dogrulama": "v31_svm_verified_20261216.log exit0;gerçek pilot summary.json;verify_statistics_v31.m mlint temiz;PowerShell parse PASS;v31_r2_package_verification_20261216.json ve masaüstü tüm hashler PASS. SVM skorları olasılık değildir.",
+  "AcikKalan": "Uzun V3.1 full,40 manuel maske/ikinci kontrol/segmentasyon kapısı,V4 son uygulama. Yeni tam deney başarısı henüz bilinmiyor.",
+  "SonrakiAdim": "Sonraki oturum V31_R2_GUNCEL/Calistir_V31.ps1 -Mode full -Device gpu; referans maskeler README ile hazırlanır. Yeni kurulum veya önceki GPU pilot tekrarına gerek yok.",
+  "DurumOzeti": "16 Aralık 2026 V3.1 R2: Statistics kurulumu, yapay SVM ve gerçek36train/18validation SVM pilotu,model kayıt/yükleme/skor eşitliği MATLAB exit0 ile geçti. Test0. Önceki üç aday GPU pilotu geçerli; yeniden çalıştırılmadı. Son klasör Desktop/PneumoAI_TEST/V31_R2_GUNCEL; ZIP PneumoAI_Kaggle_V31_R2_20261216.zip;50dosya44275bayt;CRC/üye/masaüstü hash PASS;SHA256 a879257f99a74645c480a59f69b56cce130a0aa3adc0a3123c4934d0c0e98630. Bu sınırlı oturumda hazırlık/test/pilot aşaması tamamlandı; uzun full eğitim ve40manuel maske,V4 sonraki oturuma kaldı. BASLA_R2_TR.md kesin devam komutlarını içerir. Model kodu aynı,verify_statistics_v31.m ve güncel rehber/kanıt eklendi."
+}

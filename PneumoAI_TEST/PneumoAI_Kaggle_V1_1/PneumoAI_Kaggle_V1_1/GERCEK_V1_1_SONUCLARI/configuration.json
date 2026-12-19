@@ -1,0 +1,20 @@
+{
+  "DatasetURL": "https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia",
+  "OriginalURL": "https://data.mendeley.com/datasets/rscbjbr9sj/2",
+  "Seed": 42,
+  "DHashMax": 5,
+  "PHashMax": 8,
+  "SSIMReviewMinimum": 0.9,
+  "NCCReviewMinimum": 0.9,
+  "MaximumDetailedPairs": 400,
+  "QualityDarkMean": 0.08,
+  "QualityBrightMean": 0.92,
+  "QualityLowStd": 0.04,
+  "QualityBlurLaplacianVariance": 0.0002,
+  "QualitySmallMinDimension": 128,
+  "QualityBlackBorderFraction": 0.3,
+  "ThresholdStatus": "Fixed exploratory review thresholds, not validated clinical duplicate criteria",
+  "RunDate": "02-Dec-2026 21:09:06",
+  "MatlabVersion": "25.2.0.3150157 (R2025b) Update 4",
+  "Toolboxes": "Image Processing Toolbox; Java SHA-256"
+}

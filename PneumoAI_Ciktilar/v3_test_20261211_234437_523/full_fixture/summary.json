@@ -1,0 +1,15 @@
+{
+  "Version": "3.0",
+  "Mode": "full",
+  "ModelTrained": true,
+  "TrainingRows": 12,
+  "ValidationRows": 12,
+  "CandidateCount": 2,
+  "SelectedArchitecture": "synthetic_tiny",
+  "SelectedMethod": "baseline",
+  "TestImagesEvaluated": 12,
+  "DeduplicatedTestImages": 12,
+  "ReleaseEligible": true,
+  "PatientIndependenceVerified": false,
+  "ClinicalValidation": false
+}

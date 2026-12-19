@@ -1,0 +1,1 @@
+Veriyi kopyalamak zorunda degilsiniz. +p31/defaults.m Raw alanini mevcut chest_xray kokune ayarlayin.

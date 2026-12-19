@@ -1,0 +1,57 @@
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tp8e09e758_0231_429e_9c2a_3d13c9ca47fb\v1
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tp8e09e758_0231_429e_9c2a_3d13c9ca47fb\v2
+PASS: synthetic audit, three labels, deterministic grouped splits, duplicate/conflict/corrupt handling, original test preservation, v2 PNG round-trip, padding, source protection, failure guards.
+Audit 250 / 5856
+Audit 500 / 5856
+Audit 750 / 5856
+Audit 1000 / 5856
+Audit 1250 / 5856
+Audit 1500 / 5856
+Audit 1750 / 5856
+Audit 2000 / 5856
+Audit 2250 / 5856
+Audit 2500 / 5856
+Audit 2750 / 5856
+Audit 3000 / 5856
+Audit 3250 / 5856
+Audit 3500 / 5856
+Audit 3750 / 5856
+Audit 4000 / 5856
+Audit 4250 / 5856
+Audit 4500 / 5856
+Audit 4750 / 5856
+Audit 5000 / 5856
+Audit 5250 / 5856
+Audit 5500 / 5856
+Audit 5750 / 5856
+COMPLETED | Normal / Bacterial / Viral | 5377 images accepted
+Output: C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\kaggle_release_checks\v1_real_corrected_20261202
+
+ans = 
+
+  struct with fields:
+
+                  DatasetRoot: "C:\Users\ASUS\Desktop\archive\chest_xray"
+                    OutputDir: "C:\Users\ASUS\Documents\ChatGPT\BIOMEDİCA-PROJESİ\PneumoAI_Surumler\ortak\kaggle_release_checks\v1_real_corrected_20261202"
+                         Seed: 42
+             ValidationTarget: 0.2000
+                    RawImages: 5856
+                     Accepted: 5377
+                     Excluded: 479
+      NearDuplicateCandidates: 653522
+         CrossSplitCandidates: 306671
+                 ModelTrained: 0
+          UnverifiedNearPairs: 653516
+       ExactPairsInNearScreen: 6
+            NearScreenMeaning: "Coarse dHash candidate PAIRS, not confirmed duplicate images; no automatic exclusions"
+                  GroupPolicy: "Conservative shared filename number; not verified patient identity"
+      FilenameGroupExclusions: 453
+    TestRowsWithDuplicateNote: 12
+                      Classes: ["Normal"    "Bacterial"    "Viral"]
+                       Counts: [3×3 double]
+                    CountRows: ["train"    "validation"    "test"]
+     ActualValidationFraction: 0.1995
+               ReviewRequired: 1
+

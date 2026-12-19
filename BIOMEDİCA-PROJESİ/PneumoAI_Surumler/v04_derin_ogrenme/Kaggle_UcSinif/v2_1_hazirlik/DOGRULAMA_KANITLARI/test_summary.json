@@ -1,0 +1,6 @@
+{
+  "Passed": true,
+  "TrainingPerformed": false,
+  "Controls": 8,
+  "Limit": "Synthetic regression controls; not clinical sensitivity/specificity or dataset accuracy."
+}

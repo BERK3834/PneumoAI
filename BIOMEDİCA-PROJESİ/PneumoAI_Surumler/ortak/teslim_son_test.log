@@ -1,0 +1,27 @@
+Running test_model_app
+......
+Done test_model_app
+__________
+
+Running test_pipeline
+Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tpe5f4b2b5_8a3a_4186_8573_2275eb2cf3c2\clean_output
+..Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tpe5f4b2b5_8a3a_4186_8573_2275eb2cf3c2\second_output
+.....
+Done test_pipeline
+__________
+
+  1×13 TestResult array with properties:
+
+    Name
+    Passed
+    Failed
+    Incomplete
+    Duration
+    Details
+
+Totals:
+   13 Passed, 0 Failed, 0 Incomplete.
+   13.3811 seconds testing time.
+
+Release check passed: six real test images + desktop workflow.
+STATIC_ISSUES=0

@@ -1,0 +1,6 @@
+{Unable to resolve the name 'p3.metrics'.
+
+Error in run_v3_tests (line 6)
+m=p3.metrics(classes,["Normal","Normal","Viral"],classes);
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

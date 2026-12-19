@@ -1,0 +1,7 @@
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_onisleme\run_project.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_onisleme\run_tests.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_onisleme\+cxr\hash_pixels.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_onisleme\+cxr\label.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_onisleme\+cxr\pipeline.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_onisleme\+cxr\preprocess.m ==========
+========== C:\Users\ASUS\Documents\ChatGPT\BIOMED��CA-PROJES��\PneumoAI_Surumler\v04_derin_ogrenme\Kaggle_UcSinif\v2_onisleme\+cxr\read_image.m ==========

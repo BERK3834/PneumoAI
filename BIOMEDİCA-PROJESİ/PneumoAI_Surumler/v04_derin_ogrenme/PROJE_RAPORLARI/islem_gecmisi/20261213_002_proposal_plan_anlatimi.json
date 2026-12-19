@@ -1,0 +1,10 @@
+{
+  "Id": "20261213_002_proposal_plan_anlatimi",
+  "Tarih": "13 Aralık 2026",
+  "Baslik": "Proposal ve sunum yalnız öneri aşaması diliyle yenilendi",
+  "Yapilan": "13 Aralık 2026: Kullanıcının talebiyle proposal/sunum metni yalnız veri seti seçilmiş bir öneri anlatımı olarak yenilendi. Yeni belge PneumoAI_Proposal_Sunum_Plan_Asamasi_TR.pdf ve düzenlenebilir .md; deney sonucu, sürüm geçmişi ve tamamlanan işlem anlatımı içermez. Bu bir sunum anlatımı değişikliğidir; gerçek proje geçmişini değiştirmez. Beş sayfa, Türkçe metin çıkarımı ve yasaklı geçmiş sonuç ifadeleri kontrol edildi; ilk sayfa görüntüsü üretildi. Resmi IEEE şablonuna aktarım ve grup bilgileri halen gereklidir.",
+  "Dogrulama": "ReportLab üretimi exit0. pypdf beş sayfada Türkçe metin kontrolü PASS; pilot sonucu ve V3/5377 ifadeleri yok. pdftoppm ilk sayfa render exit0. Eğitim/kod değişmedi.",
+  "AcikKalan": "Resmi IEEE şablonuna aktarım, grup bilgileri ve yasaklı veri listesi teyidi. Gerçek proje durumunda sürücü çökmesi ve tamamlanmamış tam eğitim halen geçerli.",
+  "SonrakiAdim": "Kullanıcı yeni öneri metnini ve 7 dakikalık sunum akışını gözden geçirir.",
+  "DurumOzeti": "Proposal gelecek zamanlı olarak yeniden yazıldı; veri seti seçimi dışındaki işler öneri şeklinde anlatılıyor. Gerçek proje durumu ayrı kayıtlarda korunuyor; tam eğitim sürücü çökmesi çözülmedi."
+}

@@ -1,0 +1,15 @@
+{
+  "Version": "3.1",
+  "Classes": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "V2": "C:/Users/ASUS/Desktop/PneumoAI_Ciktilar/v2_kendim_20261205_153639_v2",
+  "V21": "C:/Users/ASUS/Desktop/PneumoAI_Ciktilar/v2_1_kendim_20261211_185930",
+  "Raw": "C:/Users/ASUS/Desktop/archive/chest_xray",
+  "Masks": "",
+  "Seed": 42,
+  "Batch": 16,
+  "Epochs": 2
+}

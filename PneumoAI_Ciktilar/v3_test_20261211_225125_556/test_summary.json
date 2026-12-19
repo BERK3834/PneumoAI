@@ -1,0 +1,11 @@
+{
+  "Passed": true,
+  "SyntheticTrainingPerformed": true,
+  "PneumoniaModelTrained": false,
+  "RealResNetTrainingTested": false,
+  "FullEngineCandidates": 2,
+  "PilotTestPixelsRead": 0,
+  "ClassOrderVerified": true,
+  "RawAndPNGInputsEqual": true,
+  "ReloadPredictionTolerance": 1E-5
+}

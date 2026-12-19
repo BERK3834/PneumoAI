@@ -1,0 +1,14 @@
+{Error using *
+Incorrect dimensions for matrix multiplication. Check that the number of columns in the first matrix matches the number of rows in the second matrix. To operate on each element of
+the matrix individually, use TIMES (.*) for elementwise multiplication.
+
+Error in pneumo.transform (line 4)
+newSize = min(cfg.TargetSize, max([1 1],round([size(gray,1) size(gray,2)] * scale)));
+                                                                          ^
+Error in analyze_image (line 11)
+    previews{i} = pneumo.transform(gray,model.Variant,model.PreprocessConfig);
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in verify_release (line 19)
+    result=analyze_image(manifest.SourcePath(i),bundle);
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

@@ -1,0 +1,6 @@
+{
+  "DHashMax": -1,
+  "PHashMax": 8,
+  "SSIMMinimum": 0.9,
+  "NCCMinimum": 0.9
+}

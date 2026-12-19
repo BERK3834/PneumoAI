@@ -1,0 +1,887 @@
+[
+  {
+    "Name": "1527c705-839a-4832-9118-54d4Bd6a0c89",
+    "Version": "10.0.19640.1000",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.FilePicker_cw5n1h2txyewy"
+  },
+  {
+    "Name": "c5e2524a-ea46-4f67-841f-6a9465d9d515",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.FileExplorer_cw5n1h2txyewy"
+  },
+  {
+    "Name": "E2A4F912-2574-4A75-9BB0-0D023378592B",
+    "Version": "10.0.19640.1000",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.AppResolverUX_cw5n1h2txyewy"
+  },
+  {
+    "Name": "F46D4000-FD22-4DB4-AC8E-4E1DDDE828FE",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.AddSuggestedFoldersToLibraryDialog_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.AccountsControl",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.AccountsControl_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.AsyncTextService",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.AsyncTextService_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.BioEnrollment",
+    "Version": "10.0.19587.1000",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.BioEnrollment_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.CredDialogHost",
+    "Version": "10.0.19595.1001",
+    "InstallLocation": "C:\\Windows\\SystemApps\\microsoft.creddialoghost_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.MicrosoftEdgeDevToolsClient",
+    "Version": "1000.25128.1000.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.MicrosoftEdgeDevToolsClient_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Win32WebViewHost",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Win32WebViewHost_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.Apprep.ChxApp",
+    "Version": "1000.25128.1000.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.AppRep.ChxApp_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.CapturePicker",
+    "Version": "10.0.19580.1000",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.CapturePicker_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.CloudExperienceHost",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.CloudExperienceHost_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.ContentDeliveryManager",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.NarratorQuickStart",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\microsoft.windows.narratorquickstart_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Windows.ParentalControls",
+    "Version": "1000.25128.1000.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\ParentalControls_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.PeopleExperienceHost",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.PeopleExperienceHost_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.PinningConfirmationDialog",
+    "Version": "1000.25140.1001.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.PinningConfirmationDialog_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.PrintQueueActionCenter",
+    "Version": "1.0.2.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.PrintQueueActionCenter_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.XGpuEjectDialog",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.XGpuEjectDialog_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.XboxGameCallableUI",
+    "Version": "1000.25128.1000.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.XboxGameCallableUI_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.UndockedDevKit",
+    "Version": "10.0.26100.1",
+    "InstallLocation": "C:\\Windows\\SystemApps\\MicrosoftWindows.UndockedDevKit_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Windows.CBSPreview",
+    "Version": "10.0.19580.1000",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Windows.CBSPreview_cw5n1h2txyewy"
+  },
+  {
+    "Name": "windows.immersivecontrolpanel",
+    "Version": "10.0.8.1000",
+    "InstallLocation": "C:\\Windows\\ImmersiveControlPanel"
+  },
+  {
+    "Name": "Windows.PrintDialog",
+    "Version": "6.2.3.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Windows.PrintDialog_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.NET.Native.Runtime.2.2",
+    "Version": "2.2.28604.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.NET.Native.Framework.2.2",
+    "Version": "2.2.29512.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Windows.DevHome",
+    "Version": "0.0.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.DevHome_0.0.0.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.XboxSpeechToTextOverlay",
+    "Version": "1.97.17002.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.XboxSpeechToTextOverlay_1.97.17002.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftCorporationII.QuickAssist",
+    "Version": "2.0.29.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MicrosoftCorporationII.QuickAssist_2.0.29.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.VCLibs.140.00",
+    "Version": "14.0.33519.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.140.00_14.0.33519.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.NET.Native.Runtime.2.1",
+    "Version": "2.1.26424.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Runtime.2.1_2.1.26424.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.NET.Native.Runtime.2.1",
+    "Version": "2.1.26424.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Runtime.2.1_2.1.26424.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.VCLibs.140.00",
+    "Version": "14.0.33519.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.140.00_14.0.33519.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.NET.Native.Framework.2.1",
+    "Version": "2.1.27427.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Framework.2.1_2.1.27427.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.NET.Native.Framework.2.1",
+    "Version": "2.1.27427.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Framework.2.1_2.1.27427.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "AppUp.ThunderboltControlCenter",
+    "Version": "1.0.37.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\AppUp.ThunderboltControlCenter_1.0.37.0_x64__8j3eq9eme6ctt"
+  },
+  {
+    "Name": "Microsoft.NET.Native.Runtime.2.2",
+    "Version": "2.2.28604.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Runtime.2.2_2.2.28604.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.NET.Native.Framework.2.2",
+    "Version": "2.2.29512.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.NET.Native.Framework.2.2_2.2.29512.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Services.Store.Engagement",
+    "Version": "10.0.23012.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Services.Store.Engagement_10.0.23012.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Services.Store.Engagement",
+    "Version": "10.0.23012.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Services.Store.Engagement_10.0.23012.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "AppUp.IntelGraphicsExperience",
+    "Version": "1.100.5688.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\AppUp.IntelGraphicsExperience_1.100.5688.0_x64__8j3eq9eme6ctt"
+  },
+  {
+    "Name": "Microsoft.VCLibs.140.00.UWPDesktop",
+    "Version": "14.0.33728.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.VCLibs.140.00.UWPDesktop",
+    "Version": "14.0.33728.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.140.00.UWPDesktop_14.0.33728.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.UI.Xaml.2.8",
+    "Version": "8.2501.31001.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.UI.Xaml.2.8_8.2501.31001.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.UI.Xaml.2.8",
+    "Version": "8.2501.31001.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.UI.Xaml.2.8_8.2501.31001.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.AAD.BrokerPlugin",
+    "Version": "1000.19580.1000.2",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.AAD.BrokerPlugin_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.5",
+    "Version": "5001.373.1736.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.5_5001.373.1736.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.5",
+    "Version": "5001.373.1736.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.5_5001.373.1736.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Xbox.TCUI",
+    "Version": "1.24.10001.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Xbox.TCUI_1.24.10001.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.4",
+    "Version": "4000.1309.2056.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.4_4000.1309.2056.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.4",
+    "Version": "4000.1309.2056.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.4_4000.1309.2056.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.MicrosoftStickyNotes",
+    "Version": "4.0.6104.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftStickyNotes_4.0.6104.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.UI.Xaml.2.7",
+    "Version": "7.2409.9001.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.UI.Xaml.2.7_7.2409.9001.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.1",
+    "Version": "1005.616.1651.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.1_1005.616.1651.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.1",
+    "Version": "1005.616.1651.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.1_1005.616.1651.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftCorporationII.WinAppRuntime.Main.1.5",
+    "Version": "5001.373.1736.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MicrosoftCorporationII.WinAppRuntime.Main.1.5_5001.373.1736.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WinAppRuntime.DDLM.5001.373.1736.0-x6",
+    "Version": "5001.373.1736.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WinAppRuntime.DDLM.5001.373.1736.0-x6_5001.373.1736.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WinAppRuntime.DDLM.5001.373.1736.0-x8",
+    "Version": "5001.373.1736.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WinAppRuntime.DDLM.5001.373.1736.0-x8_5001.373.1736.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.6",
+    "Version": "6000.519.329.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.6_6000.519.329.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.6",
+    "Version": "6000.519.329.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.6_6000.519.329.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Windows.AugLoop.CBS",
+    "Version": "1.1126.2131.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.AugLoop.CBS_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "WinRAR.ShellExtension",
+    "Version": "1.0.0.2",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\WinRAR.ShellExtension_1.0.0.2_x64__d9ma7nkbkv4rp"
+  },
+  {
+    "Name": "Microsoft.Windows.StartMenuExperienceHost",
+    "Version": "10.0.26100.4768",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.Client.Photon",
+    "Version": "1000.26100.10.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.Photon_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.VCLibs.110.00.UWPDesktop",
+    "Version": "11.0.61135.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.110.00.UWPDesktop_11.0.61135.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.DirectXRuntime",
+    "Version": "9.29.1974.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.DirectXRuntime_9.29.1974.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.VCLibs.110.00.UWPDesktop",
+    "Version": "11.0.61135.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.110.00.UWPDesktop_11.0.61135.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.VCLibs.120.00.UWPDesktop",
+    "Version": "12.0.40653.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.120.00.UWPDesktop_12.0.40653.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.VCLibs.120.00.UWPDesktop",
+    "Version": "12.0.40653.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VCLibs.120.00.UWPDesktop_12.0.40653.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.DirectXRuntime",
+    "Version": "9.29.1974.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.DirectXRuntime_9.29.1974.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.XboxIdentityProvider",
+    "Version": "12.130.16001.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.XboxIdentityProvider_12.130.16001.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "NVIDIACorp.NVIDIAControlPanel",
+    "Version": "8.1.969.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\NVIDIACorp.NVIDIAControlPanel_8.1.969.0_x64__56jybvy8sckqj"
+  },
+  {
+    "Name": "Microsoft.M365Companions",
+    "Version": "2.2510.30002.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.M365Companions_2.2510.30002.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.ApplicationCompatibilityEnhancements",
+    "Version": "1.2511.9.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.ApplicationCompatibilityEnhancements_1.2511.9.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.7",
+    "Version": "7000.744.1258.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.744.1258.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.7",
+    "Version": "7000.770.750.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.770.750.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.7",
+    "Version": "7000.785.2325.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.785.2325.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.7",
+    "Version": "7000.785.2325.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.7_7000.785.2325.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.UI.Xaml.2.8",
+    "Version": "8.2511.26001.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.UI.Xaml.2.8_8.2511.26001.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.8",
+    "Version": "8000.859.21.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.859.21.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.UI.Xaml.CBS",
+    "Version": "9.2603.18001.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.UI.Xaml.CBS_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Windows.OOBENetworkCaptivePortal",
+    "Version": "10.0.26569.1000",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.OOBENetworkCaptivePortal_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.OOBENetworkConnectionFlow",
+    "Version": "10.0.26569.1000",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.Windows.OOBENetworkConnectionFlow_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Edge.GameAssist",
+    "Version": "1.0.4019.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Edge.GameAssist_1.0.4019.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.8",
+    "Version": "8000.879.2017.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.879.2017.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.2.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.2.0.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WidgetsPlatformRuntime",
+    "Version": "1.6.19.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WidgetsPlatformRuntime_1.6.19.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.VP9VideoExtensions",
+    "Version": "1.2.20.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VP9VideoExtensions_1.2.20.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.3.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.3.0.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.3.1.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.3.1.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.8",
+    "Version": "8000.921.1539.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.921.1539.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "DolbyLaboratories.DolbyDigitalPlusDecoderOEM",
+    "Version": "1.2.591.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\DolbyLaboratories.DolbyDigitalPlusDecoderOEM_1.2.591.0_x64__rz1tebttyb220"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.CBS.1.6",
+    "Version": "6000.900.156.100",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.WindowsAppRuntime.CBS_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftCorporationII.WindowsSubsystemForLinux",
+    "Version": "2.7.11.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MicrosoftCorporationII.WindowsSubsystemForLinux_2.7.11.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.4.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.4.0.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.8",
+    "Version": "8000.946.1701.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.946.1701.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.MPEG2VideoExtension",
+    "Version": "1.2.32.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.MPEG2VideoExtension_1.2.32.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsCalculator",
+    "Version": "11.2607.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsCalculator_11.2607.0.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.MicrosoftEdge.Stable",
+    "Version": "152.0.4191.53",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftEdge.Stable_152.0.4191.53_neutral__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WebMediaExtensions",
+    "Version": "2.1.51.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WebMediaExtensions_2.1.51.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "ASUSAmbientHAL64",
+    "Version": "1.0.0.3",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\ASUSAmbientHAL64_1.0.0.3_neutral__ecvjzhf6c4w7r"
+  },
+  {
+    "Name": "DolbyLaboratories.DolbyAccess",
+    "Version": "3.27.12250.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\DolbyLaboratories.DolbyAccess_3.27.12250.0_x64__rz1tebttyb220"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.5.1.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.5.1.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.DesktopAppInstaller",
+    "Version": "1.29.380.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.DesktopAppInstaller_1.29.380.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.8",
+    "Version": "8000.994.2142.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.994.2142.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.1.8",
+    "Version": "8000.994.2142.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.1.8_8000.994.2142.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Claude",
+    "Version": "2.16120.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Claude_2.16120.0.0_x64__pzs8sxrjxfjjc"
+  },
+  {
+    "Name": "Microsoft.AV1VideoExtension",
+    "Version": "2.0.35.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.AV1VideoExtension_2.0.35.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftCorporationII.WinAppRuntime.Main.1.8",
+    "Version": "8000.994.2142.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MicrosoftCorporationII.WinAppRuntime.Main.1.8_8000.994.2142.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Windows.Photos",
+    "Version": "2026.11090.22001.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.Photos_2026.11090.22001.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "B9ECED6F.ArmouryCrate",
+    "Version": "6.7.6.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\B9ECED6F.ArmouryCrate_6.7.6.0_x64__qmba6cd70vzyy"
+  },
+  {
+    "Name": "MicrosoftWindows.Client.Core",
+    "Version": "1000.26100.134.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.Core_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.Client.OOBE",
+    "Version": "1000.26100.60.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.OOBE_cw5n1h2txyewy"
+  },
+  {
+    "Name": "AppUp.IntelArcSoftware",
+    "Version": "26.36.2702.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\AppUp.IntelArcSoftware_26.36.2702.0_x64__8j3eq9eme6ctt"
+  },
+  {
+    "Name": "RealtekSemiconductorCorp.RealtekAudioControl",
+    "Version": "1.54.398.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\RealtekSemiconductorCorp.RealtekAudioControl_1.54.398.0_x64__dt26b99r8h8gj"
+  },
+  {
+    "Name": "Microsoft.WindowsCamera",
+    "Version": "2026.2608.1.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsCamera_2026.2608.1.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Winget.Source",
+    "Version": "2026.1017.439.45",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Winget.Source_2026.1017.439.45_neutral__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "B9ECED6F.AURACreator",
+    "Version": "4.7.4.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\B9ECED6F.AURACreator_4.7.4.0_x64__qmba6cd70vzyy"
+  },
+  {
+    "Name": "Microsoft.RawImageExtension",
+    "Version": "2.5.42.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.RawImageExtension_2.5.42.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.GetHelp",
+    "Version": "10.2409.42652.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.GetHelp_10.2409.42652.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.ZuneMusic",
+    "Version": "11.2609.11.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.ZuneMusic_11.2609.11.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Clipchamp.Clipchamp",
+    "Version": "4.7.10220.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Clipchamp.Clipchamp_4.7.10220.0_x64__yxz26nhyzhsrt"
+  },
+  {
+    "Name": "Microsoft.HEVCVideoExtension",
+    "Version": "2.5.48.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.HEVCVideoExtension_2.5.48.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.6.4.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.6.4.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.StorePurchaseApp",
+    "Version": "22609.1401.1.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.StorePurchaseApp_22609.1401.1.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.LanguageExperiencePacktr-TR",
+    "Version": "26100.154.266.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.LanguageExperiencePacktr-TR_26100.154.266.0_neutral__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.SecHealthUI",
+    "Version": "1000.29680.1000.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.SecHealthUI_1000.29680.1000.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsFeedbackHub",
+    "Version": "2.2609.102.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsFeedbackHub_2.2609.102.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.6.5.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.6.5.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.OutlookForWindows",
+    "Version": "1.2026.1026.100",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.OutlookForWindows_1.2026.1026.100_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftWindows.CrossDevice",
+    "Version": "1.26101.77.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MicrosoftWindows.CrossDevice_1.26101.77.0_x64__cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.XboxGamingOverlay",
+    "Version": "7.326.11042.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.XboxGamingOverlay_7.326.11042.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.AIFabric.CBS.1.6",
+    "Version": "1.6.955.100",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.AIFabric.CBS.1.6_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.ECApp",
+    "Version": "10.0.26100.9818",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.ECApp_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.LockApp",
+    "Version": "10.0.26100.9818",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.LockApp_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.Windows.ShellExperienceHost",
+    "Version": "10.0.26100.9818",
+    "InstallLocation": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.CBS.2",
+    "Version": "2.5.1.100",
+    "InstallLocation": "C:\\Windows\\SystemApps\\Microsoft.WindowsAppRuntime.CBS.2_8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftWindows.61869720.Voiess",
+    "Version": "1000.26100.9818.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\SxS\\MicrosoftWindows.61869720.Voiess_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.61869721.Livtop",
+    "Version": "1000.26100.9818.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\SxS\\MicrosoftWindows.61869721.Livtop_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.61869722.Speion",
+    "Version": "1000.26100.9818.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\SxS\\MicrosoftWindows.61869722.Speion_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.61869836.InpApp",
+    "Version": "1000.26100.9818.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\SxS\\MicrosoftWindows.61869836.InpApp_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.Client.CBS",
+    "Version": "1000.26100.385.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.Client.CoreAI",
+    "Version": "1000.26100.9974.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CoreAI_cw5n1h2txyewy"
+  },
+  {
+    "Name": "MicrosoftWindows.Client.FileExp",
+    "Version": "1000.26100.12.0",
+    "InstallLocation": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.FileExp_cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.BingSearch",
+    "Version": "1.2.162.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.BingSearch_1.2.162.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.GamingApp",
+    "Version": "2612.1001.25.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.GamingApp_2612.1001.25.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsNotepad",
+    "Version": "11.2609.11.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2609.11.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.AVCEncoderVideoExtension",
+    "Version": "1.1.57.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.AVCEncoderVideoExtension_1.1.57.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsTerminal",
+    "Version": "1.25.3131.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.ScreenSketch",
+    "Version": "11.2609.15.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.ScreenSketch_11.2609.15.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftWindows.Client.WebExperience",
+    "Version": "526.28801.60.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_526.28801.60.0_x64__cw5n1h2txyewy"
+  },
+  {
+    "Name": "Microsoft.WindowsAlarms",
+    "Version": "11.2607.20.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAlarms_11.2607.20.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.7.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.7.0.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsAppRuntime.2",
+    "Version": "2.7.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsAppRuntime.2_2.7.0.0_x86__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftCorporationII.WinAppRuntime.Main.2",
+    "Version": "2.7.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MicrosoftCorporationII.WinAppRuntime.Main.2_2.7.0.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WebpImageExtension",
+    "Version": "1.2.47.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WebpImageExtension_1.2.47.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Paint",
+    "Version": "11.2609.441.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Paint_11.2609.441.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.HEIFImageExtension",
+    "Version": "1.2.65.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.HEIFImageExtension_1.2.65.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.StartExperiencesApp",
+    "Version": "1.398.9.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.StartExperiencesApp_1.398.9.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "aimgr",
+    "Version": "0.20.65.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\aimgr_0.20.65.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.OneDrive.Photos",
+    "Version": "26.212.1029.6",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.OneDrive.Photos_26.212.1029.6_neutral__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.OneDriveSync",
+    "Version": "26212.1029.6.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.OneDriveSync_26212.1029.6.0_neutral__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.PowerAutomateDesktop",
+    "Version": "1.0.2165.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.PowerAutomateDesktop_1.0.2165.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.YourPhone",
+    "Version": "1.26101.119.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.YourPhone_1.26101.119.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.OfficePushNotificationUtility",
+    "Version": "16.0.20625.20142",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.OfficePushNotificationUtility_16.0.20625.20142_neutral__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.Office.ActionsServer",
+    "Version": "16.0.20625.20142",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.Office.ActionsServer_16.0.20625.20142_neutral__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MSTeams",
+    "Version": "26304.1207.5384.858",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MSTeams_26304.1207.5384.858_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "MicrosoftCorporationII.WinAppRuntime.Singleton",
+    "Version": "8002.7.0.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\MicrosoftCorporationII.WinAppRuntime.Singleton_8002.7.0.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "5319275A.WhatsAppDesktop",
+    "Version": "2.2646.104.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\5319275A.WhatsAppDesktop_2.2646.104.0_x64__cv1g1gvanyjgm"
+  },
+  {
+    "Name": "Microsoft.GamingServices",
+    "Version": "39.119.25001.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.GamingServices_39.119.25001.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.VisualStudioCode",
+    "Version": "1.0.149.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.VisualStudioCode_1.0.149.0_neutral__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "OpenAI.Codex",
+    "Version": "26.1201.5006.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1201.5006.0_x64__2p2nqsd0c76g0"
+  },
+  {
+    "Name": "OpenAI.CodexPrimaryRuntime.v26-1204-861-0",
+    "Version": "26.1204.861.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt"
+  },
+  {
+    "Name": "OpenAI.CodexPrimaryRuntime.v26-1205-35-0",
+    "Version": "26.1205.35.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt"
+  },
+  {
+    "Name": "Microsoft.WindowsStore",
+    "Version": "22610.1401.18.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_22610.1401.18.0_x64__8wekyb3d8bbwe"
+  },
+  {
+    "Name": "Microsoft.WindowsSoundRecorder",
+    "Version": "1.1.136.0",
+    "InstallLocation": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsSoundRecorder_1.1.136.0_x64__8wekyb3d8bbwe"
+  }
+]

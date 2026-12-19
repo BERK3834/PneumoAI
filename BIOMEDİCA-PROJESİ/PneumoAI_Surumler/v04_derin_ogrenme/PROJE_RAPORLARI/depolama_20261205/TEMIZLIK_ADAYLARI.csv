@@ -1,0 +1,20 @@
+﻿Tur,Ad,Yol,GiB,Degerlendirme
+Oyun,GTA V,C:/Program Files/Epic Games/GTAV,120.32,Oynamıyorsan oyun başlatıcısından kaldırılabilir. Kullanılmadığı doğrulanmadı.
+Oyun,FC 26,C:/Program Files (x86)/Steam/steamapps/common/FC 26,58.77,Oynamıyorsan Steam/EA üzerinden kaldır. İki kayıt aynı klasöre bağlı; boyutu iki kez sayma.
+Oyun,VALORANT,C:/Riot Games/VALORANT,33.13,Oynamıyorsan uygulama kaldırma aracı üzerinden değerlendir.
+Kişisel veri,GTA video klipleri,C:/Users/ASUS/Documents/Rockstar Games/GTA V/videos,9.05,"Kişisel kayıtlar; izle, gerekiyorsa başka diske taşı. Gereksiz olduğu varsayılamaz."
+Geliştirme,Android emülatör sistemleri,C:/Users/ASUS/AppData/Local/Android/Sdk/system-images,10.57,Kullanılmayan sanal cihaz/sistem imajlarını SDK yöneticisinden kaldırma adayı; çalışan projeleri kontrol et.
+Önbellek,npm önbelleği,C:/Users/ASUS/AppData/Local/npm-cache,3.11,Paket yöneticisiyle temizlik adayı; ileride yeniden indirme gerekir.
+Önbellek,Gradle önbelleği,C:/Users/ASUS/.gradle/caches,2.6,Android/Java derlemeleri kapalıyken değerlendirilir; sonraki derleme yeniden indirebilir.
+Önbellek,uv önbelleği,C:/Users/ASUS/AppData/Local/uv/cache,2.25,Paket yöneticisiyle temizlik adayı. Uygulama ortamlarının dosya paylaşımı nedeniyle fiziksel kazanım farklı olabilir.
+Önbellek,VS Code eklenti paketleri,C:/Users/ASUS/AppData/Roaming/Code/CachedExtensionVSIXs,1.69,Kurulu eklentilerden ayrı paket önbelleği; VS Code kapalıyken temizlik adayı.
+Önbellek,Spotify Data,C:/Users/ASUS/AppData/Local/Spotify/Data,2.04,Spotify içinden önbellek temizleme adayı; tekrar indirme olabilir.
+Geçici,Kullanıcı Temp,C:/Users/ASUS/AppData/Local/Temp,1.95,Windows geçici dosya temizliği ile değerlendir; kullanımda olan dosyaları atla.
+Kurulum/yedek,Autodesk WI,C:/Autodesk/WI,2.72,Muhtemel kurulum dosyaları; kurulum ve onarım gereksinimi doğrulanmadan silme.
+Kurulum/yedek,nRF indirilenleri,C:/ncs/downloads,1.95,İndirilen araç paketleri; etkin SDK kurulum ilişkisini kontrol et.
+Kurulum/yedek,Keil Backup.001,C:/Users/ASUS/AppData/Local/Keil_v5/Backup.001,3.01,Yedek adını taşıyor; içeriğin ve geri dönüş ihtiyacının doğrulanması gerekir.
+Eski sürüm,Office 2007 Office12,C:/Program Files (x86)/Microsoft Office/Office12,0.53,365 de kurulu. 2007 gerekmiyorsa Programlar üzerinden kaldırma adayı; Office klasörünü bütünüyle silme.
+İnceleme gerekli,Kullanıcı kökündeki Git geçmişi,C:/Users/ASUS/.git,16.23,16 GiB büyük bir depo geçmişi; depo ilişkisi ve yedek doğrulanmadan silme. Git geçmişini değiştirmedik.
+Korunacak,MATLAB R2025b,C:/Program Files/MATLAB/R2025b,8.45,PneumoAI için aktif gereksinim; sırf büyük olduğu için kaldırılmamalı.
+Geliştirme,STM32CubeIDE,C:/ST/STM32CubeIDE_1.19.0,3.78,Elektronik projelerinde kullanıyorsan gerekli; kullanılmıyorsa kaldırma adayı.
+Geliştirme,Visual Studio Build Tools,C:/Program Files (x86)/Microsoft Visual Studio/2022,3.36,Derleyici kullanan projeler için gerekebilir; bağımlılık kontrolünden sonra karar ver.

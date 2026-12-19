@@ -1,0 +1,15 @@
+DOĞRULAMA — 14 Aralık 2026
+
+Ana kaynak: main.tex. IEEEtran conference sınıfı, 7 sayfa, 11 kaynak.
+Codex yerleşik LaTeX derleyicisi başarı döndürdü.
+Tectonic ile PDF dışa aktarma exit 0 ile tamamlandı.
+PDF pypdf ile tekrar açıldı; yedi sayfada metin var.
+Bütün sayfalar PNG olarak render edildi ve sayfa görünümü incelendi.
+Kaynakça anahtarları eksiksiz; overfull kutu ve tanımsız atıf/referans yok.
+Tectonic/XeTeX günlüğünde başlangıç font eşleme, inputenc'in UTF-8 motorunda
+yoksayılması ve kaynakçadaki uzun bağlantılar için underfull satır uyarıları var.
+Görünür taşma/kesilme görülmedi. Derleme uyarısızmış gibi sunulmuyor.
+Overleaf hesabında derleme yapılmadı; önerilen derleyici pdfLaTeX.
+İsim/kurum düzenlemesi ve Overleaf derleyicisi sayfa kırılmalarını etkileyebilir.
+MATLAB çalıştırılmadı; model, veri veya eğitim kodu değiştirilmedi.
+Özgün Downloads/Chest_XRay_3Class_Proposal.pdf korunmuştur.

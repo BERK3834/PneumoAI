@@ -1,0 +1,31 @@
+V2 250 / 5377 | PNG round-trip verified
+V2 500 / 5377 | PNG round-trip verified
+V2 750 / 5377 | PNG round-trip verified
+V2 1000 / 5377 | PNG round-trip verified
+V2 1250 / 5377 | PNG round-trip verified
+V2 1500 / 5377 | PNG round-trip verified
+V2 1750 / 5377 | PNG round-trip verified
+V2 2000 / 5377 | PNG round-trip verified
+V2 2250 / 5377 | PNG round-trip verified
+V2 2500 / 5377 | PNG round-trip verified
+V2 2750 / 5377 | PNG round-trip verified
+V2 3000 / 5377 | PNG round-trip verified
+V2 3250 / 5377 | PNG round-trip verified
+V2 3500 / 5377 | PNG round-trip verified
+V2 3750 / 5377 | PNG round-trip verified
+V2 4000 / 5377 | PNG round-trip verified
+V2 4250 / 5377 | PNG round-trip verified
+{Error using matlab.internal.imagesci.pngwritec
+PNG library failed:
+Write Error
+
+Error in writepng (line 316)
+matlab.internal.imagesci.pngwritec(data, map, filename, colortype, bitdepth, ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in imwrite (line 580)
+        feval(fmt_s.write, data, map, filename, paramPairs{:});
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_v2 (line 60)
+            encoded=uint16(round(variants(:,:,m)*65535)); imwrite(encoded,dst);
+                                                          ^^^^^^^^^^^^^^^^^^^^
+} 

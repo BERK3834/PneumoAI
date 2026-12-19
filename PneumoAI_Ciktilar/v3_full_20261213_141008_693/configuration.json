@@ -1,0 +1,35 @@
+{
+  "Version": "3.0",
+  "Mode": "full",
+  "ExecutionEnvironment": "gpu",
+  "Classes": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "Seed": 42,
+  "MiniBatchSize": 8,
+  "InitialLearnRate": 0.0001,
+  "MaxEpochs": 10,
+  "Architectures": [
+    "resnet18",
+    "resnet50"
+  ],
+  "Methods": [
+    "baseline",
+    "clahe",
+    "clahe_gaussian"
+  ],
+  "TrainingCapPerClass": null,
+  "ValidationCapPerClass": null,
+  "TestEvaluation": true,
+  "Augmentation": true,
+  "CheckpointSelection": "validation macroF1",
+  "FinalSelection": "macroF1 descending, balanced accuracy descending, preset order",
+  "FineTuning": "all learnable parameters; fixed 1e-4 learning rate",
+  "InputScale": "uint16 -> single [0,1] -> RGB replicated [0,255]; network normalization retained",
+  "ManifestSHA256": "701101724f520fe7279d78052b89dfa84fbb2286916bc6cbdd634d441ea7a27e",
+  "V21SummarySHA256": "d38d7193260757e7c3c4f8eeb656eed038c837bfaeb077b507b38fceef8e06ee",
+  "PreprocessSHA256": "c6ceb31ad6da9ae19c70dde12b022120a5cc09650a0110a43a2bd95ef93f129c",
+  "ReadImageSHA256": "9f4ea6af76466cce8fce69cf24fa4ef31ff854495e469f43bd6c505147b970e8"
+}

@@ -1,0 +1,292 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+% \usepackage{algorithmic} % No algorithmic environment used.
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+% Additional packages required by the proposal tables and workflow figure.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs,tabularx,array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[hidelinks]{hyperref}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+% Keep images/normal.png, images/bacterial.png and images/viral.png
+% from the Rev3 project beside this source. Compiler: pdfLaTeX.
+\begin{document}
+\title{What Does My Chest X-Ray Show? Classification of Normal, Bacterial Pneumonia, and Viral Pneumonia}
+\author{\IEEEauthorblockN{1\textsuperscript{st} Berk Kaan}
+\IEEEauthorblockA{\textit{Electrical and Electronics Engineering}\\
+\textit{Abdullah G\"ul University}\\
+Kayseri, T\"urkiye\\
+Student ID: 2211011007}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} H\"useyin Ta\c{s}kanat}
+\IEEEauthorblockA{\textit{Electrical and Electronics Engineering}\\
+\textit{Abdullah G\"ul University}\\
+Kayseri, T\"urkiye\\
+Student ID: 2311011099}
+\and
+\IEEEauthorblockN{3\textsuperscript{rd} Mohamed Mostafa}
+\IEEEauthorblockA{\textit{Electrical and Electronics Engineering}\\
+\textit{Abdullah G\"ul University}\\
+Kayseri, T\"urkiye\\
+Student ID: 2211011095}
+}
+
+\maketitle
+\begin{abstract}
+A desktop application will allow analysis of children’s x-rays to classify them into Normal, Bacterial Pneumonia, and Viral Pneumonia. Data analysis, preparation and region-of-interest extraction will be completed. A support vector machine, alongside pre-trained ImageNet ResNet-18 and ResNet-50 convolutional neural networks will then be analyzed. Controlled experiments will assess the effects of image enhancement and ROI cropping. Candidate lung masks will be generated using Otsu thresholding and morphological operations, then compared using Dice and IoU with student-drawn reference masks checked by a second team member. Test data will remain distinct. Macro-F1 values will inform decision making regarding which model to implement. Analysis will comprise category-wise precision, recall and F1 statistics, along with confusion matrices and receiver operating characteristic plots and their associated areas under curve. The chosen deep learning architecture will be linked to common data preparation functionality and utilize Grad-CAM visualization. Individuals will be able to submit an image for analysis by the stored model and so receive predictive output.
+\end{abstract}
+\begin{IEEEkeywords}
+chest X-ray, MATLAB, segmentation, morphology, texture features, support vector machine, ResNet, Grad-CAM
+\end{IEEEkeywords}
+
+\section{Problem Definition and Project Objective}
+The project will design an image-to-label algorithm and a local MATLAB desktop application. A user will load a chest X ray, inspect the prepared input, and receive one of three labels: Normal, Bacterial Pneumonia, or Viral Pneumonia. The application will display the three class scores and a class-specific visual explanation. Hospital deployment will not be an objective.
+
+The selected Kaggle dataset contains pediatric chest radiographs associated with the study by Kermany et al.\cite{kermany,mooney}. The project will evaluate agreement with the recorded dataset labels. Radiographic appearances can overlap between bacterial and viral infections\cite{swingler}; therefore, predictions will be presented as dataset-based classifications.
+
+For input image $I$, saved preprocessing configuration $P$, and model parameters $\theta$, inference will compute
+\begin{equation}
+\mathbf{p}=f_\theta(P(I)),\qquad \hat y=\arg\max_{c\in\{N,B,V\}}p_c,
+\end{equation}
+where the output order is Normal, Bacterial, Viral. The same configuration and class order will be used in training, offline evaluation, and the interface. Measured accuracy will be determined by the proposed experiments.
+
+\section{Dataset Description}
+\subsection{Source, Counts, and Label Mapping}
+The selected source is \emph{Chest X-Ray Images (Pneumonia)} on Kaggle\cite{mooney}. The dataset contains chest radiographs of children aged 1--5 years from Guangzhou Women and Children's Medical Center in China. Differences in image dimensions, exposure, and framing motivate aspect-ratio-preserving resizing and controlled contrast enhancement.
+
+Table~\ref{tab:counts} gives an inventory of the selected local download, not the post-audit training sample count. Pneumonia filenames containing \texttt{bacteria} or \texttt{virus} will supply the subtype; Normal directory membership will supply the normal label. Unrecognized or conflicting labels will require review.
+
+\begin{table}[t]
+\caption{Image Inventory of the Selected Download}
+\label{tab:counts}\centering\small
+\begin{tabular}{lrrrr}\toprule
+Original folder & Normal & Bacterial & Viral & Total\\\midrule
+train & 1341 & 2530 & 1345 & 5216\\
+val & 8 & 8 & 0 & 16\\
+test & 234 & 242 & 148 & 624\\\midrule
+Total & 1583 & 2780 & 1493 & 5856\\\bottomrule
+\end{tabular}
+\end{table}
+
+Fig.~\ref{fig:samples} shows one source example per label. These images illustrate variations in appearance and framing rather than following a diagnostic rule. Factors such as brightness, rib patterns, text, and cropping can affect both textural features and the networks themselves; therefore, qualitative checks will be conducted in addition to aggregate measurements.
+
+\begin{figure}[t]\centering
+\includegraphics[width=.31\columnwidth]{images/normal.png}\hfill
+\includegraphics[width=.31\columnwidth]{images/bacterial.png}\hfill
+\includegraphics[width=.31\columnwidth]{images/viral.png}\\
+\makebox[.31\columnwidth]{\small Normal}\hfill
+\makebox[.31\columnwidth]{\small Bacterial}\hfill
+\makebox[.31\columnwidth]{\small Viral}
+\caption{One example from each dataset class: Normal, Bacterial Pneumonia, and Viral Pneumonia\cite{mooney}.}
+\label{fig:samples}\end{figure}
+
+\subsection{Audit}
+Files will first undergo screening for legibility, size, number of channels and labeling. Identical files will be found by comparison of SHA-256 hashes of the decoded pixels. Possibly related images will then be reviewed. A manifest is produced, detailing which images were accepted, rejected and the reason(s) for rejection. It also includes provisional groups and split membership.
+
+The original 624 test files will retain their original test membership. Original training and validation files are used to create a development dataset. Around 20\% of these will be allocated to validation using a class-stratified, group-aware split. The rest of the development data will be used for training. Where possible, related images will be grouped. Groupings based on filenames will not be recognized as true patient identifiers.
+
+Should an identical file exist within both the test and development data, that within development will be removed. In addition to the main test data, a further deduplicated test subset may also be analyzed. All models will adhere to the same accepted division. Original image files will not be modified. Processed and/or enhanced images will not be regarded as separate cases.
+
+\section{Workflow Plan}
+Fig.~\ref{fig:workflow} summarizes the proposed workflow. Segmentation settings, feature standardization, and model parameters will be developed using development data only. Table~\ref{tab:runs} defines five controlled configurations to keep the comparison manageable.
+
+\begin{figure*}[t]\centering
+\begin{tikzpicture}[box/.style={draw,rounded corners,align=center,font=\small,text width=3.35cm,minimum height=1cm},node distance=.55cm and .5cm,a/.style={-{Latex},thick}]
+\node[box] (d) {Dataset audit\\Fixed development / test};
+\node[box,right=of d] (p) {Shared preprocessing\\Full image or checked ROI};
+\node[box,right=of p] (m) {GLCM + SVM\\ResNet-18 / ResNet-50};
+\node[box,right=of m] (v) {Validation selection\\Lock model and settings};
+\node[box,below=of d] (u) {Upload image\\Saved configuration};
+\node[box,right=of u] (i) {Same preprocessing\\Selected deep network};
+\node[box,right=of i] (o) {Three scores and label\\Grad-CAM overlay};
+\node[box,right=of o] (t) {Final test report\\User guide and export};
+\draw[a] (d)--(p);\draw[a] (p)--(m);\draw[a] (m)--(v);
+\draw[a] (u)--(i);\draw[a] (i)--(o);\draw[a,dashed] (v)--(t);
+\end{tikzpicture}
+\caption{Planned development, inference, and final reporting. The selected saved configuration will connect offline development to the upload interface. Final testing follows validation selection. ROI: region of interest; GLCM: gray-level co-occurrence matrix; SVM: support vector machine.}
+\label{fig:workflow}\end{figure*}
+
+\begin{table}[t]\caption{Planned Comparisons}
+\label{tab:runs}\centering\small
+\begin{tabularx}{\columnwidth}{@{}lYY@{}}\toprule
+Run & Model / input & Purpose\\\midrule
+A & GLCM + SVM; enhanced full image & Handcrafted reference\\
+B & ResNet-18; enhanced full image & Lighter deep reference\\
+C & ResNet-50; enhanced full image & Main deep candidate\\
+D & ResNet-50; unenhanced full image & Contribution of the enhancement chain\\
+E & ResNet-50; enhanced ROI crop & Effect of checked segmentation-based cropping\\\bottomrule
+\end{tabularx}\end{table}
+
+Enhanced images are processed using median filtering and then CLAHE. Non-enhanced images will use the same geometric resizing, intensity scaling, and grayscale-channel replication, without the median and CLAHE operations. Thus runs C and D evaluate together the effect of both enhancement filters (rather than analysing each enhancement filter individually). Run E occurs following analysis of mask(s) as detailed below. Poor quality masks cause a switch to a back-up processing method which processes the whole image – this is recorded.
+
+\section{Preprocessing: Operations and Rationale}
+\subsection{Intensity and Geometry}
+The image will be decoded and converted to grayscale. Unsigned integer intensities will be divided by the maximum value of their storage type, such as 255 for 8-bit images, to obtain values in $[0,1]$.
+After full-image selection or ROI cropping, height $H$ and width $W$ will be resized using
+\begin{equation}
+s=\frac{224}{\max(H,W)},\quad H'=\operatorname{round}(sH),\quad W'=\operatorname{round}(sW).
+\end{equation}
+Bilinear interpolation with antialiasing during reduction will preserve aspect ratio. Centered zero padding will then provide a $224\times224$ input. A $1000\times1500$ image, for example, becomes approximately $149\times224$ with 37 rows above and 38 below. This preserves the complete chosen field while avoiding anisotropic stretching. Padding fraction will be retained for error inspection because border patterns can become shortcuts.
+
+\subsection{Denoising Before Contrast Enhancement}
+For the enhanced configurations, a $3\times3$ median filter will operate on the resized non-padded image with symmetric boundary handling. The pixel will be replaced by the median of its neighborhood. The median filter can suppress isolated extreme pixel values; contrast enhancement will be performed by CLAHE. Applying it before CLAHE aims to limit the subsequent amplification of isolated extreme values. Although a small kernel size provides good local control, it can also cause loss in fine detail. Evaluation against Run D will determine the usefulness of this approach.
+
+CLAHE will then adjust local intensity histograms with MATLAB \texttt{adapthisteq}, using $8\times8$ contextual tiles, \texttt{ClipLimit=0.01}, 256 bins, and a uniform target distribution\cite{clahe,zuiderveld}. Clipping is used to control histogram density. Interpolating across tile boundaries further softens edges between tiles. Both processes can highlight regions of differing contrast and/or enhance image and/or data acquisition related features. These effects do not guarantee better subtype classification.
+
+
+
+Gaussian smoothing will not be applied after median filtering. Instead only a single de-noising and a single enhancing process will be used – minimising both total blurring and number of options to consider. Rather than assuming that all noise follows an impulse model, we will verify the suitability of using a median filter (for de-noising) on sample data. Both enhanced and non-enhanced versions of the processing will be fixed during both validation and testing phases.
+
+\subsection{Network Input and Storage}
+After padding, the grayscale plane will be replicated into three identical channels to match the pretrained network input. This operation will not add color information. The input normalization of the loaded MATLAB network will be inspected, and the required scaling will be applied once. Preprocessing settings, padding offsets, and crop coordinates will be saved with the model.
+
+
+Floating point numbers will be used. Should disk-based caching be needed then 8-bit (lossless) PNG images can be used (for the chosen JPEG data source) and decoded in both training and when deploying models. There is no need to store 16-bit images. A comparison will be made between using cached data and directly reading input images – at the nominated quantisation level. Large image sets will be shared (not individually copied) for different versions of software.
+
+\section{Exploratory Lung Segmentation and Morphology}
+\subsection{Candidate Mask and ROI Crop}
+Segmentation will aim to estimate a useful bilateral lung region for an ROI crop, not delineate pneumonia lesions. On a separate grayscale image resized to a 512-pixel longest side, the algorithm will apply a $3\times3$ median filter and compute an Otsu threshold within a central thoracic search window. Darker pixels below the threshold will form candidate regions. Otsu selects a threshold by maximizing between-class intensity variance\cite{otsu}; exposure, background air, and dense opacities can violate the assumed separation.
+
+The search window will initially span 10--90\% of image width and 5--95\% of height. Candidate components connected to the search-window boundary will be removed to reduce background inclusion. Opening with a disk-shaped structuring element of radius two pixels will remove small foreground structures. Closing with radius five pixels will connect short gaps, followed by binary hole filling. Components smaller than 0.5\% of the working image area will be removed. The radii refer to the working resolution with a 512-pixel longest side.
+
+At most two large remaining components with plausible left/right centroids will be retained. Their union will define a bounding rectangle expanded by 5\% of its width and height, clipped to the image. Pixels are extracted from the original (grayscale) image. Masks do not obscure any pixels within a selected region. If a mask is blank, single sided and/or unrealistically small/ large then the whole image will be analyzed. Initial validity checks will require two components on opposite sides of the centerline and a combined mask area of 10--70\% of the working image. Every fallback and reason will be logged.
+
+These thresholds are initial development settings. Selecting two large components and checking their area cannot by themselves establish a correct lung mask. Manual reference masks and a crop-retention check will therefore be used before segmentation-based cropping is included in classifier training.
+\subsection{Small Reference-Mask Validation}
+Forty accepted development images will be selected using a fixed random seed, with all three classes represented as evenly as possible. Twenty images will be used to develop the segmentation settings, and twenty separate images will evaluate the locked segmentation procedure. This allocation is specific to segmentation assessment and is distinct from the classifier training/validation split. The procedure uses thresholding and morphology rather than a trained segmentation network. No test images will be used for mask development or validation.
+
+A hand drawn mask will be produced following a documented process. This will highlight visible lung areas but not background or cardiac structures. All masks will then be checked by a second researcher and discrepancies noted. Student generated masks will be produced. It will not be presumed that these will be of high expert standard. Mask production and checking will occur independently of algorithm processing.
+
+For predicted mask $M$ and reference $G$, reporting will include
+\begin{equation}
+\mathrm{Dice}=\frac{2|M\cap G|}{|M|+|G|},\qquad
+\mathrm{IoU}=\frac{|M\cap G|}{|M\cup G|},
+\end{equation}
+IoU denotes intersection over union. Empty predicted masks will be counted as failures. Reporting will include per-class Dice and IoU, fallback frequency, and the proportion of reference lung pixels retained inside the final crop. The predefined feasibility gate will require a median held-out Dice score of at least $0.80$, retention of at least $95\%$ of reference lung pixels in at least 18 of 20 cases, and no systematic failure confined to one class. These are project-defined criteria. If the gate is not met, segmentation results and errors will still be reported, while the application will use a full-image classifier.
+
+\section{Feature Extraction and Baseline Model}
+\subsection{Handcrafted Feature List}
+The baseline will use a compact 28-feature vector from the non-padded $H'\times W'$ grayscale image, excluding artificial canvas borders. This will describe local intensity relationships without requiring an accurate lung mask. A gray-level co-occurrence matrix (GLCM) counts pairs of quantized intensities at specified offsets\cite{glcm}. Images will be quantized into 16 fixed levels over $[0,1]$. Symmetric matrices will be computed for distances one and two pixels, each at four directions: $0^\circ$, $45^\circ$, $90^\circ$, and $135^\circ$.
+
+For each distance, contrast, homogeneity, energy, and correlation will be averaged across the four directions, producing eight values. Repeating this extraction for the left and right image halves will add sixteen values. Global mean intensity, standard deviation, and the 10th and 90th intensity percentiles will complete the 28-feature vector. The image halves are spatial regions rather than verified lung fields. Undefined GLCM correlation in constant regions will be assigned zero and flagged, ensuring finite feature values.
+
+\begin{table}[t]\caption{Features and Their Intended Image Relationship}
+\label{tab:features}\centering\small
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{.25\columnwidth}Y@{}}\toprule
+Feature group & Mechanism and rationale\\\midrule
+GLCM contrast & Weighted squared intensity differences; describes local contrast variation.\\
+GLCM homogeneity & Weights near-diagonal intensity pairs more heavily; describes neighboring-intensity similarity.\\
+GLCM energy & Sum of squared pair probabilities; describes concentration of the texture distribution.\\
+GLCM correlation & Normalized relationship between paired intensities; distinct from image-duplicate correlation.\\
+Whole / bilateral summaries & Four features at two distances for the whole image and each half: $4\times2\times3=24$.\\
+Mean, standard deviation, 10th and 90th percentiles & Four global intensity summaries; sensitive to exposure as well as image content.\\
+CNN spatial maps and pooled vector & Learned representations; standard ResNet-18/50 pooled dimensions are 512/2048, respectively.\\\bottomrule
+\end{tabularx}\end{table}
+
+Radiographs have varying intensities and textures at different scales. Rather than defining general rules (for example ‘homogeneous means bacteria’), the classifier will learn links from labeled data provided during training. Opportunities for exploiting information relating to exposure will still exist. Local binary pattern and Gabor features will be omitted from the initial baseline to keep the feature set compact.
+\subsection{Multiclass Support Vector Machine}
+A support vector machine (SVM) baseline will use a Gaussian radial basis function kernel and one-versus-one error-correcting output codes through MATLAB \texttt{fitcecoc}\cite{svm}. Feature means and standard deviations will be fitted only on training rows and reused unchanged. Constant columns will be dropped using training data only. Class weights will be based on the accepted training counts.
+
+After standardization, box constraints $C\in\{0.1,1,10\}$ and kernel scales $\{1,\sqrt d,2\sqrt d\}$, with retained feature dimension $d$, will form a nine-configuration validation search. Macro-F1 will select the baseline configuration; ties will prefer the smaller $C$ and then the smaller kernel scale. Continuous class scores will be retained for ROC evaluation. The baseline will contextualize deep-learning performance without presupposing that a CNN must win.
+
+\section{Deep Learning and Training Configuration}
+\subsection{ResNet-18 and ResNet-50}
+ImageNet-pretrained ResNet-18 will be the lower-compute reference and ResNet-50 the main higher-capacity candidate\cite{he,matlabnet}. Residual blocks combine a learned transformation with an identity or projected connection, $\mathbf y=F(\mathbf x)+\mathbf x$, supporting optimization of deeper networks. Both classifiers will replace the source classification head with three outputs in the same fixed order.
+
+The standard 224-input final spatial representations have approximately $7\times7\times512$ and $7\times7\times2048$ activations, respectively. Global average pooling will produce 512 or 2048 learned values for a three-output head. Early responses can encode edges and intensity changes, while deeper responses combine local patterns across larger fields. Their exact meaning will be learned; the project will inspect the actual MATLAB graph and tensor dimensions rather than assign disease names to individual channels.
+
+\begin{table}[t]\caption{Initial Deep-Learning Configuration}
+\label{tab:training}\centering\small
+\begin{tabularx}{\columnwidth}{@{}p{.31\columnwidth}Y@{}}\toprule
+Setting & Planned choice\\\midrule
+Input & $224\times224\times3$; replicated grayscale\\
+Initialization & Verified ImageNet pretrained weights\\
+Optimization & Adam; learning rate $10^{-4}$; moment decay 0.9/0.999\\
+Mini-batch & 16; identical effective batch policy across comparisons\\
+Budget & 10 initial epochs; validation each epoch\\
+Loss & Training-count-weighted cross-entropy\\
+Selection & Best validation macro-F1; tie: balanced accuracy, then earlier epoch\\
+Augmentation & Rotation $\pm5^\circ$; translation $\pm10$ pixels; scale 0.95--1.05\\
+Shuffle / seed & Every epoch; initial random seed 42\\\bottomrule
+\end{tabularx}\end{table}
+
+\subsection{Epochs, Batch Normalization, and Feasibility}
+Adam will adapt updates using gradient moments\cite{adam}. A learning rate of $10^{-4}$ will start fine-tuning conservatively. All learnable parameters will initially be optimized. Mini-batch size 16 will help alleviate issues relating to very small batches used for batch normalization (BN). BN statistics will be monitored and recorded based on the behavior observed when testing both training and inference using the currently installed version of MATLAB. Note that batch size 16 does not automatically ensure stable BN statistics.
+
+Before full training, a short development-data run will check memory use and model save/reload consistency. If batch size 16 exceeds available memory, a consistent revised configuration will be established for the compared deep models. A batch-eight fallback will require a separately implemented and tested method for fixing BN running statistics. Reducing batch size does not itself freeze BN, and setting its learnable-parameter update rates to zero does not freeze running moments. Any fallback configuration will be documented before the full comparisons.
+An epoch is one pass through the training examples; an iteration is one mini-batch update. Approximately $\lceil N/B\rceil$ updates will occur per epoch for $N$ images and batch size $B$, depending on partial-batch handling. Ten epochs will be the initial shared budget. If validation is still improving, a documented extension to at most twenty epochs may be applied consistently to the deep candidates before testing. The best validation checkpoint will be restored, avoiding a rule that the final epoch must be best.
+
+For class $c$, with $n_c$ training cases, the initial loss weight will be $w_c=N/(3n_c)$. Cross-entropy for a true class $y$ will use $-w_y\log p_y$. No validation or test class frequency will enter this calculation. This compensates for the larger bacterial category while keeping the validation metric class-balanced.
+
+Augmentation will be applied only to the training subset after partitioning. Validation and test images will not be augmented. Slight rotations, shifts and zooms will help to increase robustness to variation in spatial arrangement. Output image size will be maintained and the method of padding noted. Examples will be assessed to ensure that no unrequired image truncation has occurred. As CLAHE is used to alter contrast, initial brightness augmentation will not be implemented as further intensity manipulation could make analysis more complex. Flipping will also not be carried out. Deterministic preprocessing will be used for validation, testing and inference uploading.
+
+\section{Evaluation and Application Integration}
+\subsection{Selection, Metrics, and ROC Curves}
+All models will be evaluated using a common validation set. The model(s) and final deep network settings for deployment will be chosen based on maximum validation macro-F1 (with balanced accuracy used to break any draws). Even if SVM performs better than the deep networks – which will be explicitly noted – it will still be included as a reference comparator. Finalized models and settings will be fixed prior to testing on the original test set.
+
+The report will include accuracy, per-class precision/recall/F1, balanced accuracy, and a confusion matrix with actual labels as rows. Macro-F1 is
+\begin{equation}
+\begin{aligned}
+P_c&=\frac{TP_c}{TP_c+FP_c},\quad R_c=\frac{TP_c}{TP_c+FN_c},\\
+F_{1,\mathrm{macro}}&=\frac13\sum_c\frac{2P_cR_c}{P_c+R_c}.
+\end{aligned}
+\end{equation}
+TP, FP and FN represent true positive, false positive and false negative respectively. Specific handling of zero denominators will follow a defined approach. Macro averaging allocates equal importance to each class. Accuracy across all classes may obscure sub-optimal results for smaller classes such as Viral.
+
+Receiver operating characteristic (ROC) curves and area under the curve (AUC) will be computed using a one-versus-rest approach. For each class, its continuous score will rank images belonging to that class against all remaining images. Per-class AUC and their unweighted macro average will be reported using the fixed Normal/Bacterial/Viral score-column order. ROC analysis requires continuous ranking scores rather than calibrated probabilities. These measures will supplement the three-class predictions, confusion matrix, and macro-F1.
+The five configurations will be finalized before test evaluation. Test results will support comparison and error analysis without further hyperparameter tuning. Any previous use of this public test set will be disclosed. Correct and incorrect examples will be inspected by class and error type, considering mask failures, visible annotations, crop retention, and prediction scores. Single-image inference time will be measured separately from initial model-loading overhead, with the hardware and software versions recorded.
+
+\subsection{MATLAB Desktop Workflow and Grad-CAM}
+An App will allow users to upload images and view both raw and processed versions. There will also be provision to switch on Grad-CAM and output results to local storage. Once set up, only one instance of a chosen deep learning model (and associated pre-processing information) will be loaded. Poorly formatted files and those for which inference cannot be performed will result in appropriate error notifications. Users can cancel at any point – returning to a well defined state.
+
+Grad-CAM computes gradients of the selected class score with respect to the final convolutional feature maps\cite{gradcam,matlabcam}. Channel specific importance values are derived from spatially averaging these gradients. Summing the weighted channels and passing through a ReLU function provides the visualization. Both the chosen model layer(s) and class will be saved. Thus, relative model responsiveness can be analyzed – without pre-supposing particular morphologies for either bacteria (focally) or viruses (spread out).
+
+Heatmaps will first be resized to the $224\times224$ prepared canvas. Padding will then be removed using the saved offsets. The remaining map will be resized and positioned within the original image using the stored crop and scaling coordinates. A static or non-functioning heatmap will be disabled. Neither raw gradient nor SmoothGrad based saliency analysis will be included within the functionality – to allow complete examination of a single approach to explaining model behavior.
+\begin{table}[t]\caption{Verification Before Final Application Delivery}
+\label{tab:gates}\centering\small
+\begin{tabularx}{\columnwidth}{@{}p{.27\columnwidth}Y@{}}\toprule
+Component & Required evidence\\\midrule
+Data & Reproducible labels, exclusion reasons, fixed membership\\
+Segmentation & Separate manual-reference subset, Dice/IoU, crop retention and fallback log\\
+Features & Fixed dimensions; training-only scaling; no padding-induced texture\\
+Model & Save/reload scores agree; fixed class order and preprocessing\\
+Evaluation & Hand-checkable metric examples and ROC score-column checks\\
+Application & Offline/UI prediction agreement, valid overlay coordinates, upload/cancel/error/export checks\\\bottomrule
+\end{tabularx}\end{table}
+
+\section{Resources, Responsibilities, and Deliverables}
+The implementation will require MATLAB, Image Processing Toolbox, Deep Learning Toolbox, and pretrained ResNet-18/50 weights. The SVM baseline additionally requires Statistics and Machine Learning Toolbox. GPU training requires Parallel Computing Toolbox and a compatible device/driver. Toolbox and license availability will be checked before implementing the baseline; no paid installation will be assumed. GLCM extraction uses image-processing functions, avoiding a new dependency on a local-binary-pattern package.
+
+Raw data, manual reference masks, code, and outputs will be stored separately. Configuration files will record transformations, network initialization, random seed, class order, split identity, and selected checkpoint. Figures and reports will link back to their source inputs. The desktop archive will reference shared data instead of duplicating the complete image collection.
+
+
+
+The proposed responsibilities are: Berk Kaan---data auditing, preprocessing, and integration checks; H\"useyin Ta\c{s}kanat---reference masks, segmentation, and the SVM baseline; Mohamed Mostafa---ResNet training, evaluation, Grad-CAM, and application development. Each member's outputs will be reviewed by another team member.
+
+Deliverables will include a MATLAB source code project (plus associated data and mask information files), a short summary (baseline, deep and ROI) comparison, chosen deep learning model(s) and an upload tool together with guidance. Even if initial segmentation does not pass validation checks – this will be recorded and a complete image analysis undertaken. Separate reports will detail classification results, segmented image analysis and system operation. Thus all required aspects of analysis can be addressed within a workable project.
+\begin{thebibliography}{16}
+\bibitem{kermany} D. S. Kermany \emph{et al.}, ``Identifying medical diagnoses and treatable diseases by image-based deep learning,'' \emph{Cell}, vol. 172, no. 5, pp. 1122--1131.e9, 2018, doi: 10.1016/j.cell.2018.02.010.
+\bibitem{mooney} P. Mooney, ``Chest X-Ray Images (Pneumonia),'' Kaggle. [Online]. Available: \url{https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia}. Accessed: Dec. 14, 2026.
+\bibitem{swingler} G. H. Swingler, ``Radiologic differentiation between bacterial and viral lower respiratory infection in children: A systematic literature review,'' \emph{Clinical Pediatrics}, vol. 39, no. 11, pp. 627--633, 2000.
+\bibitem{zuiderveld} K. Zuiderveld, ``Contrast limited adaptive histogram equalization,'' in \emph{Graphics Gems IV}. Academic Press, 1994, pp. 474--485.
+\bibitem{clahe} MathWorks, ``adapthisteq: Contrast-limited adaptive histogram equalization.'' [Online]. Available: \url{https://www.mathworks.com/help/images/ref/adapthisteq.html}. Accessed: Dec. 14, 2026.
+\bibitem{matlabnet} MathWorks, ``imagePretrainedNetwork: Pretrained neural network for images.'' [Online]. Available: \url{https://www.mathworks.com/help/deeplearning/ref/imagepretrainednetwork.html}. Accessed: Dec. 14, 2026.
+\bibitem{he} K. He, X. Zhang, S. Ren, and J. Sun, ``Deep residual learning for image recognition,'' in \emph{Proc. IEEE CVPR}, 2016, pp. 770--778, doi: 10.1109/CVPR.2016.90.
+\bibitem{adam} D. P. Kingma and J. Ba, ``Adam: A method for stochastic optimization,'' in \emph{Proc. ICLR}, 2015. [Online]. Available: \url{https://arxiv.org/abs/1412.6980}.
+\bibitem{matlabcam} MathWorks, ``gradCAM: Explain network predictions using Grad-CAM.'' [Online]. Available: \url{https://www.mathworks.com/help/deeplearning/ref/gradcam.html}. Accessed: Dec. 14, 2026.
+\bibitem{gradcam} R. R. Selvaraju, M. Cogswell, A. Das, R. Vedantam, D. Parikh, and D. Batra, ``Grad-CAM: Visual explanations from deep networks via gradient-based localization,'' in \emph{Proc. IEEE ICCV}, 2017, pp. 618--626, doi: 10.1109/ICCV.2017.74.
+
+\bibitem{otsu} N. Otsu, ``A threshold selection method from gray-level histograms,'' \emph{IEEE Trans. Systems, Man, and Cybernetics}, vol. 9, no. 1, pp. 62--66, 1979, doi: 10.1109/TSMC.1979.4310076.
+\bibitem{glcm} MathWorks, ``graycomatrix: Create gray-level co-occurrence matrix from image.'' [Online]. Available: \url{https://www.mathworks.com/help/images/ref/graycomatrix.html}. Accessed: Dec. 14, 2026.
+\bibitem{svm} MathWorks, ``fitcecoc: Fit multiclass models for support vector machines or other classifiers.'' [Online]. Available: \url{https://www.mathworks.com/help/stats/fitcecoc.html}. Accessed: Dec. 14, 2026.
+\end{thebibliography}
+\end{document}

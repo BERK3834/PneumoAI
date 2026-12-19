@@ -1,0 +1,1 @@
+Statistics ve SVM pilot kontrolü tamamlandı. Sonraki oturumda BASLA_R2_TR.md üzerinden full ve manuel maskeler; bu tur uzun eğitim başlatılmadı.

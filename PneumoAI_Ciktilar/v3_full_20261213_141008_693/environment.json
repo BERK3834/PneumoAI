@@ -1,0 +1,26 @@
+{
+  "MatlabVersion": "25.2.0.3150157 (R2025b) Update 4",
+  "DeepLearningInstalled": true,
+  "ImageProcessingInstalled": true,
+  "ParallelComputingInstalled": true,
+  "GPUAvailable": true,
+  "GPUStatus": "checked",
+  "Networks": [
+    {
+      "Name": "resnet18",
+      "PretrainedWeightsLoaded": true,
+      "ErrorIdentifier": "",
+      "Message": ""
+    },
+    {
+      "Name": "resnet50",
+      "PretrainedWeightsLoaded": true,
+      "ErrorIdentifier": "",
+      "Message": ""
+    }
+  ],
+  "TrainingPerformed": false,
+  "AvailableGPUCount": 1,
+  "CPUReady": true,
+  "GPUReady": true
+}

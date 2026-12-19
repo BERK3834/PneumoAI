@@ -1,0 +1,41 @@
+V2 250 / 5377 | PNG round-trip verified
+V2 500 / 5377 | PNG round-trip verified
+V2 750 / 5377 | PNG round-trip verified
+V2 1000 / 5377 | PNG round-trip verified
+V2 1250 / 5377 | PNG round-trip verified
+V2 1500 / 5377 | PNG round-trip verified
+V2 1750 / 5377 | PNG round-trip verified
+V2 2000 / 5377 | PNG round-trip verified
+V2 2250 / 5377 | PNG round-trip verified
+V2 2500 / 5377 | PNG round-trip verified
+V2 2750 / 5377 | PNG round-trip verified
+V2 3000 / 5377 | PNG round-trip verified
+V2 3250 / 5377 | PNG round-trip verified
+V2 3500 / 5377 | PNG round-trip verified
+V2 3750 / 5377 | PNG round-trip verified
+V2 4000 / 5377 | PNG round-trip verified
+V2 4250 / 5377 | PNG round-trip verified
+V2 4500 / 5377 | PNG round-trip verified
+V2 4750 / 5377 | PNG round-trip verified
+V2 5000 / 5377 | PNG round-trip verified
+V2 5250 / 5377 | PNG round-trip verified
+V2 COMPLETED | 5377 sources | 16131 PNGs
+Output: C:\Users\ASUS\Desktop\PneumoAI_Ciktilar\v2_kendim_20261205_153639_v2
+
+ans = 
+
+  struct with fields:
+
+                      Accepted: 5377
+                 GeneratedPNGs: 16131
+                    TargetSize: 224
+                  OriginalTest: 624
+    AdditionalDeduplicatedTest: 618
+                SplitPreserved: 1
+     SourcePixelHashesVerified: 5377
+      AllPNGRoundTripsVerified: 1
+         MaxNormalizationError: 7.6890e-06
+                  ModelTrained: 0
+                ReviewRequired: 1
+                       Methods: ["baseline"    "clahe"    "clahe_gaussian"]
+

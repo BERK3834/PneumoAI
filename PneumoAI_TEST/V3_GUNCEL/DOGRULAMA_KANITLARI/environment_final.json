@@ -1,0 +1,17 @@
+{
+  "MatlabVersion": "25.2.0.3150157 (R2025b) Update 4",
+  "DeepLearningInstalled": true,
+  "ImageProcessingInstalled": true,
+  "ParallelComputingInstalled": false,
+  "GPUAvailable": false,
+  "GPUStatus": "not_checked_toolbox_missing",
+  "Networks": {
+    "Name": "resnet50",
+    "PretrainedWeightsLoaded": false,
+    "ErrorIdentifier": "nnet_cnn:imagePretrainedNetwork:NotInstalled",
+    "Message": "resnet50 requires the Deep Learning Toolbox Model for ResNet-50 Network support package for the pretrained weights. To install this support package, use the <a href=\"matlab: matlab.addons.supportpackage.internal.explorer.showSupportPackages('RESNET50', 'tripwire')\" style=\"font-weight:normal\">Add-On Explorer</a>. To obtain the untrained layers, use imagePretrainedNetwork(\"resnet50\",Weights=\"none\"), which does not require the support package."
+  },
+  "TrainingPerformed": false,
+  "CPUReady": false,
+  "GPUReady": false
+}

@@ -1,0 +1,10 @@
+{
+  "Id": "20261214_004_ieee_template",
+  "Tarih": "14 Aralık 2026",
+  "Baslik": "Proposal kullanıcının IEEE şablonuna uyarlandı",
+  "Yapilan": "14 Aralık 2026: Kullanıcının yapıştırdığı IEEE conference şablonuna Rev3 içeriği uyarlandı; PneumoAI_Overleaf_Proposal_Rev3_20261214/PneumoAI_IEEE_Template.tex oluşturuldu. Üç ayrı yazar/kurum bloğu, gerçek öğrenci kimlikleri; örnek şablon yazıları/fon örneği kaldırıldı. Tablo/TikZ destek paketleri eklendi; mevcut images klasörü gerekli. Yalnız tex teslimi istendi; yeni PDF/ZIP üretilmedi. MATLAB değişmedi.",
+  "Dogrulama": "Kaynak dosya ve yazar blokları kontrol edildi; yerleşik LaTeX derlemesi başarıyla tamamlandı.",
+  "AcikKalan": "Örnek görüntüler için mevcut Rev3 images klasörü aynı projede tutulmalı. Overleaf web hesabında test yapılmadı.",
+  "SonrakiAdim": "Kullanıcı verilen tex dosyasını mevcut Overleaf projesinde ana belge yapacak.",
+  "DurumOzeti": "Rev3 yöntem içeriği korunarak istenen IEEE şablonunda yalnız tex teslimi hazırlandı; model/veri/eğitim değişmedi."
+}

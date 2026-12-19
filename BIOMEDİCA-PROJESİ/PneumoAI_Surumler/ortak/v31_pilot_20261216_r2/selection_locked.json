@@ -1,0 +1,11 @@
+{
+  "Candidate": {
+    "Architecture": "resnet18",
+    "Method": "enhanced",
+    "MacroF1": 0.6585858585858585,
+    "BalancedAccuracy": 0.66666666666666663,
+    "Model": "C:\\Users\\ASUS\\Documents\\ChatGPT\\BIOMEDİCA-PROJESİ\\PneumoAI_Surumler\\ortak\\v31_pilot_20261216_r2\\resnet18_enhanced\\model.mat"
+  },
+  "BeforeTest": true,
+  "HistoricalTestExposure": true
+}

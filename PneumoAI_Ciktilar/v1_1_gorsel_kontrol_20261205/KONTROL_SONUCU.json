@@ -1,0 +1,133 @@
+{
+  "V1": {
+    "DatasetRoot": "C:\\Users\\ASUS\\Desktop\\archive\\chest_xray",
+    "OutputDir": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v1_kendim",
+    "Seed": 42,
+    "ValidationTarget": 0.2,
+    "RawImages": 5856,
+    "Accepted": 5377,
+    "Excluded": 479,
+    "NearDuplicateCandidates": 653522,
+    "CrossSplitCandidates": 306671,
+    "ModelTrained": false,
+    "UnverifiedNearPairs": 653516,
+    "ExactPairsInNearScreen": 6,
+    "NearScreenMeaning": "Coarse dHash candidate PAIRS, not confirmed duplicate images; no automatic exclusions",
+    "GroupPolicy": "Conservative shared filename number; not verified patient identity",
+    "FilenameGroupExclusions": 453,
+    "TestRowsWithDuplicateNote": 12,
+    "Classes": [
+      "Normal",
+      "Bacterial",
+      "Viral"
+    ],
+    "Counts": [
+      [
+        1081,
+        1735,
+        989
+      ],
+      [
+        267,
+        433,
+        248
+      ],
+      [
+        234,
+        242,
+        148
+      ]
+    ],
+    "CountRows": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "ActualValidationFraction": 0.1994529770671155,
+    "ReviewRequired": true
+  },
+  "V11": {
+    "SourceImages": 5856,
+    "Accepted": 5377,
+    "Excluded": 479,
+    "OriginalTest": 624,
+    "DeduplicatedTest": 618,
+    "QualityReviewRequired": 2802,
+    "Similarity": {
+      "ExactHashOverlap": 0,
+      "FilenameGroupOverlap": 0,
+      "CrossClassExactConflicts": 0,
+      "CrossSplitDHashCandidates": 306671,
+      "PHashShortlisted": 3754,
+      "SSIMAndNCCEvaluated": 400,
+      "DetailedEvaluationCapped": true,
+      "HighSimilarityReviewPairs": 0
+    },
+    "NoPatientIDGuarantee": true,
+    "ModelTrained": false
+  },
+  "Kontroller": [
+    {
+      "Kontrol": "V1 işlemi tamamlandı",
+      "Gecti": true,
+      "Kanit": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v1_kendim\\STATUS.txt"
+    },
+    {
+      "Kontrol": "V1.1 işlemi tamamlandı",
+      "Gecti": true,
+      "Kanit": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v1_1_kendim\\STATUS.txt"
+    },
+    {
+      "Kontrol": "Yapay veri testinde PASS kaydı var",
+      "Gecti": true,
+      "Kanit": "C:\\Users\\ASUS\\Desktop\\PneumoAI_TEST\\v1_veri\\PneumoAI_Kaggle_v1_veri\\v1_veri\\test_v1_1_kendim.log"
+    },
+    {
+      "Kontrol": "Kaynak / kabul / dışlama sayıları tutarlı",
+      "Gecti": true,
+      "Kanit": "manifest.csv satırları summary.json ile bağımsız olarak karşılaştırıldı."
+    },
+    {
+      "Kontrol": "Kaynak dosyaların tümü manifestte",
+      "Gecti": true,
+      "Kanit": "Klasörlerdeki dosya adları karşılaştırıldı; piksel karmaları bu kontrolde yeniden hesaplanmadı."
+    },
+    {
+      "Kontrol": "Orijinal test üyeleri korundu",
+      "Gecti": true,
+      "Kanit": "624 kaynak test dosyası; hiçbiri eğitim veya validation grubuna taşınmamış."
+    },
+    {
+      "Kontrol": "Kayıtlı tam piksel hash splitler arasında çakışmıyor",
+      "Gecti": true,
+      "Kanit": "Çakışan kayıtlı değer: 0. Hasta kimliği bağımsızlığı kanıtı değildir."
+    },
+    {
+      "Kontrol": "Dosya grubu splitler arasında çakışmıyor",
+      "Gecti": true,
+      "Kanit": "Çakışan kayıtlı değer: 0. Hasta kimliği bağımsızlığı kanıtı değildir."
+    },
+    {
+      "Kontrol": "İki test listesi doğru oluşturulmuş",
+      "Gecti": true,
+      "Kanit": "Orijinal 624, ilk manifest sırasına göre tekilleştirilmiş 618."
+    },
+    {
+      "Kontrol": "Kalite tablosu özete uyuyor",
+      "Gecti": true,
+      "Kanit": "2802 inceleme bayrağı; kalite nedeniyle otomatik silme yok."
+    },
+    {
+      "Kontrol": "Önceki doğrulanan V1 ile aynı bölünme",
+      "Gecti": true,
+      "Kanit": "Dosya, etiket, grup, kayıtlı hash, kabul durumu ve split birebir karşılaştırıldı."
+    },
+    {
+      "Kontrol": "Üç sınıfın dağılımı özete uyuyor",
+      "Gecti": true,
+      "Kanit": "Her splitte üç sınıf da mevcut."
+    }
+  ],
+  "Tarih": "5 Aralık 2026",
+  "PikselHashYenidenHesaplandi": false
+}

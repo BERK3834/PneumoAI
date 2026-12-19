@@ -1,0 +1,22 @@
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tp41e17560_328b_4b61_97b0_8f822710a615\v1
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tp41e17560_328b_4b61_97b0_8f822710a615\v2
+V2 COMPLETED | 50 sources | 150 PNGs
+Output: C:\Users\ASUS\AppData\Local\Temp\tp41e17560_328b_4b61_97b0_8f822710a615\frozen_v2
+{Error using assert
+Frozen test differs: C:\Users\ASUS\AppData\Local\Temp\tp41e17560_328b_4b61_97b0_8f822710a615\review_fixture\original_test_manifest.csv
+
+Error in run_v21>compareTest (line 146)
+assert(isequaln(expected(:,keys),actual(:,keys)),'cxr:TestMismatch','Frozen test differs: %s',path);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_v21 (line 39)
+compareTest(test,fullfile(v11,'original_test_manifest.csv'),keys);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_tests (line 76)
+v21=fullfile(base,'v21'); result21=run_v21(root,out1,review,frozen,v21);
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_v21_tests (line 6)
+run_tests;
+^^^^^^^^^
+} 

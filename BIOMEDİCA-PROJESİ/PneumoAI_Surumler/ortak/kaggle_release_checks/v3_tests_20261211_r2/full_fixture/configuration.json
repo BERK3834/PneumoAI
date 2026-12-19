@@ -1,0 +1,31 @@
+{
+  "Version": "3.0",
+  "Mode": "full",
+  "ExecutionEnvironment": "cpu",
+  "Classes": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "Seed": 42,
+  "MiniBatchSize": 4,
+  "InitialLearnRate": 0.01,
+  "MaxEpochs": 1,
+  "Architectures": "synthetic_tiny",
+  "Methods": [
+    "baseline",
+    "clahe"
+  ],
+  "TrainingCapPerClass": null,
+  "ValidationCapPerClass": null,
+  "TestEvaluation": true,
+  "Augmentation": true,
+  "CheckpointSelection": "validation macroF1",
+  "FinalSelection": "macroF1 descending, balanced accuracy descending, preset order",
+  "FineTuning": "all learnable parameters; fixed 1e-4 learning rate",
+  "InputScale": "uint16 -> single [0,1] -> RGB replicated [0,255]; network normalization retained",
+  "ManifestSHA256": "b6405ff2dc12b5aab435bc934fecd94c4c8804e35917d7ffca01d5df3aff83dc",
+  "V21SummarySHA256": "synthetic-test-only",
+  "PreprocessSHA256": "c6ceb31ad6da9ae19c70dde12b022120a5cc09650a0110a43a2bd95ef93f129c",
+  "ReadImageSHA256": "9f4ea6af76466cce8fce69cf24fa4ef31ff854495e469f43bd6c505147b970e8"
+}

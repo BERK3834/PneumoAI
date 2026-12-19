@@ -1,0 +1,12 @@
+{
+  "DHashMax": 5,
+  "PHashMax": 8,
+  "SSIMMinimum": 0.9,
+  "NCCMinimum": 0.9,
+  "SourceCoverage": 5,
+  "DatasetRoot": "C:\\Users\\ASUS\\Desktop\\archive\\chest_xray",
+  "V1Output": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v1_kendim",
+  "V11Output": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v1_1_kendim",
+  "V2Output": "C:\\Users\\ASUS\\Desktop\\PneumoAI_Ciktilar\\v2_kendim_20261205_153639_v2",
+  "ScoreInterpolation": "bilinear antialias to 224x224; no registration"
+}

@@ -1,0 +1,15 @@
+<!doctype html><html lang='tr'><meta charset='UTF-8'><title>PneumoAI V3</title><style>body{font:18px system-ui;max-width:1050px;margin:40px auto;padding:20px}td,th{padding:12px;border-bottom:1px solid #ddd}pre{white-space:pre-wrap}</style><h1>PneumoAI V3 eğitim raporu</h1><p>Pilot, yazılım/eğitim akışı denemesidir. Tam modda model doğrulama verisiyle seçilir; ardından test değerlendirilir.</p><pre>{
+  "Version": "3.0",
+  "Mode": "pilot",
+  "ModelTrained": true,
+  "TrainingRows": 36,
+  "ValidationRows": 18,
+  "CandidateCount": 1,
+  "SelectedArchitecture": "resnet50",
+  "SelectedMethod": "baseline",
+  "TestImagesEvaluated": 0,
+  "DeduplicatedTestImages": 0,
+  "ReleaseEligible": false,
+  "PatientIndependenceVerified": false,
+  "ClinicalValidation": false
+}</pre><table><tr><th>Mimari</th><th>Ön işleme</th><th>Doğrulama makro F1</th><th>Eğitim saniye</th></tr><tr><td>resnet50</td><td>baseline</td><td>0.5282</td><td>20.4</td></tr></table><p>Makro F1: üç sınıfın kesinlik/duyarlılık birleşik skorlarının eşit ağırlıklı ortalaması. Ayrıntılar: candidate_results.csv, selection_locked.json ve tam modda test_metrics.json. Sınıf skorları klinik kesinlik yüzdesi değildir. Hasta bağımsızlığı doğrulanmadı.</p></html>

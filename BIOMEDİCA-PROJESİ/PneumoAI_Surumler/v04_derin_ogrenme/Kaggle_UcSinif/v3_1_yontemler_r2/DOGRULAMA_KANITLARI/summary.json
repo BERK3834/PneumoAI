@@ -1,0 +1,9 @@
+{
+  "Version": "3.1",
+  "Mode": "pilot",
+  "DeepCandidates": 3,
+  "TestImages": 0,
+  "MaskRequiredForROI": true,
+  "SVMCompleted": false,
+  "ClinicalValidation": false
+}

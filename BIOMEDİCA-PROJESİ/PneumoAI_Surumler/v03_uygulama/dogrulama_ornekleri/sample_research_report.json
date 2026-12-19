@@ -1,0 +1,52 @@
+{
+  "ModelVersion": "v02.0",
+  "SelectedVariant": "clahe_gaussian",
+  "PneumoniaScore": 0.8592563183471964,
+  "VariantScores": [
+    0.65744196162545732,
+    0.85466752569044591,
+    0.8592563183471964
+  ],
+  "Decision": "Model, Pneumonia sınıfına daha yakın buldu",
+  "Quality": {
+    "height": 1468,
+    "width": 2026,
+    "brightness": 0.446542725281505,
+    "contrast": 0.27679379148294853
+  },
+  "Warnings": [],
+  "BrightnessScores": [
+    0.87611984852003011,
+    0.7975476172905076
+  ],
+  "Occlusion": [
+    [
+      -0.10287688756514257,
+      -0.054914673909655987,
+      -0.028637364537245857,
+      -0.088961416187511966
+    ],
+    [
+      0.020394640200729675,
+      0.2985749260332734,
+      -0.10137277330784022,
+      0.0096774818643869942
+    ],
+    [
+      -0.0482054142665157,
+      0.15926844821106945,
+      -0.0091749653387935837,
+      0.30158819643120283
+    ],
+    [
+      -0.0053378893938851313,
+      -0.018464219837490692,
+      -0.10008418521083817,
+      0.14411484424375598
+    ]
+  ],
+  "Explanation": "Bu skor hastalık olasılığı değildir. Normal sonucu zatürreyi dışlamaz; Pneumonia sonucu tanı koymaz.",
+  "InputLimitation": "Yalnız göğüs röntgeni için araştırma demosudur; görüntü türünü otomatik doğrulayamaz.",
+  "CreatedAt": "2026-11-27 00:41:26",
+  "Privacy": "Source path and image pixels omitted. Local research report, not a medical report."
+}

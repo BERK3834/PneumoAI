@@ -1,0 +1,31 @@
+Running test_pipeline
+Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tp117c9d3d_4435_4bf8_a1dd_889fddd27db7\clean_output
+..Completed: 26 images. Output: C:\Users\ASUS\AppData\Local\Temp\tp117c9d3d_4435_4bf8_a1dd_889fddd27db7\second_output
+.....
+Done test_pipeline
+__________
+
+  1×7 TestResult array with properties:
+
+    Name
+    Passed
+    Failed
+    Incomplete
+    Duration
+    Details
+
+Totals:
+   7 Passed, 0 Failed, 0 Incomplete.
+   50.1228 seconds testing time.
+
+CHECKCODE pneumo_config.m: 0 issues
+CHECKCODE preprocess_pneumo.m: 0 issues
+CHECKCODE run_preprocessing.m: 0 issues
+CHECKCODE run_tests.m: 0 issues
+CHECKCODE file_hash.m: 0 issues
+CHECKCODE hash_bytes.m: 0 issues
+CHECKCODE read_image.m: 0 issues
+CHECKCODE scan.m: 0 issues
+CHECKCODE transform.m: 0 issues
+CHECKCODE write_json.m: 0 issues
+CHECKCODE test_pipeline.m: 0 issues

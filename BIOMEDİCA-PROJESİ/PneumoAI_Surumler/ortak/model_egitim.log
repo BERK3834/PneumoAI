@@ -1,0 +1,19 @@
+Training variant: baseline (1595 train, 399 validation)
+Training variant: clahe (1595 train, 399 validation)
+Training variant: clahe_gaussian (1595 train, 399 validation)
+Selected on validation: clahe_gaussian
+                    n: 511
+            threshold: 0.5000
+                   tp: 236
+                   tn: 224
+                   fp: 32
+                   fn: 19
+             accuracy: 0.9002
+          sensitivity: 0.9255
+          specificity: 0.8750
+    balanced_accuracy: 0.9002
+            precision: 0.8806
+                   f1: 0.9025
+             log_loss: 0.1898
+                  auc: 0.9736
+

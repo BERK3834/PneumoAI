@@ -1,0 +1,14 @@
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tp8d405352_0dea_4c1f_8060_f744515731a7\v1
+COMPLETED | Normal / Bacterial / Viral | 50 images accepted
+Output: C:\Users\ASUS\AppData\Local\Temp\tp8d405352_0dea_4c1f_8060_f744515731a7\v2
+{Error using assert
+Original test list differs.
+
+Error in run_v2 (line 19)
+assert(isequaln(T(T.OriginalSplit=="test",:),test),'cxr:TestMismatch','Original test list differs.');
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_tests (line 72)
+frozen=fullfile(base,'frozen_v2'); rr=run_v2(root,out1,review,frozen,64);
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

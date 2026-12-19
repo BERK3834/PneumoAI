@@ -1,0 +1,16 @@
+PASS V3.1: preprocessing, features, deterministic fallback, ROC ties/perfect/missing class. No real training.
+SKIP SVM integration: Statistics toolbox unavailable.
+                 MatlabVersion: '25.2.0.3150157 (R2025b) Update 4'
+         DeepLearningInstalled: 1
+      ImageProcessingInstalled: 1
+    ParallelComputingInstalled: 1
+                  GPUAvailable: 1
+                     GPUStatus: "checked"
+                      Networks: [1×2 struct]
+             TrainingPerformed: 0
+             AvailableGPUCount: 1
+                      CPUReady: 1
+                      GPUReady: 1
+           StatisticsInstalled: 0
+                     FreeBytes: 6.3715e+10
+

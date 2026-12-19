@@ -1,0 +1,60 @@
+{
+  "MatlabVersion": "25.2.0.3150157 (R2025b) Update 4",
+  "DeepLearningInstalled": true,
+  "ImageProcessingInstalled": true,
+  "ParallelComputingInstalled": false,
+  "GPUAvailable": false,
+  "GPUStatus": "not_checked_toolbox_missing",
+  "Networks": [
+    {
+      "Name": "resnet18",
+      "PretrainedWeightsLoaded": false,
+      "ErrorIdentifier": "nnet_cnn:imagePretrainedNetwork:NotInstalled",
+      "Message": "resnet18 requires the Deep Learning Toolbox Model for ResNet-18 Network support package for the pretrained weights. To install this support package, use the <a href=\"matlab: matlab.addons.supportpackage.internal.explorer.showSupportPackages('RESNET18', 'tripwire')\" style=\"font-weight:normal\">Add-On Explorer</a>. To obtain the untrained layers, use imagePretrainedNetwork(\"resnet18\",Weights=\"none\"), which does not require the support package."
+    },
+    {
+      "Name": "resnet50",
+      "PretrainedWeightsLoaded": false,
+      "ErrorIdentifier": "nnet_cnn:imagePretrainedNetwork:NotInstalled",
+      "Message": "resnet50 requires the Deep Learning Toolbox Model for ResNet-50 Network support package for the pretrained weights. To install this support package, use the <a href=\"matlab: matlab.addons.supportpackage.internal.explorer.showSupportPackages('RESNET50', 'tripwire')\" style=\"font-weight:normal\">Add-On Explorer</a>. To obtain the untrained layers, use imagePretrainedNetwork(\"resnet50\",Weights=\"none\"), which does not require the support package."
+    }
+  ],
+  "TrainingPerformed": false,
+  "CPUReady": false,
+  "GPUReady": false,
+  "Accepted": 5377,
+  "Counts": [
+    [
+      1081,
+      1735,
+      989
+    ],
+    [
+      267,
+      433,
+      248
+    ],
+    [
+      234,
+      242,
+      148
+    ]
+  ],
+  "Classes": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "CountRows": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "ExistingPNGPathsChecked": 16131,
+  "ManifestSHA256": "701101724f520fe7279d78052b89dfa84fbb2286916bc6cbdd634d441ea7a27e",
+  "V21SummarySHA256": "d38d7193260757e7c3c4f8eeb656eed038c837bfaeb077b507b38fceef8e06ee",
+  "OriginalTest": 624,
+  "DeduplicatedTest": 618,
+  "PixelRevalidation": false,
+  "TrainingPNGFormatSamples": 3
+}

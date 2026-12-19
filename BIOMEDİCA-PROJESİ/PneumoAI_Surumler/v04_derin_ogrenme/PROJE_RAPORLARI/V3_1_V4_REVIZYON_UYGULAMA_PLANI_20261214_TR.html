@@ -1,0 +1,113 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>PneumoAI revizyon planı</title><style>body{max-width:1050px;margin:40px auto;padding:20px;font:16px/1.6 Segoe UI,sans-serif;color:#172433;background:#f8fafc}pre{white-space:pre-wrap;font:inherit}</style><body><pre># PneumoAI V3.1 ve V4 — Uygulama Planı
+
+Tarih: 14 Aralık 2026. Durum: plan; yeni algoritma, maske veya eğitim bu işlemde &#252;retilmedi.
+
+**Goal:** &#214;ğretmenin &#246;n işleme, segmentasyon, &#246;zellik &#231;ıkarımı ve model karşılaştırması başlıklarını k&#252;&#231;&#252;k, &#246;l&#231;&#252;lebilir deneylerle karşılayan &#252;&#231; sınıflı MATLAB uygulaması.
+**Architecture:** Mevcut V3 sonu&#231;ları sabit tarihsel referans olarak tutulur. V3.1 y&#246;ntem/deney paketini; V4 se&#231;ilen y&#246;ntemle g&#246;r&#252;nt&#252; y&#252;kleme ve a&#231;ıklama aray&#252;z&#252;n&#252; i&#231;erir. Ham veri ve sabit b&#246;l&#252;nme paylaşılır.
+**Tech Stack:** MATLAB R2025b; Image Processing ve Deep Learning Toolbox; GPU i&#231;in Parallel Computing Toolbox. SVM i&#231;in Statistics and Machine Learning Toolbox kurulum/lisansı &#246;nce kontrol edilir, &#252;cretsiz erişim varsayılmaz.
+**Spec:** Kullanıcının 14 Aralık geri bildirimi ve PneumoAI_Overleaf_Proposal_Rev3_20261214/main.tex.
+Uygulayıcı her g&#246;revi test kanıtıyla tamamlar; bu plan kendi başına eğitim başlatma veya başarılı sonu&#231; iddiası değildir.
+
+## 1. Ger&#231;ek durum ve geri bildirime kararlar
+
+- Mevcut V3 yalnız ResNet-50 i&#231;ermiyor: ResNet-18 ve ResNet-50, &#252;&#231; y&#246;ntemle toplam altı aday olarak &#231;alıştı. Rapordaki eksik anlatım d&#252;zeltilecek. Yeni DenseNet veya k&#252;&#231;&#252;k CNN eklemek zorunlu değil.
+- CNN (Convolutional Neural Network; evrişimli sinir ağı) zaten &#246;ğrenilmiş &#246;zellik &#231;ıkarır. Ek el yapımı &#246;zellikler &#246;ğretim ve karşılaştırma amacıyla eklenecek.
+- Otsu eşikleme akciğeri g&#252;venilir bi&#231;imde tanıdığı varsayılan bir y&#246;ntem değildir. Akciğer aday maskesi ve kırpma deneyidir; lezyon segmentasyonu değildir.
+- Gaussian sigma=0.5 etkisiz diye silinmeyecek. Mevcut sonucu korunacak; yeni median→CLAHE zinciri geliştirme verisiyle sınanacak. G&#246;r&#252;nt&#252; iyileştirme sıralaması tek başına başarı garantisi vermez.
+- Batch 8 mevcut deneyi ge&#231;ersiz yapmaz. Yeni ortak batch 16, bellek pilotuyla sınanacak; 32 zorunlu değil.
+- 16-bit PNG yeni kaynak bilgisi yaratmaz, fakat ara işlem kesirlerini 8-bit kayıttan daha hassas saklar. Eski dosyalar d&#246;n&#252;şt&#252;r&#252;lmeyecek. Yeni s&#252;r&#252;m &#246;ncelikle anlık float işleme kullanır; cache gerekirse ortak 8-bit quantization eğitim/tahminde eşit uygulanır.
+- Veri uygunluğu kullanıcı kontrol&#252; olarak kaydedilir. Raporda yasaklı listede olmadığı belirtilirken kaynak belge/s&#252;r&#252;m arşivlenir; bu plan bağımsız belge kontrol&#252; yapıldığı iddiası taşımaz.
+
+## 2. Veri ve deney disiplini
+
+Yerel ham sayım 5856: Normal 1583, Bacterial 2780, Viral 1493. Kaynak web sayısı ile yerel okunabilir g&#246;r&#252;nt&#252; sayısı ayrı kavramlardır; 5863 varsayılarak tabloya yazılmayacak.
+
+| B&#246;l&#252;m | Normal | Bacterial | Viral | Toplam |
+|---|---:|---:|---:|---:|
+| Eğitim | 1081 | 1735 | 989 | 3805 |
+| Doğrulama | 267 | 433 | 248 | 948 |
+| Orijinal test | 234 | 242 | 148 | 624 |
+| Kabul toplamı | 1582 | 2410 | 1385 | 5377 |
+
+479 dışlanan kaydın mevcut audit gerek&#231;eleri korunur. Ek tekilleştirilmiş test 618&#39;dir. Grup adları ger&#231;ek hasta kimliği kanıtı değildir.
+
+Test 13 Aralık&#39;ta g&#246;r&#252;ld&#252;. Yeni protokol bu nedenle testten tamamen habersiz tasarlanmış olarak sunulamaz. Yeni se&#231;imler yalnız geliştirme/doğrulama &#252;zerinde yapılır; testteki viral hatalara g&#246;re parametre se&#231;ilmez. Sabit test, kilitlenen yeni model i&#231;in bir kere betimsel değerlendirilir; yeni bağımsız dış test yoksa bu sınırlama bir paragrafta belirtilir.
+
+## 3. Beş deney, iki kalan s&#252;r&#252;m
+
+GLCM: Gray-Level Co-occurrence Matrix, gri seviye eş oluşum matrisi. SVM: Support Vector Machine, destek vekt&#246;r makinesi. ROI: Region of Interest, ilgi b&#246;lgesi. CLAHE: Contrast-Limited Adaptive Histogram Equalization, kontrastı sınırlı uyarlamalı histogram eşitleme.
+
+| Kod | Model ve girdi | Soru |
+|---|---|---|
+| A | 28 GLCM/yoğunluk &#246;zelliği + SVM; median→CLAHE tam g&#246;r&#252;nt&#252; | Klasik referans nasıl &#231;alışıyor? |
+| B | ResNet-18; median→CLAHE tam g&#246;r&#252;nt&#252; | Daha hafif derin ağ yeterli mi? |
+| C | ResNet-50; median→CLAHE tam g&#246;r&#252;nt&#252; | Ana derin adayın sonucu ne? |
+| D | ResNet-50; yalnız geometrik/yoğunluk standardizasyonu | &#214;n işleme zincirinin toplam katkısı ne? |
+| E | ResNet-50; denetlenmiş ROI, median→CLAHE | Kırpma yararlı mı? Yalnız segmentasyon kapısı ge&#231;erse. |
+
+B/C aynı işlem zincirinde mimariyi; C/D b&#252;t&#252;n filtre zincirini; C/E kırpma politikasını karşılaştırır. C/D tek başına median etkisini izole etmez. Eski V3&#39;le yeni sonu&#231; farkı birden fazla ayar değiştiğinden tek filtreye bağlanmaz. LBP, Gabor ve DenseNet başlangı&#231; kapsamına alınmaz. SVM daha iyi &#231;ıkarsa a&#231;ık&#231;a raporlanır; uygulamanın derin model se&#231;imi B–E arasındadır, t&#252;m modellerin en iyisi olduğu otomatik s&#246;ylenmez.
+
+## 4. Segmentasyon ve morfoloji — doğrulama &#246;nce
+
+40 g&#246;r&#252;nt&#252; yalnız kabul edilmiş eğitim havuzundan, sınıflara yaklaşık eşit ve farklı dosya gruplarından se&#231;ilir. 20 y&#246;ntem geliştirme, 20 kilitli maske kontrol&#252;; testten g&#246;r&#252;nt&#252; alınmaz. Kolay g&#246;r&#252;nt&#252;ler se&#231;ilmez. Listeler seed=42 ile dondurulur. Referanslar orijinal g&#246;r&#252;nt&#252; koordinatlarında iki akciğer alanını kapsar. &#214;ğrenci &#231;izimi, uzman klinik maske diye adlandırılmaz; ikinci ekip &#252;yesi kontrol eder, belirsiz sınırlar kaydedilir. Tahmin maskeleri kilitli referansları &#231;izene g&#246;sterilmez.
+
+Başlangı&#231; algoritması (parametreler optimum iddiası taşımaz):
+1. Gri g&#246;r&#252;nt&#252;y&#252; oran korunarak uzun kenar 512&#39;ye getir; 3&#215;3 median filtre uygula.
+2. Merkez arama alanı: genişliğin %10–90, y&#252;ksekliğin %5–95&#39;i. Otsu eşiğini bu alanda hesapla; d&#252;ş&#252;k yoğunlukları aday yap.
+3. G&#246;r&#252;nt&#252; dış kenarına bağlı arka planı gider; a&#231;ıklık (opening) disk yarı&#231;apı 2 px, kapanma (closing) 5 px, kapalı boşluk doldurma; toplam &#231;alışma alanının %0.5&#39;inden k&#252;&#231;&#252;k bileşenleri &#231;ıkar. Piksel birimi 512 &#231;alışma &#231;&#246;z&#252;n&#252;rl&#252;ğ&#252;d&#252;r.
+4. Sol/sağ merkezleri makul en fazla iki b&#252;y&#252;k bileşeni se&#231;. Salt en b&#252;y&#252;k iki bileşenin akciğer olduğu varsayılmaz. Tek taraf, boş maske, toplam alanın %10–70 dışında olması başlangı&#231; başarısızlık kurallarıdır; yalnız 20 geliştirme &#246;rneğinde revize edilip kilitlenir.
+5. Maskenin birleşik kutusunu her y&#246;nde kutu boyutunun %5&#39;i kadar genişlet ve g&#246;r&#252;nt&#252;ye sınırla. Orijinalden kırp; maskeyle i&#231; dokuyu siyaha boyama. Ge&#231;ersiz maskede tam g&#246;r&#252;nt&#252;ye d&#246;n ve gerek&#231;eyi kaydet.
+
+Dice=2|M∩G|/(|M|+|G|); IoU (Intersection over Union; kesişim/birleşim)=|M∩G|/|M∪G|. M otomatik, G referans maskedir. Boş tahmin başarısızlık ve Dice=0; boş referans etiketleme hatası olarak d&#252;zeltilir.
+
+&#214;nceden belirlenen proje kapısı: kilitli 20 &#246;rnekte medyan Dice≥0.80; en az18/20 &#246;rnekte kırpma referans akciğer piksellerinin ≥%95&#39;ini tutmalı. Her sınıfta fallback en fazla1 &#246;rnek; başarısızlıklar ayrıca g&#246;sterilir. Bunlar klinik standart değildir. Kilitli &#246;rnek sonucu g&#246;r&#252;ld&#252;kten sonra eşik ayarlanmaz. Başarısızsa segmentasyon &#246;l&#231;&#252;mleri ve başarısız &#246;rnekleri teslim edilir; E ve uygulama kırpması kapatılır. &#214;ğretmenin zorunlu entegrasyon beklentisi varsa bu sonu&#231;la yeniden kapsam konuşulur; başarı uydurulmaz.
+
+## 5. &#214;zellik &#231;ıkarımı ve SVM
+
+224&#39;e oranlı k&#252;&#231;&#252;lt&#252;lm&#252;ş ama hen&#252;z kare padding eklenmemiş tek kanal g&#246;r&#252;nt&#252; kullanılır. GLCM i&#231;in [0,1] sabit aralık, 16 seviye, Symmetric=true; mesafeler1/2, y&#246;nler0/45/90/135 derece. Kontrast, homojenlik, enerji, korelasyon her mesafede y&#246;nler &#252;zerinde ortalanır. Tam g&#246;r&#252;nt&#252;, sol yarı, sağ yarıda 4&#215;2&#215;3=24 değer; genel ortalama, standart sapma, %10 ve %90 y&#252;zdelikleriyle 28 &#246;zellik. Yarılar anatomik akciğer maskesi değildir. Sabit b&#246;lgede tanımsız korelasyon=0 ve kalite bayrağı.
+
+Standardizasyon ortalama/standart sapması ve sabit s&#252;tun &#231;ıkarımı yalnız eğitimden &#246;ğrenilir. SVM Gaussian RBF (Radial Basis Function; radyal taban fonksiyonu), fitcecoc ile bire karşı bir sınıflandırma. C={0.1,1,10}; kernel scale={1,sqrt(d),2sqrt(d)}; d kalan &#246;zellik sayısı. Dokuz se&#231;enek doğrulama makro F1 ile se&#231;ilir; eşitlikte k&#252;&#231;&#252;k C, sonra k&#252;&#231;&#252;k scale. Eğitim sınıf ağırlıkları kullanılır. SVM skorları olasılık olarak sunulmaz; ROC i&#231;in b&#252;y&#252;k skorun ilgili sınıfı desteklediği doğrulanır.
+
+## 6. &#214;n işleme ve eğitim kararları
+
+Yeni ortak işlem: grayscale→[0,1]→isteğe bağlı ROI→oran koruyan resize→3&#215;3 median (symmetric sınır)→CLAHE (8&#215;8 tile, 256 bin, ClipLimit=.01, uniform)→merkez&#238; sıfır padding224→&#252;&#231; kanal. D&#39;de median/CLAHE yoktur. Yeni zincire Gaussian eklenmez. Eski model kendi eski zinciriyle &#231;alışmaya devam eder.
+
+Adam &#246;ğrenme oranı1e-4, seed42, başlangı&#231;10 epoch, sınıf ağırlıklı &#231;apraz entropi. T&#252;m derin adaylar aynı başlangı&#231; b&#252;t&#231;esini kullanır. Rev3&#39;teki en &#231;ok20 epoch se&#231;eneği ancak test a&#231;ılmadan ortak bir protokol değişikliği olarak kaydedilir; bir adaya &#246;zel test sonucuyla uzatma yok. En iyi doğrulama makro F1 ağırlıkları kaydedilir.
+
+BN (Batch Normalization; mini grup normalizasyonu) i&#231;in batch16 GPU (Graphics Processing Unit; grafik işlem birimi) pilotu hem ResNet-18 hem50&#39;de yapılır. Belleğe sığmazsa b&#252;t&#252;n yeni derin adaylar i&#231;in batch8 + dondurulmuş &#246;nceden &#246;ğrenilmiş BN istatistikleri se&#231;eneği teknik olarak doğrulanır. Yalnız &#246;ğrenme katsayısını sıfırlamak BN ortalama/varyansını dondurmaz; uygulamanın &#246;nce/sonra State eşitliği test edilir. Bu alternatifin mevcut trainnet s&#252;r&#252;m&#252;nde uygulanışı başarısızsa deney başlamadan plan g&#252;ncellenir.
+
+Eğitim artırması: &#177;5 derece d&#246;nme, &#177;10px &#246;teleme, izotropik &#246;l&#231;ek0.95–1.05, flip yok. Aynı &#231;ekiliş iki eksende kullanılmalı. &#214;nce eğitim &#246;rneklerinde aşırı doku kesilmesi denetlenir. Parlaklık değişimi ilk deney matrisine alınmaz; ayrıca sınanmadan yoğunluk ilişkileri bozulmaz. Validation/test/tahminde artırma yok.
+
+## 7. Metrikler ve rapor
+
+Birincil se&#231;im makro F1; eşitlikte dengeli doğruluk, sonra &#246;nceden sabit aday sırası. ROC (Receiver Operating Characteristic; alıcı işletim karakteristiği) ve AUC (Area Under the Curve; eğri altındaki alan): her sınıf i&#231;in bire karşı diğerleri ve &#252;&#231; alanın aritmetik ortalaması. Kayıtlı V3 skorlarından yeniden eğitim olmadan hesaplanabilir; bu ek analiz se&#231;im &#246;l&#231;&#252;t&#252;n&#252; geriye d&#246;n&#252;k değiştirmez. Sınıf sırası, eşit skorlar ve pozitif/negatif yokluğu test edilir; eksik sınıfta AUC tanımsız raporlanır.
+
+Ek &#231;ıktılar: doğruluk, sınıf precision/recall/F1, karışıklık matrisi, eğitim/tahmin s&#252;resi, ROI fallback, maskenin Dice/IoU dağılımı. Yeni bağımsız test olmadığı a&#231;ık tek paragraf yeterlidir. Sonu&#231;lar beklenen değer diye uydurulmaz.
+
+Proposal: veri tablosu ve &#252;&#231; ger&#231;ek eğitim &#246;rneği korunur; ana alan y&#246;ntem, akış ve deney matrisi olur. SHA-256 bir c&#252;mle; kopya benzerlik form&#252;lleri ve PNG hata hesabı teknik eke taşınır. Kaynak sayısı/yerel sayım ayrılır. Yasaklı liste uygunluğu dayanağı belirtilir. Rev3 ZIP korunur; uygulamayla uyuşan sonraki belge ayrı revizyondur.
+
+## 8. Dosyalar, g&#246;revler ve kabul testleri
+
+Yeni k&#246;k: PneumoAI_Surumler/v04_derin_ogrenme/Kaggle_UcSinif/v3_1_yontemler. Eski v3_egitim ve Desktop/V3_GUNCEL &#252;zerine yazılmaz. &#214;nerilen paket +p31; model s&#246;zleşmesi classes, preprocessing config/hash, ROI policy, feature scaler, architecture i&#231;erir.
+
+- [ ] T1 — run_v31_preflight.m: sabit veri listesi, ara&#231; kutusu/lisans, disk ve iki ağ i&#231;in bellek pilotu. Test: eksik ara&#231; kutusunda a&#231;ık hata; test piksellerine erişim yok. Ger&#231;ek 10 epoch başlamaz.
+- [ ] T2 — prepare_masks.m ve +p31/segment_lungs.m: [mask,cropBox,status]=segment_lungs(gray,cfg). mask_manifest.csv; manuel &#231;izim ve evaluate_masks.m. Test: boş/tek taraflı/kenar arka plan, orijinal koordinata d&#246;n&#252;ş, fallback ve 40 referansla kapı. Maskeleri insan &#231;izer.
+- [ ] T3 — +p31/preprocess.m ve features.m: [image,meta]=preprocess(raw,cfg), vector=features(nonpadded,cfg). Test: portre/yatay/&#231;ok k&#252;&#231;&#252;k g&#246;r&#252;nt&#252;, 28 sonlu değer, padding etkisizliği, deterministik tekrar, eğitim/tahmin eşitliği, bozuk dosyada a&#231;ıklayıcı hata.
+- [ ] T4 — train_svm.m: eğitimden &#246;l&#231;ekleyici/sabit s&#252;tun se&#231;imi; dokuz se&#231;enek ve kayıt/y&#252;kleme. Test: validation değerini değiştirince scaler değişmez; sınıf skor sırası ve yeniden y&#252;klenen tahmin aynı.
+- [ ] T5 — run_v31.m ve train_deep.m: A–E matrisi, iki mimari kısa pilot, ortak protokol kilidi ve sonra tam eğitim. Test: aday se&#231;imi test okumadan kaydedilir; eski manifest &#252;yeliği aynı; varsa BN State sabitliği kanıtı.
+- [ ] T6 — +p31/roc_report.m ve run_v31_tests.m: [curves,auc]=roc_report(labels,scores,classes). Test: kusursuz skor AUC1, eşit skor .5, eksik sınıf tanımsız; MATLAB referans fonksiyonuyla karşılaştırma. Ger&#231;ek raporda sayılar yalnız kayıtlı skorlardan &#252;retilir.
+- [ ] T7 — ayrı v4_uygulama/pneumo_app.m: g&#246;r&#252;nt&#252; y&#252;kleme, &#246;nce/sonra, varsa maske/kırpma ve fallback a&#231;ıklaması, &#252;&#231; skor, dışa aktarım. Grad-CAM (Gradient-weighted Class Activation Mapping; gradyan ağırlıklı sınıf etkinlik haritası) modelin duyarlı olduğu b&#246;lgeleri g&#246;sterir; segmentasyon maskesinden ayrı &#231;izilir. Test: kayıt/y&#252;kleme ve komut satırı tahmin eşitliği, model/&#246;n işleme uyuşmazlığı, bozuk g&#246;r&#252;nt&#252;; kullanıcı manuel aray&#252;z kontrol&#252;.
+- [ ] T8 — T&#252;rk&#231;e README, y&#246;ntem gerek&#231;eleri, s&#252;re&#231; raporu ve ayrı ZIP; veri kopyalanmaz. Model dahilse boyut/hash bildirilir; dahil değilse kesin yol ve kurulum komutu yazılır. Statik MATLAB analizi ve ilgili testler &#231;alıştırılıp ger&#231;ek sonu&#231; kaydedilir.
+
+## 9. İş paylaşımı ve takvim
+
+İsim atamaları ekip onayına bağlı &#246;neridir: &#252;ye A veri listesi/40 maskenin &#231;izimi; &#252;ye B ikinci maske kontrol&#252;/segmentasyon; &#252;ye C &#246;zellikler/modeller; uygulama ve sunum ortak g&#246;zden ge&#231;irme. Kesin atama yapılmış gibi rapora yazılmaz.
+
+Bağımlı &#231;alışma oturumları: 1 ortam/protokol ve &#246;rnekler; 2–3 referans maskeler ve segmentasyon; 4 &#246;zellik/SVM; 5 iki GPU pilotu ve tam deneyler; 6 metrik/rapor; 7–8 aray&#252;z ve kabul. Bunlar s&#252;re tahmini, teslim tarihi taahh&#252;d&#252; değildir. Manuel maskeler ana bağımlılıktır; beklerken T3/T4/T6 ilerler. Kullanıcının h&#226;l&#226; yalnız iki s&#252;r&#252;m&#252; olur: V3.1 ve V4.
+
+## 10. Kaynaklar ve uygulama kontrol&#252;
+
+- https://www.mathworks.com/help/images/ref/graycomatrix.html — sabit seviye, y&#246;n ve simetrik matris se&#231;enekleri.
+- https://www.mathworks.com/help/stats/perfcurve.html — s&#252;rekli sınıf skorlarından eğri/alan.
+- https://www.mathworks.com/help/deeplearning/ug/update-batch-normalization-statistics-using-model-function.html — &#246;ğrenilebilir parametre ile istatistik durumunun ayrımı.
+- Mevcut Rev3 main.tex ve 13 Aralık V3 sonu&#231;ları proje kanıtıdır; bu belge yeni deney sonu&#231;larını i&#231;ermez.</pre></body></html>
