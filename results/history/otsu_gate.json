@@ -1,0 +1,16 @@
+{
+  "Variant": 6,
+  "MedianDice": 0.5987639449930524,
+  "MedianIoU": 0.42744027656708017,
+  "RetentionPassCount": 10,
+  "FallbackPerClass": [
+    0,
+    4,
+    6
+  ],
+  "Passed": false,
+  "StudentDrafts": true,
+  "IndependentReviewVerified": false,
+  "ControlHistoricalExposure": true,
+  "ParametersHash": "66248ed45a2bc5889167b511d5178f5570eae8c4b43d9749b37cc36e242f8795"
+}

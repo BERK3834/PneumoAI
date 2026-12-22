@@ -1,0 +1,11 @@
+data/
+caches/
+cache/
+outputs/
+*.mat
+*.log
+*.exe
+config.local.json
+__pycache__/
+*.pyc
+.DS_Store

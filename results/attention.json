@@ -1,0 +1,52 @@
+{
+  "Target": "same ground-truth class",
+  "Denominator": "all positive energy at network input including padding",
+  "ZeroEnergyPolicy": "NaN excluded; counts reported",
+  "Interpretation": "Descriptive attribution; crop geometry changes denominator; not localization proof",
+  "Normal": {
+    "Count": 234,
+    "DValid": 230,
+    "EValid": 234,
+    "DMean": 0.24438254487454678,
+    "DMedian": 0.24170471575520117,
+    "EMean": 0.36956160673672106,
+    "EMedian": 0.3542314035731639
+  },
+  "Bacterial": {
+    "Count": 242,
+    "DValid": 242,
+    "EValid": 242,
+    "DMean": 0.3053686171094481,
+    "DMedian": 0.30662727865256756,
+    "EMean": 0.31972200830584635,
+    "EMedian": 0.322139578923166
+  },
+  "Viral": {
+    "Count": 148,
+    "DValid": 148,
+    "EValid": 148,
+    "DMean": 0.2874919316492605,
+    "DMedian": 0.2877560874569221,
+    "EMean": 0.3352725072170915,
+    "EMedian": 0.3367921579918226
+  },
+  "DErrorSubset": {
+    "Count": 74,
+    "DValid": 70,
+    "EValid": 74,
+    "DMean": 0.21836947472815357,
+    "DMedian": 0.21951695690034911,
+    "EMean": 0.3857163884586739,
+    "EMedian": 0.37001729737626404
+  },
+  "EErrorSubset": {
+    "Count": 14,
+    "DValid": 11,
+    "EValid": 14,
+    "DMean": 0.14370926398387776,
+    "DMedian": 0.14594646109490061,
+    "EMean": 0.5413531524135892,
+    "EMedian": 0.5329835461693575
+  },
+  "Failures": 0
+}

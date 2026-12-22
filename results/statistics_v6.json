@@ -1,0 +1,26 @@
+{
+  "D_E": {
+    "FirstWrongSecondCorrect": 104,
+    "FirstCorrectSecondWrong": 24,
+    "ExactTwoSidedP": 4.578290964993521e-13,
+    "BonferroniP": 1.3734872894980565e-12,
+    "FamilySize": 3
+  },
+  "C_E": {
+    "FirstWrongSecondCorrect": 117,
+    "FirstCorrectSecondWrong": 23,
+    "ExactTwoSidedP": 2.331065165391408e-16,
+    "BonferroniP": 6.993195496174224e-16,
+    "FamilySize": 3
+  },
+  "A_AROI": {
+    "FirstWrongSecondCorrect": 62,
+    "FirstCorrectSecondWrong": 74,
+    "ExactTwoSidedP": 0.3455925658608852,
+    "BonferroniP": 1,
+    "FamilySize": 3
+  },
+  "BootstrapRepeats": 1000,
+  "Seed": 42,
+  "Unit": "image; not verified independent patients"
+}

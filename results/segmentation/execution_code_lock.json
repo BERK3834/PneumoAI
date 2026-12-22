@@ -1,0 +1,22 @@
+{
+  "File0": {
+    "File": "train_seg_v6.m",
+    "SHA256": "ffbd620bbd5aa167d5b6c5971b166fd17d80354c6697c6e8e3fe75ab07ab3362"
+  },
+  "File1": {
+    "File": "postprocess_seg_v6.m",
+    "SHA256": "16a0a1add23fd0a6de894aa6c53ac537bf3413f08fe81f131a64acf3e6392d32"
+  },
+  "File2": {
+    "File": "geometry_v6.m",
+    "SHA256": "b62c9d26c7c6ec6044d26775436a13fbb527287521687e531aad7e8562d61360"
+  },
+  "File3": {
+    "File": "loss_v6.m",
+    "SHA256": "31ddce7b111f1d53a4df28344029b0cf7b3313830b5ad08f39060a91ecfc03d1"
+  },
+  "File4": {
+    "File": "augment_v6.m",
+    "SHA256": "99cb5221d9e0a855759c05e68d2b841336d3e8c950749417418ae01d57b7ee9f"
+  }
+}

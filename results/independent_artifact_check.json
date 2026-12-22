@@ -1,0 +1,9 @@
+{
+  "Passed": true,
+  "Models": 6,
+  "RowsPerModel": 624,
+  "IndependentConfusionPrecisionRecallF1AccuracyBalancedAccuracyAUC": true,
+  "IndependentExactMcNemar": true,
+  "SelectionUnchanged": true,
+  "InferenceRepeated": false
+}

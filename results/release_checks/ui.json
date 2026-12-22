@@ -1,0 +1,11 @@
+{
+  "Passed": true,
+  "MaximumScoreDifference": 4.4408920985006262E-16,
+  "ValidationImages": 5,
+  "TestImages": 0,
+  "GradCAM": true,
+  "Export": true,
+  "TR_EN": true,
+  "ManualClicks": false,
+  "OtherScreenSizes": false
+}

@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.m text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.png binary
+*.pdf binary
+src/+p31/input.m -text
+src/+p31/segment.m -text
+src/+p31/features.m -text
+src/+cxr/read_image.m -text
+src/geometry_v6.m -text
+src/postprocess_seg_v6.m -text
+results/segmentation/seg_params_v6.json -text
+results/segmentation/seg_params_v6.json.sha256 -text

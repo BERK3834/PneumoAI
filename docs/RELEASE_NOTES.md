@@ -1,0 +1,1 @@
+PneumoAI V6 final educational prototype. D remains selected by the pre-test validation rule. DeepLabv3+ masks are display-only in the app. Includes reproducible saved predictions and statistics, Turkish report and MIT-licensed project code. Models are external Release assets; no dataset pixels are included. See README for limitations and setup.

@@ -1,0 +1,8 @@
+{
+  "ValidationNormalCount": 267,
+  "ValidationDNormalToViral": 9,
+  "ValidationENormalToViral": 6,
+  "TestNormalCount": 234,
+  "TestDNormalToViral": 74,
+  "TestENormalToViral": 14
+}

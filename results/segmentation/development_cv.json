@@ -1,0 +1,11 @@
+{
+  "Images": 20,
+  "Folds": 5,
+  "MedianDice": 0.86950224408363153,
+  "MeanDice": 0.84959322467330334,
+  "MedianIoU": 0.76914750390944464,
+  "FallbackCount": 0,
+  "StudentReferences": true,
+  "ControlEvaluated": false,
+  "Policy": "All out-of-fold results retained; fixed 50 epochs, no parameter reselection"
+}

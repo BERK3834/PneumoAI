@@ -1,0 +1,4 @@
+Class,TrainingFallback,TrainingCount,ValidationFallback,ValidationCount
+Normal,0,1081,0,267
+Bacterial,8,1735,1,433
+Viral,1,989,0,248

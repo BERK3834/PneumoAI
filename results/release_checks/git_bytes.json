@@ -1,0 +1,14 @@
+{
+  "Passed": true,
+  "ProtectedFiles": [
+    "src/+p31/input.m",
+    "src/+p31/segment.m",
+    "src/+p31/features.m",
+    "src/+cxr/read_image.m",
+    "src/geometry_v6.m",
+    "src/postprocess_seg_v6.m",
+    "results/segmentation/seg_params_v6.json",
+    "results/segmentation/seg_params_v6.json.sha256"
+  ],
+  "GitIndexByteIdentical": true
+}

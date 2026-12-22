@@ -1,0 +1,12 @@
+{
+  "Passed": true,
+  "PDFPages": 6,
+  "VisualReview": true,
+  "TurkishDecimalComma": true,
+  "ClassMetricRowsChecked": 18,
+  "MetricsReproducedFromSavedCSV": true,
+  "NewTraining": false,
+  "NewTestInference": false,
+  "ManualClicks": false,
+  "OtherScreenSizes": false
+}

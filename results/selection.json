@@ -1,0 +1,8 @@
+{
+  "Selected": "D",
+  "Method": "baseline",
+  "ModelSHA256": "67da9f516756f37d488b0144f37174bd2d38cb7b68829caa0b59ecdd593f5f51",
+  "SourceSelectionSHA256": "058eb68b4fe7a1f407d46bb0156fee6636df33c95fe17a1f7678ec064d3a5b82",
+  "SourceSelectionLastWriteUTC": "2026-12-22T15:40:02.1358265Z",
+  "Rule": "Validation macro-F1, balanced accuracy, then full-image simplicity; test never reselects the model."
+}

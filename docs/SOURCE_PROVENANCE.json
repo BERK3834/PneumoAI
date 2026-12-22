@@ -1,0 +1,50 @@
+[
+  {
+    "File": "run_v31.m",
+    "OriginalSHA256": "292e90518d28d7a9561fe87fe7136a4d49bd3bc7776d96e5e62a2c8b035b442a",
+    "ReleaseSHA256": "a38de589c4308a46b9cc4ab911c1922462612e47c2f35800ab9e26e87d1feb7d",
+    "Change": "Added unconditional frozen-release guard; research folder not added to MATLAB path."
+  },
+  {
+    "File": "run_roi_v6.m",
+    "OriginalSHA256": "106345fcc2af1553526c0a26aa85d7a3647c32900acc615be5b19db5b4908f2d",
+    "ReleaseSHA256": "f622e64a459cf0fc3da7c036b8d086e067a381d5d16cded081dd0a6cf7593a75",
+    "Change": "Added unconditional frozen-release guard; research folder not added to MATLAB path."
+  },
+  {
+    "File": "train_seg_v6.m",
+    "OriginalSHA256": "ffbd620bbd5aa167d5b6c5971b166fd17d80354c6697c6e8e3fe75ab07ab3362",
+    "ReleaseSHA256": "55cdca67cb0950081a398a4194c55bcdf1d09bd22f63cdf4e940deaea90adfdc",
+    "Change": "Added unconditional frozen-release guard; research folder not added to MATLAB path."
+  },
+  {
+    "File": "evaluate_control_v6.m",
+    "OriginalSHA256": "8b481269a2a83e73c004f386b21d4d207b5f78c9633d89e15115c5285b735c64",
+    "ReleaseSHA256": "de2cacea5d5208e1c15d6b1d41f023eea7be37c111752b253175ed1c965a68c2",
+    "Change": "Added unconditional frozen-release guard; research folder not added to MATLAB path."
+  },
+  {
+    "File": "evaluate_roi_test_v6.m",
+    "OriginalSHA256": "b79ee6d5747ce2b87e75449612685477ff9d74bc87fb9155abc9364d3407a01c",
+    "ReleaseSHA256": "90eb01257f6493e131d3fb6c3087f6e7ac1a5ab7488c13275a7df65883394f87",
+    "Change": "Added unconditional frozen-release guard; research folder not added to MATLAB path."
+  },
+  {
+    "File": "evaluate_masks_v31.m",
+    "OriginalSHA256": "da5af82bc7c9d7d8959ad313683f077dfff211cb89f0abacfc5bca5a032d4ac0",
+    "ReleaseSHA256": "61fe1825d6b30f023f7740f9dadf81de99919c45faa22f2553fe6e4e0f8f53e6",
+    "Change": "Added unconditional frozen-release guard; research folder not added to MATLAB path."
+  },
+  {
+    "File": "approve_masks_v31.m",
+    "OriginalSHA256": "1a66b2552390215799a703fbc7f5f98483e486afe9d72e2f28b8b3ab65288a84",
+    "ReleaseSHA256": "87323310b1449b1e9c256f82ffc069ccde16aca7a44b37535c00d4c0cb99705e",
+    "Change": "Added unconditional frozen-release guard; research folder not added to MATLAB path."
+  },
+  {
+    "File": "annotate_masks_v31.m",
+    "OriginalSHA256": "de34db14a62bc26ff9358fc4a35ff26d9d9ed40227a4be24fb57efeaa6aae2b1",
+    "ReleaseSHA256": "c74b42a1106be56452d146f238645f49aa1f256b0b3b05b2121c4454ebf9ddb8",
+    "Change": "Added unconditional frozen-release guard; research folder not added to MATLAB path."
+  }
+]

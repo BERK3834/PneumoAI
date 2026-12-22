@@ -1,0 +1,11 @@
+{
+  "Seed": 42,
+  "Batch": 16,
+  "Epochs": 10,
+  "LearnRate": 0.0001,
+  "SegmentationModelSHA256": "518ad5430762ec7b2dfd96107e07fc3c3bd78c490f2818f15fff4c04b61e82b2",
+  "TrainingRowsSHA256": "3456dccfeab0f79d033dc9b9841961cca19d9db06f7be775c07d2c08c27bb336",
+  "ValidationRowsSHA256": "0eacb9ba22527a822eb9df8911dbba78fd6cf138f8da2d39c4ad681a48cb6467",
+  "ControlIndependentReview": false,
+  "TestEvaluated": false
+}

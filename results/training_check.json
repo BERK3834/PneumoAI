@@ -1,0 +1,23 @@
+{
+  "Selection": {
+    "Model": "<external-local-path>",
+    "Architecture": "resnet50",
+    "Method": "baseline",
+    "ModelSHA256": "67da9f516756f37d488b0144f37174bd2d38cb7b68829caa0b59ecdd593f5f51",
+    "BeforeTest": true,
+    "SelectionScope": "CNN candidates; SVM remains comparison baseline",
+    "HistoricalTestExposure": true
+  },
+  "SelectionSHA256": "058eb68b4fe7a1f407d46bb0156fee6636df33c95fe17a1f7678ec064d3a5b82",
+  "SelectionTimestamp": "22-Dec-2026 18:40:02",
+  "SavedIteration": 952,
+  "SavedEpoch": 5,
+  "SVMChosenSetting": {
+    "C": 10,
+    "Scale": 10.5830052442584,
+    "MacroF1": 0.683707166868115
+  },
+  "FinalTrainingMacroF1": 1,
+  "AttentionTarget": "Ground-truth class for BOTH networks; positive gradCAM energy at 224x224 including padding in denominator",
+  "Bootstrap": "1000 image-level paired resamples, seed42; percentile CI; patient dependence unverified"
+}

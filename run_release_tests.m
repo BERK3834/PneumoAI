@@ -1,0 +1,3 @@
+function run_release_tests
+setup_pneumoai;run_roi_seg_tests;run_v4_tests;
+end

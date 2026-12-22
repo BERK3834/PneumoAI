@@ -1,0 +1,17 @@
+{
+  "Passed": true,
+  "TestManifestRows": 624,
+  "FreshPixelHashesMatched": 624,
+  "PredictionClassOrder": [
+    "Normal",
+    "Bacterial",
+    "Viral"
+  ],
+  "TestROI": "Computed in memory from each raw test image; no train/validation ROI cache read",
+  "MaskSourceCount": 60,
+  "MaskPathOverlap": 0,
+  "MaskPixelOverlap": 0,
+  "TrainingValidationPathPixelOverlap": 0,
+  "NoInferenceOrTrainingRepeated": true,
+  "ManifestSHA256": "701101724f520fe7279d78052b89dfa84fbb2286916bc6cbdd634d441ea7a27e"
+}
