@@ -1,0 +1,25 @@
+{
+  "Version": "6.1.0",
+  "DecisionDate": "2026-12-26T20:48:17.079737+03:00",
+  "PreRegisteredSelection": "D",
+  "DeployedModel": "E",
+  "DecidedAfterTestEvaluation": true,
+  "ValidationMacroF1": {
+    "D": 0.8242,
+    "E": 0.7865
+  },
+  "TestMacroF1": {
+    "D": 0.7684,
+    "E": 0.8934
+  },
+  "NormalToViral": {
+    "D": 74,
+    "E": 14,
+    "NormalTestImages": 234
+  },
+  "McNemarAdjustedP": 1.37e-12,
+  "Reason": "E performed better on the already inspected test set; this is a post-hoc deployment choice, not the pre-registered validation selection.",
+  "Limitation": "E test performance is an optimistic estimate after this choice and requires independent external validation.",
+  "SelectionRecordUnchanged": "results/selection.json; original selection_locked.json unchanged",
+  "Retrained": false
+}

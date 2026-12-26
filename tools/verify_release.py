@@ -27,5 +27,8 @@ modeldir=(root/cfg['model_dir']).resolve();models=json.loads((root/'models/manif
 for item in models.values():assert hashlib.sha256((modeldir/item['File']).read_bytes()).hexdigest()==item['SHA256']
 assert json.loads((root/'results/selection.json').read_text())['Selected']=='D'
 assert json.loads((root/'results/sanity.json').read_text())['Passed']
-size=sum(p.stat().st_size for p in files);report={'Passed':True,'FileCount':len(files),'BytesExcludingGit':size,'HardCodedUserPaths':hits,'FilesOver50MB':0,'MATorEXEFiles':0,'DatasetImagesIncluded':False,'ReportClassMetricRowsVerified':checked,'ExternalModelsHashVerified':4,'Selected':'D','NoRetraining':True}
-(root/'results/release_checks/package.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))
+decision=json.loads((root/'results/deployment_decision.json').read_text())
+assert decision['PreRegisteredSelection']=='D' and decision['DeployedModel']=='E' and decision['DecidedAfterTestEvaluation']
+assert json.loads((root/'config.json').read_text())['app_model']=='E'
+size=sum(p.stat().st_size for p in files);report={'Passed':True,'FileCount':len(files),'BytesExcludingGit':size,'HardCodedUserPaths':hits,'FilesOver50MB':0,'MATorEXEFiles':0,'DatasetImagesIncluded':False,'ReportClassMetricRowsVerified':checked,'ExternalModelsHashVerified':4,'PreRegisteredSelection':'D','DefaultDeployment':'E','PostHocDeployment':True,'NoRetraining':True}
+(root/'results/release_checks/v61_package.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))

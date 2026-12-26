@@ -25,7 +25,8 @@ while i<len(lines):
    i+=1
   t=Table(data,colWidths=[495/len(data[0])]*len(data[0]),repeatRows=1,hAlign='LEFT');t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#E8EDF3')),('GRID',(0,0),(-1,-1),.25,colors.lightgrey),('VALIGN',(0,0),(-1,-1),'TOP'),('BOTTOMPADDING',(0,0),(-1,-1),5)]));story += [t,Spacer(1,8)];continue
  if line:story.append(p(line.lstrip('# '),'Heading1' if line.startswith('# ') else 'Heading2' if line.startswith('## ') else 'BodyText'))
- else:story.append(Spacer(1,5))
+ else:
+  if not (i>0 and lines[i-1].startswith('#')):story.append(Spacer(1,5))
  i+=1
 pdf=root/'docs/PROJE_RAPORU_FINAL_TR.pdf';SimpleDocTemplate(str(pdf),pagesize=(595.28,841.89),leftMargin=45,rightMargin=45,topMargin=40,bottomMargin=40).build(story)
 reader=PdfReader(pdf);text='\n'.join(p.extract_text() for p in reader.pages);assert 'PneumoAI' in text and '0,893' in text and '0,768' in text

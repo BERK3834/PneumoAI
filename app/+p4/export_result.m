@@ -1,7 +1,7 @@
 function export_result(r,out,lang)
-if nargin<3,lang=getpref('PneumoAI','Language','TR');end;t=p5.strings(lang);
+if nargin<3,lang=getpref('PneumoAI','Language','TR');end;t=p5.strings(lang);d=p5.describe(r.ModelKey,r,lang);
 assert(~isfolder(out)&&~isfile(out),'p4:Exists','Yeni bir sonuç klasörü seçin.');mkdir(out);
-meta=rmfield(r,{'Original','Processed','Heatmap','Mask'});meta.Language=lang;meta.ExportedAt=char(datetime('now','Format','yyyy-MM-dd HH:mm:ss'));p3.put(fullfile(out,'prediction.json'),meta);
+meta=rmfield(r,{'Original','Processed','Heatmap','Mask'});meta.Language=lang;meta.ModelDisplayName=d.ModelName;meta.DeploymentNote=d.Decision;meta.ExportedAt=char(datetime('now','Format','yyyy-MM-dd HH:mm:ss'));p3.put(fullfile(out,'prediction.json'),meta);
 imwrite(im2uint8(r.Original),fullfile(out,'original_display.png'));imwrite(im2uint8(r.Processed),fullfile(out,'model_input.png'));imwrite(uint8(r.Mask)*255,fullfile(out,'exploratory_mask.png'));
 if ~isempty(r.Heatmap)
  map=r.Heatmap;valid=isfinite(map);v=map(valid);map(~valid)=0;if max(v)>min(v),map(valid)=(v-min(v))/(max(v)-min(v));else,map(valid)=0;end
@@ -12,5 +12,5 @@ html="<!doctype html><html lang='"+lower(string(lang))+"'><meta charset='utf-8'>
 for i=1:3,html=html+"<tr><td>"+labels(i)+"</td><td><progress max='100' value='"+string(100*r.Scores(i))+"'></progress> "+compose('%.1f',100*r.Scores(i))+"%</td></tr>";end
 html=html+"</table><p>"+string(t.scoreNote)+"</p><div class='row'><img alt='"+string(t.original)+"' src='original_display.png'><img alt='"+string(t.processed)+"' src='model_input.png'></div>";
 if ~isempty(r.Heatmap),html=html+"<h3>"+string(t.heat)+"</h3><img style='max-width:70%' src='gradcam_overlay.png'>";end
-html=html+"<details><summary>"+string(t.details)+"</summary><p>"+string(t.fullNote)+"</p><img style='max-width:50%' src='exploratory_mask.png'></details></main><footer>"+string(t.footer)+"</footer></html>";p3.put(fullfile(out,'SONUC_RAPORU.html'),html);
+html=html+"<details><summary>"+string(t.details)+"</summary><p>"+string(d.Note)+"</p><p>"+string(d.ModelName)+"</p><p>"+string(d.Crop)+"</p><p>"+string(d.Geometry)+"</p><p>"+string(d.Decision)+"</p><img style='max-width:50%' src='exploratory_mask.png'></details></main><footer>"+string(t.footer)+"</footer></html>";p3.put(fullfile(out,'SONUC_RAPORU.html'),html);
 end

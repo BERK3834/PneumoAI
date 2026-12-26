@@ -1,0 +1,27 @@
+{
+  "Passed": false,
+  "FunctionalTestsPassed": true,
+  "SavedScoreTolerance": 1e-06,
+  "SavedScoreParityPassed": false,
+  "EMaximumScoreDifference": 9.1850757599099e-05,
+  "DMaximumScoreDifference": 4.440892098500626e-16,
+  "AppOfflineMaximumDifference": 0,
+  "GPURecordedBatchReplayMaximumDifference": 4.440892098500626e-16,
+  "ESavedDifferences": [
+    4.768371584251696e-07,
+    1.1920928932873665e-07,
+    3.9339065556198705e-06,
+    9.1850757599099e-05,
+    1.6212463378878494e-05
+  ],
+  "ValidationImagesPerModel": 5,
+  "TestImages": 0,
+  "TrainingPerformed": false,
+  "Fallback": true,
+  "GradCAMMapping": true,
+  "TR_EN": true,
+  "Export": true,
+  "DConfig": true,
+  "ManualClicks": false,
+  "OtherScreenSizes": false
+}

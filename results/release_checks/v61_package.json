@@ -1,0 +1,15 @@
+{
+  "Passed": true,
+  "FileCount": 141,
+  "BytesExcludingGit": 1658055,
+  "HardCodedUserPaths": [],
+  "FilesOver50MB": 0,
+  "MATorEXEFiles": 0,
+  "DatasetImagesIncluded": false,
+  "ReportClassMetricRowsVerified": 18,
+  "ExternalModelsHashVerified": 4,
+  "PreRegisteredSelection": "D",
+  "DefaultDeployment": "E",
+  "PostHocDeployment": true,
+  "NoRetraining": true
+}

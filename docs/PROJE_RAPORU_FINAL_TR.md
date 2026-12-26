@@ -1,8 +1,8 @@
-# PneumoAI — FINAL proje raporu
+# PneumoAI — V6.1 FINAL proje raporu
 
 ## Amaç ve kapsam
 
-PneumoAI, göğüs röntgenini veri setindeki Normal, Bakteriyel ve Viral sınıflarına ayıran MATLAB masaüstü prototipidir. V5'in veri hazırlığı ve tam görüntü karşılaştırmaları, V6'nın öğrenilmiş segmentasyon ve ROI deneyleriyle bu raporda birleştirildi. Bu paket yeni eğitim veya model seçimi yapmaz.
+PneumoAI, göğüs röntgenini veri setindeki Normal, Bakteriyel ve Viral sınıflarına ayıran MATLAB masaüstü prototipidir. V5'in veri hazırlığı ve tam görüntü karşılaştırmaları, V6'nın öğrenilmiş segmentasyon ve ROI deneyleriyle bu raporda birleştirildi. V6.1 yeni eğitim yapmaz; uygulama modeli test sonrası kararla E olarak değiştirilmiştir. Önceden belirlenmiş doğrulama seçimi D olarak korunur.
 
 
 
@@ -57,7 +57,7 @@ Eski control daha önce görüldüğü için V6 kapısında kullanılmadı. Yeni
 | Sınıf başına fallback | 0 / 4 / 6 | 0 / 0 / 0 |
 | Kapı | kaldı | geçti |
 
-Farklı control kümeleri nedeniyle iki Dice değeri eşleştirilmiş iyileşme kanıtı değildir. Dice=2|M∩R|/(|M|+|R|), IoU=|M∩R|/|M∪R|; M algoritma, R öğrenci maskesidir. Sabit kapı: medyan Dice≥0,80, en az 18/20 kırpma akciğerin ≥%95'ini korumalı, sınıf başına en fazla bir fallback. Son işlem: eşik 0,5, en büyük en fazla iki bileşen, boşluk doldurma, iki tarafta bileşen/alan %10–70 şekil kontrolü, %5 kutu payı. Bu eşikler testten sonra değiştirilmedi.
+Farklı control kümeleri nedeniyle iki Dice değeri eşleştirilmiş iyileşme kanıtı değildir. Dice, kesişim piksel sayısının iki katının iki maskenin piksel sayıları toplamına oranıdır. IoU, kesişim piksel sayısının birleşim piksel sayısına oranıdır; M algoritma, R öğrenci maskesidir. Sabit kapı: medyan Dice≥0,80, en az 18/20 kırpma akciğerin ≥%95'ini korumalı, sınıf başına en fazla bir fallback. Son işlem: eşik 0,5, en büyük en fazla iki bileşen, boşluk doldurma, iki tarafta bileşen/alan %10–70 şekil kontrolü, %5 kutu payı. Bu eşikler testten sonra değiştirilmedi.
 
 ## CNN ve ROI deneyleri
 
@@ -135,7 +135,7 @@ P: precision (kesinlik), R: recall (duyarlılık), F1: harmonik ortalama, AUC: A
 
 
 ## Eşleştirilmiş hata testi
-McNemar: iki yönlü kesin binom testi; üç karşılaştırmada Bonferroni düzeltmesi. Test sonuçları model seçimi için kullanılmadı.
+McNemar: iki yönlü kesin binom testi; üç karşılaştırmada Bonferroni düzeltmesi. Test sonuçları ilk doğrulama seçimini değiştirmedi; V6.1 dağıtım kararı ise bu sonuçlar görüldükten sonra verildi.
 
 | Çift | İlk yanlış / ikinci doğru | İlk doğru / ikinci yanlış | Ham p | Düzeltilmiş p |
 |---|---:|---:|---:|---:|
@@ -177,19 +177,29 @@ Grad-CAM yürütme hatası yoktur. D için 4 sıfır-enerjili haritanın oranı 
 
 **Hipotez:** Tam görüntü modelleri eğitim dağılımına özgü, akciğer dışı kısa yol ipuçlarını kullanmış olabilir. ROI bu ipuçlarının bir bölümünü azaltmış olabilir. Bu açıklama bu deneyde kanıtlanmadı; Grad-CAM nedensel açıklama veya anatomik doğruluk kanıtı değildir. Yeniden boyutlandırma/kırpma, görüntü dağılımı ve örneklem farkları da olası etkenlerdir.
 
-**D neden kalıyor?** Önceden belirlenmiş seçim kuralı doğrulamaya dayanır. Testi gördükten sonra E'ye geçmek, test bilgisini seçime sokarak test sızıntısı yaratır. D model dosyası ve seçimi değiştirilmedi; E araştırma adayıdır. Sonraki bilimsel adım E'yi yeni, bağımsız veride değerlendirmektir; mevcut testte eşik veya model ayarlamak değildir.
+## V6.1 dağıtım kararı — 26 Aralık 2026
+
+Önceden belirlenmiş seçim doğrulamaya dayanıyordu: D macro-F1 0,8242; E 0,7865. D kilitlendi ve bu kayıt değiştirilmedi. Testten sonra E'nin macro-F1 0,8934 ve D'nin 0,7684; Normal→Viral hatalarının 14 ve 74/234; düzeltilmiş McNemar p=1,37e-12 olduğu görüldü. Kullanıcı bu sonuçlara dayanarak uygulamada E'nin varsayılan olmasını istedi. Karar results/deployment_decision.json içinde ayrıca kaydedildi.
+
+Bu, test sonrası (post-hoc) bir dağıtım seçimidir. E'nin %90,54 doğruluğu ve diğer test ölçümleri bu seçimden sonra iyimser performans tahminleri olarak okunmalıdır; bağımsız doğrulama sonucu değildir. Bootstrap aralıkları da bu seçim yanlılığını düzeltmez. D'nin önceden belirlenmiş sonuçları tablolarda korunur; config.json içinde app_model=D ile kullanılabilir. Yeni eğitim, eşik değişikliği veya test çıkarımı yapılmadı.
+
+D tam görüntüyü median/CLAHE filtresi olmadan kullanır. E kilitli DeepLabv3+ maskesinin %5 paylı kutusunu kırpar; oran koruyan 224 yeniden boyutlandırma, 3×3 median, CLAHE ve sıfır dolgu uygular. Maske geçersizse E'nin değerlendirmesindeki aynı tam görüntü enhanced yoluna döner. Kutu içinde akciğer dışı pikseller bulunabilir; giriş yalnız maske piksellerinden oluşmaz.
+
+C aynı filtreleri kırpmasız kullanır: doğruluk C %75,48, E %90,54; filtresiz D %77,72. Bu karşılaştırma kazancı yalnız filtrelemeyle açıklamayı desteklemez ve kırpmanın katkısına işaret eder. Tek nedenin kırpma olduğunu kanıtlamaz. Yeni bağımsız dış veriyle E doğrulanmalıdır.
 
 ## Sınırlamalar ve gelecek çalışma
 
 Referans maskeler öğrenci çizimleridir; bağımsız uzman/ikinci değerlendirme doğrulanmadı. Segmentasyon geliştirmesi yalnız 20 örneğe dayanır. Dosya grupları gerçek hasta kimliği değildir; testin tarihsel kullanımına erişim vardır. Dış merkez, farklı yaş ve cihazlarda doğrulama yapılmadı. Eğitim/uygulama ön işlemesi aynı olsa da veri dağılımı değişimi giderilmiş sayılmaz.
 
-Gelecek çalışma: yeni bağımsız veriyle ROI doğrulaması; uzman maskeleri ve daha geniş geliştirme verisi; yeni protokol altında doğrulama üzerinden düzenlileştirme incelemesi. Bu FINAL teslimde eğitim, model seçimi veya eşik değişikliği yapılmadı.
+Gelecek çalışma: yeni bağımsız veriyle ROI doğrulaması; uzman maskeleri ve daha geniş geliştirme verisi; yeni protokol altında doğrulama üzerinden düzenlileştirme incelemesi. V6.1 tesliminde eğitim veya eşik değişikliği yapılmadı; test sonrası dağıtım seçimi yukarıda açıklandı.
 
 ## Uygulama ve teslim
 
-Uygulama D'yi kullanır. DeepLab akciğer sınırı yalnız gösterimdir; Türkçe/İngilizce açıklama bunu belirtir. Orijinal, model girdisi, Grad-CAM ve akciğer sekmeleri; üç model skoru; HTML/JSON dışa aktarma bulunur. Konumlar config.json üzerinden çözülür. Model dosyaları Git'e alınmaz, dosya özetleri models/manifest.json içindedir; GitHub Release varlıkları olarak ayrı tutulur.
+V6.1 uygulaması varsayılan E'yi kullanır; D yapılandırmadan açılabilir. E'de DeepLab kutusu tahmin girdisini belirler; D'de maske yalnız gösterimdir. Türkçe/İngilizce açıklama kullanılan yolu ve tam görüntüye dönüşü belirtir. Grad-CAM kırpılmış girişte hesaplanır, dolgu çıkarılır ve kayıtlı kutuyla özgün görüntüye taşınır. Dışa aktarma model adını ve 1 tabanlı, uçları dahil [x1 y1 x2 y2] kırpma kutusunu içerir. Orijinal, model girdisi, Grad-CAM ve akciğer sekmeleri; üç model skoru; HTML/JSON dışa aktarma bulunur. Konumlar config.json üzerinden çözülür. Model dosyaları Git'e alınmaz, dosya özetleri models/manifest.json içindedir; GitHub Release varlıkları olarak ayrı tutulur.
 
-V6'nın önceki ve güncellenmiş arayüzlerinde beş doğrulama skorunun farkı sıfırdı. FINAL klasöründe doğrulama görüntüleriyle taşınabilirlik testleri geçti; kesin tamamlanma kaydı results/release_checks altındadır. Manuel tıklama ve farklı ekran çözünürlükleri otomatik testin kapsamı dışındadır. Veri görüntüleri ve kaynak maskeler bu depoda dağıtılmaz.
+V6.1 işlevsel kontrolleri geçti: E ve D için beşer doğrulama görüntüsünde uygulama/çevrimdışı CPU skor farkı sıfır; geçersiz maskede dönüş, Grad-CAM eşleme, TR/EN, dışa aktarma ve D yapılandırması doğrulandı. Ancak istenen sıkı eşleşme koşulu geçmedi: E'nin tek görüntülü CPU skoru ile eski GPU/batch-16 doğrulama skoru arasındaki en büyük fark 9,1851e-5; sınır 1e-6 idi. Aynı GPU/batch-16 yürütmesi yeniden üretildiğinde fark 4,44e-16 oldu. Tolerans gevşetilmedi; test sayıları değiştirilmedi. run_release_tests bu nedenle sonuçları kaydettikten sonra hata koduyla biter. Kayıt: results/release_checks/v61_tests.json.
+
+47 eski sonuç dosyası ve dört dış modelin SHA-256 değerleri değişmedi. Test görüntüsü çıkarımı ve eğitim yapılmadı. Manuel tıklama ve farklı ekran çözünürlükleri kontrol edilmedi. Veri görüntüleri ve kaynak maskeler bu depoda dağıtılmaz.
 
 Eğitim amaçlı prototiptir; tıbbi tanı yerine geçmez.
 

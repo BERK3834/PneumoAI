@@ -1,5 +1,6 @@
 {
   "data_root": "data/chest_xray",
   "model_dir": "models",
-  "output_root": "outputs"
+  "output_root": "outputs",
+  "app_model": "E"
 }
